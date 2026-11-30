@@ -138,7 +138,7 @@ function gmail(st){return "https://mail.google.com/mail/?view=cm&fs=1"+(st.addre
 function apply(st){return st.kind==="Apply online"}
 const FLAG={Germany:"🇩🇪",Austria:"🇦🇹",Netherlands:"🇳🇱",Sweden:"🇸🇪",Finland:"🇫🇮",Switzerland:"🇨🇭"};
 function fl(c){return (FLAG[c]||"")+" "}
-function gmailReply(st){return "https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(st.address||"")+"&su="+encodeURIComponent("Re: "+(st.subject||""))+"&body="+encodeURIComponent(st.reply_body||"")}
+function gmailReply(st){return "https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(st.reply_to||st.address||"")+"&su="+encodeURIComponent(st.reply_subject||("Re: "+(st.subject||"")))+"&body="+encodeURIComponent(st.reply_body||"")}
 function days(d){return Math.round((new Date(d)-new Date(D.updated))/864e5)}
 function planView(){
   const steps=[...(D.plan.steps||[])].sort((a,b)=>(a.batch-b.batch)||((b.hot?1:0)-(a.hot?1:0))||((a.deadline||'9999').localeCompare(b.deadline||'9999'))||((b.match||0)+(b.chance||0)-(a.match||0)-(a.chance||0))),done=steps.filter(s=>sent[s.id]).length,next=steps.find(s=>!sent[s.id]);
