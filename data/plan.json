@@ -168,7 +168,10 @@
    "chance": 6,
    "approved": "A",
    "verified": "2026-11-23",
-   "competition": "Medium"
+   "competition": "Medium",
+   "reply": "Replied 30 Nov, the position was already filled. They offer to keep your profile in their talent pool if you agree.",
+   "reply_kind": "later",
+   "reply_body": "Dear Ms. Grinschgl,\n\nThank you for your answer. Yes, I agree that you keep my data in your talent pool, and I would be glad to hear from you if a suitable position opens.\n\nBest regards,\nMahrad Ghazli"
   },
   {
    "id": "hoogantink",
