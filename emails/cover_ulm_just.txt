@@ -11,7 +11,7 @@ I should say clearly what I do not know yet. I have not worked with ROS2, EMG or
 
 I am motivated to close these gaps, and I learn fast by building. Noban started as an idea, and I taught myself the parts I did not know, from the C++ audio pipeline to the server, the mobile app and the calls between the device and the phone. I keep several open-source projects with tests on GitHub, and at work I learned to build tool-using LLM agents within a few months. I love learning how things work by building them, and I want to go deeper into embedded systems and hardware design. A project that joins sensors, electronics, a motor and clinical use is the best place I can think of to do that. I would start with the electronics and the ROS2 system of the orthosis, and I would ask for help early.
 
-My thesis led to three papers. One is accepted at ICBME 2026, one is submitted to the IEEE Sensors Journal and one to ICEE 2027. I also work as an applied AI scientist writing production Python.
+My thesis led to two papers so far. One is accepted at ICBME 2026 and one is submitted to ICEE 2027. I also work as an applied AI scientist writing production Python.
 
 My German is at an intermediate level and I am working toward B1, which I plan to reach within the first year as the position asks. My CV, transcripts, a writing sample and my code (github.com/MGE-GOAT) are attached. I have requested official transcripts from both of my universities and I will send them as soon as they are issued. Thank you for considering my application.
 

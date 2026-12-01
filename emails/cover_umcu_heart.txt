@@ -9,7 +9,7 @@ I completed my MSc in Biomedical Engineering at Sharif University of Technology 
 
 I have not worked with cardiac recordings, and I have not done animal or donor-organ experiments. I would learn the cardiac side and the perfusion work in your team. I do not see the experimental part as a side task, because an analysis is only as good as the recording behind it, and I want to understand how those recordings are made.
 
-My thesis led to three papers. One is accepted at ICBME 2026, one is submitted to the IEEE Sensors Journal and one to ICEE 2027. I am also a co-author of a published paper on alginate hydrogels from my bachelor's studies. I work as an applied AI scientist writing production Python, so I can build and automate the analysis pipelines the project needs.
+My thesis led to two papers so far. One is accepted at ICBME 2026 and one is submitted to ICEE 2027. I am also a co-author of a published paper on alginate hydrogels from my bachelor's studies. I work as an applied AI scientist writing production Python, so I can build and automate the analysis pipelines the project needs.
 
 My CV is attached and my references are on the second page of this letter. Thank you for considering my application.
 
