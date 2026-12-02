@@ -33,19 +33,13 @@ Last updated 2026-12-02. Open `index.html` for the full view with filters.
 | Deadline | Fit | Status | Country | Institution | PI | Position |
 |---|---|---|---|---|---|---|
 | 2026-12-06 | 9 | new | Germany | Ulm University | Prof. Dr. Fabian Just | [Doctoral student, Wearable Knee Orthosis for Personalized Rehabilitation](https://www.uni-ulm.de/in/bmt/institut/stellenangebote/wearable-knee-orthosis/) |
-| 2026-12-15 | 7 | new | Finland | Tampere University | Professor Alexandros Iosifidis | [Doctoral Researcher (1-2 positions), Deep Learning Theory and Methodology](https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3230) |
 | 2026-12-15 | 7 | new | Austria | JKU Linz, Institute of Signal Processing | Assoz.Univ.-Prof. Michael Lunglmayr | [Project staff with master's degree in research, doctoral position, advert 38200-2026-002208](https://karriere.jku.at/hcm/jobexchange/showJobOfferList.do?lang=en) |
 | 2026-12-18 | 8 | new | Austria | JKU Linz, Neurology clinic | Dr. Ramona Leenings | [University assistant (Ph.D. position) for AI in neuroscience, advert 61140-2026-002205](https://karriere.jku.at/hcm/jobexchange/showJobOfferList.do?lang=en) |
 | 2026-12-18 | 6 | new | Sweden | Linkoping University (LiU) | Assistant Professor Khac-Hoang Ngo | [PhD student in Communication-Efficient Distributed Inference](https://liu.se/en/work-at-liu/vacancies/30232) |
-| 2027-01-01 | 4 | new | Germany | TU Munich | Simon Buchholz | [PhD position in the field of machine learning](https://jobs.tum.de/stellen/20-promotionsstelle-im-bereich-des-maschinellen-lernens-mwd) |
-| 2027-01-04 | 5 | new | Germany | LMU Munich | Prof. Stefan Feuerriegel | [Research Assistant (PhD candidate) in Artificial Intelligence in Medicine](https://wissenschaftsstellen.de/stelle/e-13-tv-l-research-assistant-phd-candidate-in-artificial-intelligence-in-medicin-59393) |
-| 2027-01-15 | 4 | new | Netherlands | University of Amsterdam | Prof. Evangelos Kanoulas and Dr. Ana Lucic | [Two PhD Positions in AI for Science](https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/) |
-| 2027-02-01 | 5 | new | Austria | University of Vienna | Prof. Narly Golestani | [University assistant predoctoral (Job ID 6181)](https://jobs.univie.ac.at/job/University-assistant-predoctoral/1435337633/) |
 | rolling | 9 | new | Germany | Karlsruhe Institute of Technology (KIT) | Prof. Dr. Michael Beigl | [Wearable Computing in Health Technologies (hardware, systems, AI) (full time, E13 payment)](https://www.teco.kit.edu/jobs/doktorand-oder-postdoc-informatik-gesundheitstechnologie-und-ki-full-time-e13-payment) |
 | rolling | 8 | new | Germany | Karlsruhe Institute of Technology (KIT) | Prof. Dr. Michael Beigl | [Toolchain for Wearable Computing and Hardware Development (full time, E13 payment)](https://www.teco.kit.edu/jobs/phd-position-toolchain-for-wearable-computing-full-time-e13-payment) |
 | 2026-11-26 | 9 | expired | Sweden | KTH Royal Institute of Technology | Associate Professor Seraina Dual (KTH), co-supervised with Associate Professor Eric Rullman (Karolinska Institute) | [Doctoral student in Wearable Biofeedback Systems for Cardiovascular Health](https://www.kth.se/lediga-jobb/984498?l=en) |
 | 2026-11-30 | 7 | expired | Switzerland | University of Bern | Group not named in the advert | [PhD in Machine Learning in Medicine](https://jobs.unibe.ch/job-vacancies/phd-in-machine-learning-in-medicine/6a1bff95-646a-4364-bcbc-44573750bc5f) |
-| 2026-12-01 | 6 | expired | Germany | Max Planck School of Biomedical AI (BMAI) | Program (choose up to 3 BMAI Fellows) | [25 PhD Positions (m/f/d), first BMAI cohort](https://biomedicalai.maxplanckschools.org/4056/application-process) |
 | rolling | 10 | skip | Austria | TU Graz, Institute of Technical Informatics | Assoc. Prof. Olga Saukh | [PhD Student in Embedded Machine Learning (MSCA Doctoral Network, Embedded AI Systems and Applications)](https://tugraz.at/en/institutes/iti/jobs-training/jobs/project-assistant-m-f-x-phd-student-in-embedded-machine-learning) |
 
 ## Cold-email targets
@@ -57,7 +51,6 @@ Last updated 2026-12-02. Open `index.html` for the full view with filters.
 | 9 | new | Netherlands | TU Eindhoven | [Dr. Aaqib Saeed](https://tue.nl/en/research/researchers/aaqib-saeed) | Clinical audio understanding, self-supervised and federated learning |
 | 9 | new | Germany | University of Siegen | [Prof. Kristof Van Laerhoven](https://ubi29.informatik.uni-siegen.de/usi/) | Wearable HAR, low-bit quantization, on-body acoustic events |
 | 8 | new | Germany | University of Oldenburg | [Prof. Simon Doclo](https://www.uol.de/en/mediphysics-acoustics/sigproc) | Model-based and learning-based acoustical signal processing, hearing devices |
-| 8 | new | Switzerland | EPFL | [Prof. David Atienza](https://people.epfl.ch/david.atienza) | Wearable health ML, EEG and ECG, embedded AI |
 | 8 | new | Switzerland | Idiap Research Institute | [Dr. Mathew Magimai Doss](https://www.idiap.ch/en/research/groups/speech-audio-processing) | Speech recognition, pathological speech, audio processing |
 | 8 | new | Netherlands | TU Eindhoven | [Prof. Bert de Vries](https://tue.nl/onderzoek/research-groups/signal-processing-systems/biaslab) | Bayesian hearing agents that personalise audio processing in situ |
 | 7 | new | Germany | University of Kassel | [Prof. Bernhard Sick](https://www.uni-kassel.de/eecs/ies/) | Machine learning for embedded systems, audio classification, time series |
