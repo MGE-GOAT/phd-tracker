@@ -2152,7 +2152,7 @@
    "approved": "A",
    "verified": "2026-11-28",
    "competition": "Low",
-   "note": "She invited you to apply. Motivation letter and CV with at least two references. The listing shows 17 May 2027, but the advert also says it closes as soon as the right candidate is found, so apply within a week or two. Send her the reply email first, it asks whether the PhD is enrolled at Utrecht University.",
+   "note": "Applied. Nothing to do now. The vacancy closes when the right person is found or on 17 May 2027 at the latest, then expect an interview decision within two weeks.",
    "kit": {
     "title": "UMC Utrecht, Cardiac electrophysiology during ex situ heart perfusion",
     "intro": "Send the reply email to Dr. Meijborg first, the card just above. Then apply on AcademicTransfer. I could not see its form without logging in, so only the files and references are ready here. If a field is not covered, send Claude a screenshot.",
@@ -2238,7 +2238,9 @@
     "filesNote": "On your computer these are in Downloads/UMCU-upload. Check the sentence in the letter about the experimental part, change it if it is not true.",
     "letter": true
    },
-   "deadline": "2027-05-17"
+   "deadline": "2027-05-17",
+   "reply": "Replied 2 Dec. After the vacancy closes they decide within two weeks who gets an interview. The PhD is enrolled at UMC Utrecht and the degree comes from Utrecht University, Graduate School of Life Sciences.",
+   "reply_kind": "later"
   },
   {
    "id": "rwth_eld_mail",
