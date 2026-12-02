@@ -867,6 +867,221 @@
    }
   },
   {
+   "id": "hannover_mail",
+   "batch": 1,
+   "country": "Germany",
+   "who": "Prof. Dr. Jens Christian Will (write first)",
+   "where": "Hochschule Hannover, Faculty I, cAIre-lab",
+   "why": "Ask which university awards the doctorate and whether intermediate German is enough. Hochschule Hannover cannot award doctorates itself.",
+   "kind": "Email",
+   "hot": true,
+   "deadline": "2026-12-13",
+   "page": "https://karriere.niedersachsen.de/stellenausschreibungen/wissenschaftliche-r-mitarbeiter-in-doktorand-in-oder-postdoc-m-w-d-119143.html",
+   "email": "email_hannover_will.txt",
+   "address": "jens-christian.will@hs-hannover.de",
+   "match": 9,
+   "chance": 6,
+   "approved": "check",
+   "verified": "2026-12-02",
+   "competition": "Medium",
+   "note": "Send today. Apply by 10 December even if he has not answered."
+  },
+  {
+   "id": "hannover_apply",
+   "batch": 1,
+   "country": "Germany",
+   "who": "Prof. Dr. Jens Christian Will",
+   "where": "Hochschule Hannover, Faculty I, cAIre-lab",
+   "why": "PhD or postdoc post on privacy-preserving fall detection (audio and other sensors) plus a local LLM voice assistant that calls for help, no cloud. Very close to Noban. E13 100%, until 31 March 2029.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2026-12-13",
+   "page": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
+   "email": "cover_hannover_will.txt",
+   "match": 9,
+   "chance": 6,
+   "approved": "check",
+   "verified": "2026-12-02",
+   "competition": "Medium",
+   "latest": "multisensor privacy-friendly fall detection, LLM dialogue assistant, edge AI, care studies",
+   "note": "Applied-sciences university, the doctorate goes through a partner university that the advert does not name. Ask first with the email card above. Advert asks for good German and English. Postdocs may also apply. Reference PM 1133-2026 in the portal.",
+   "kit": {
+    "title": "Hochschule Hannover, fall detection and dialogue assistant (1133-2026)",
+    "intro": "Deadline 13 December. Apply only through karriere.hs-hannover.de, find PM 1133-2026 in the list. Send the question email to Prof. Will first. The portal fields are not visible without starting, so if one is not covered here send Claude a screenshot.",
+    "blocks": [
+     {
+      "heading": "Your details",
+      "note": "Date of birth and phone are yours to type.",
+      "fields": [
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Email",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Highest degree",
+        "value": "MSc in Biomedical Engineering, Sharif University of Technology, September 2026"
+       },
+       {
+        "label": "Desired weekly hours",
+        "value": "39.8 hours, full time",
+        "hint": "The advert asks you to state it"
+       },
+       {
+        "label": "Earliest start",
+        "value": "As soon as possible after the visa"
+       },
+       {
+        "label": "German level",
+        "value": "Intermediate, working toward B1"
+       }
+      ]
+     },
+     {
+      "heading": "References",
+      "note": "The advert does not ask for references, they are on page 2 of the letter. Add them in the portal only if it asks.",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Associate Professor, Department of Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis. hoda@sharif.edu",
+        "multiline": true,
+        "rows": 3
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Associate Professor, Department of Electrical Engineering, Sharif University of Technology. I was his teaching assistant in the Biomedical Engineering Laboratory. jahed@sharif.edu",
+        "multiline": true,
+        "rows": 3
+       }
+      ]
+     },
+     {
+      "heading": "Links",
+      "fields": [
+       {
+        "label": "GitHub",
+        "value": "https://github.com/MGE-GOAT"
+       },
+       {
+        "label": "Personal site",
+        "value": "https://mge-goat.github.io/"
+       },
+       {
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/mahrad-ghazli-679703240"
+       }
+      ]
+     }
+    ],
+    "files": [
+     {
+      "slot": "Anschreiben / cover letter",
+      "file": "1_Motivation_letter_with_references.pdf",
+      "note": "letter on page 1, references on page 2"
+     },
+     {
+      "slot": "Lebenslauf / CV",
+      "file": "2_CV.pdf",
+      "note": "one-page academic CV"
+     },
+     {
+      "slot": "Zeugnisse / certificates",
+      "file": "3_Transcripts_MSc_BSc_and_BSc_degree.pdf",
+      "note": "MSc transcript, official Azad BSc degree, BSc grades in English"
+     }
+    ],
+    "filesNote": "On your computer these are in Downloads/Hannover-upload.",
+    "letter": true
+   }
+  },
+  {
+   "id": "leiden_apply",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Dr. Dan Stowell",
+   "where": "Leiden University, LIACS, Imaging and BioInformatics, with Naturalis",
+   "why": "PhD in audio machine learning on low-tech hardware, animal sound recognition on old phones and small devices. tinyML and embedded work is a bonus. 1 year plus 3, about €3,204 to €4,051 a month.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2026-12-18",
+   "page": "https://www.academictransfer.com/en/jobs/365870/phd-in-audio-machine-learning-for-low-tech-hardware-bioacoustic-permacomputing/apply/",
+   "match": 8,
+   "chance": 5,
+   "approved": "check",
+   "verified": "2026-12-02",
+   "competition": "Medium",
+   "latest": "bird and wildlife sound recognition, low-power and low-tech devices",
+   "note": "Needs a 1-page motivation letter, a 1-page research statement, a full CV and two referees. They want shown interest in animal sound, and they say they do not want LLMs in the project, so leave the LLM work out. Kit coming next."
+  },
+  {
+   "id": "tuwien_drone_mail",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Dr. Reza Farahani",
+   "where": "TU Wien, Distributed Systems Group",
+   "why": "EdgeAI-Drone pre-doc project assistant, quantized model inference on embedded devices across edge and cloud. 36 months, 30 hours a week, start January 2027. Official advert not posted yet, he collects CVs by email.",
+   "kind": "Email",
+   "hot": true,
+   "page": "https://informatics.tuwien.ac.at/news/3280",
+   "address": "r.farahani@dsg.tuwien.ac.at",
+   "match": 7,
+   "chance": 5,
+   "approved": "check",
+   "verified": "2026-12-02",
+   "competition": "Medium",
+   "note": "Send one PDF (letter plus CV). It uses vision, not audio, and the degree list is computer science or computer engineering. Email draft coming."
+  },
+  {
+   "id": "salzburg_ai_apply",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Prof. Susanne Saminger-Platz",
+   "where": "University of Salzburg, Department of AI and Human Interfaces",
+   "why": "PraeDoc university assistant in AI, 4 years, 30 hours a week. The group works on out-of-distribution learning and uncertainty, close to your microphone shift finding.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2026-12-16",
+   "page": "https://karriere.plus.ac.at/de/jobs/b1ec809b-94de-4fc1-8783-9c659edb2b6f",
+   "match": 6,
+   "chance": 4,
+   "approved": "check",
+   "verified": "2026-12-02",
+   "competition": "Medium",
+   "note": "Reference FB AI/HI / 2026 / 337. Application in English. They want maths, CS or data science or a closely related field, so the letter must argue the link."
+  },
+  {
+   "id": "umcg_radiology_apply",
+   "batch": 2,
+   "country": "Netherlands",
+   "who": "UMCG Radiology",
+   "where": "University Medical Center Groningen, with Radboudumc",
+   "why": "PhD on safe deployment of AI in radiology, finding when a model gets worse because scanners or patients change. Same kind of problem as your microphone domain shift.",
+   "kind": "Apply online",
+   "deadline": "2027-01-06",
+   "page": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/",
+   "match": 6,
+   "chance": 4,
+   "approved": "check",
+   "verified": "2026-12-02",
+   "competition": "Medium",
+   "note": "No imaging background, Dutch is an advantage. Do after the December deadlines."
+  },
+  {
    "id": "jku_sp",
    "batch": 1,
    "country": "Austria",
