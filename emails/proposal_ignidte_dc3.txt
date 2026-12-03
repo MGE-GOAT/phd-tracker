@@ -1,0 +1,29 @@
+Ghazli_ResearchProposal, IGNIDTE DC3 (2 pages max)
+Before submitting: check the DC3 project sheet in the recruitment system and change anything that differs from it. Disclose in the application that a generative AI tool (Claude) helped draft this text, as the call requires.
+
+Title
+Robust ECG representations for microvascular injury after reperfused STEMI, learned with cardiac MR as a teacher
+
+Background
+After primary PCI for STEMI, a large share of patients show microvascular obstruction or intramyocardial haemorrhage on cardiac MR, even when the culprit artery is open. These patterns carry prognostic weight, but cardiac MR is not available for every patient and every follow-up. The 12-lead ECG is recorded for every patient and costs nothing extra. If an ECG model could flag the patients likely to have microvascular injury, MR could be targeted to them. The difficulty is that labelled MR cohorts are small, and ECG models trained in one setting often lose accuracy on another recording system, filter setting or patient group.
+
+Aim
+To learn ECG representations that predict cardiac-MR-defined microvascular injury after reperfused STEMI and that stay reliable across acquisition conditions.
+
+Objective 1. Cross-modal pre-training
+Pair each 12-lead ECG with the same patient's cardiac MR and train an ECG encoder with a contrastive objective, so that ECG embeddings move toward the MR findings (infarct size, microvascular obstruction, haemorrhage). Compare this with an ECG encoder trained from scratch and with an encoder pre-trained on a large public ECG corpus. Evaluate on held-out patients with grouped cross-validation, so that no patient appears in both training and test.
+
+Objective 2. Measure and close the acquisition gap
+Characterise how much ECGs differ between recording systems and settings (device, sampling rate, filtering, noise, lead placement) and measure how much each difference costs the model. Use these measurements to choose augmentations, including generative augmentation, rather than applying augmentation blindly. This follows my MSc work, where a short bench measurement of a microphone predicted the model's degradation on it across 102 microphones and could be used to size augmentation. The expected result is a simple severity score for an ECG acquisition setting that predicts when the model needs recalibration.
+
+Objective 3. Risk assessment and clinical value
+Combine the ECG representation with routine clinical variables to predict microvascular injury and, where follow-up exists, outcomes. Report calibration, decision curves and performance per subgroup. Use explainability methods to check that the model relies on ECG features cardiologists recognise, such as ST-segment resolution and Q-wave patterns.
+
+Methods and data
+Retrospective STEMI cohort from the Department of Cardiology with paired ECG and cardiac MR (with radiology for MR labels), plus public ECG data for pre-training. Python with PyTorch, reproducible pipelines, and pre-registered evaluation splits. Ethics and data protection follow the clinic's approvals.
+
+Expected outcomes
+An ECG model for microvascular injury that is validated across acquisition settings, a measurement protocol that predicts when an ECG model will degrade on a new system, and at least three first-author papers in cardiology and medical AI venues.
+
+Why me
+I bring signal processing from a bioelectric MSc, deep learning on small on-device models, and a track record of measuring when and why models fail outside their training conditions. I will learn the cardiology and MR side from the clinical team.

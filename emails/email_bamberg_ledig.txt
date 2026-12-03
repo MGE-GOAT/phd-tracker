@@ -1,0 +1,17 @@
+To: Prof. Dr. Christian Ledig <applications.xai@uni-bamberg.de>
+Subject: Application, Doctoral Student - Scientific Employee, Chair of Explainable Machine Learning
+
+Dear Prof. Ledig,
+
+I am applying for the doctoral position at the Chair of Explainable Machine Learning, starting 1 March 2027. Of the listed topics, robustness and generalization of neural networks and outlier detection interest me most, because they are the core of my own research.
+
+I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. For my thesis I built an always-on voice assistant for older adults, with a 75k-parameter int8 model that runs in real time on a Raspberry Pi. It worked on its training data and then failed on the device's own microphone. My journal manuscript shows that a short bench measurement of a new microphone predicts how much a model will degrade on it, across 102 microphones and several architectures, and that augmentation can be sized from that measurement. I would like to bring the same idea, predicting failure under distribution shift before deployment, to medical imaging.
+
+I have not worked with medical images in research yet. I bring signal processing, deep learning in TensorFlow and PyTorch, and complete systems that I have tested outside the lab. My thesis led to a paper accepted at ICBME 2026 and one submitted to ICEE 2027.
+
+As requested, a single PDF with my motivation letter, CV, transcripts, publication record and two referees is attached. I can start on 1 March 2027. My code is at github.com/MGE-GOAT.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

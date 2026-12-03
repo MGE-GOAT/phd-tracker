@@ -2452,7 +2452,8 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "deadline": "2026-12-10",
-   "note": "Apply through the programme form. You can rank projects; applicants may shape their own proposal within a project's scope. The application needs a 2-page research proposal and certified translations of your degree documents."
+   "note": "Apply in the recruitment system and pick DC3. Upload Ghazli_CV, Ghazli_MotivationLetter, Ghazli_ResearchProposal (proposal_ignidte_dc3.txt, check it against the DC3 sheet first), transcripts with certified English translations. Iranian documents may need embassy legalisation. The call requires you to disclose any generative AI tool used for your documents, so state that Claude helped draft the letter and proposal.",
+   "email": "cover_ignidte_motivation.txt"
   },
   {
    "id": "rwth_leonhardt_rumps",
@@ -2469,8 +2470,9 @@
    "verified": "2026-12-03",
    "competition": "High",
    "deadline": "2027-01-11",
-   "note": "Application by post only, so send it by mid-December from Tehran. The ad is in German and asks for secure German and English.",
-   "hot": true
+   "note": "Letter in German, postal only to Pauwelsstr. 20, 52074 Aachen, no photo. Post it by mid-December. It also asks to be considered for V000011723.",
+   "hot": true,
+   "email": "cover_rwth_leonhardt.txt"
   },
   {
    "id": "rwth_leonhardt_general",
@@ -2506,7 +2508,8 @@
    "competition": "Medium",
    "deadline": "2027-02-01",
    "note": "Wants cognitive neuroscience research experience, which you would need to frame from your signal processing work.",
-   "hot": false
+   "hot": false,
+   "email": "cover_univie_golestani.txt"
   },
   {
    "id": "bamberg_ledig",
@@ -2515,7 +2518,7 @@
    "who": "Prof. Dr. Christian Ledig",
    "where": "Otto-Friedrich-Universität Bamberg, Chair of Explainable Machine Learning (xAI)",
    "why": "Robust and out-of-distribution machine learning for medical imaging. Close to your microphone domain-shift work. E13, contract percentage not confirmed.",
-   "kind": "Apply online",
+   "kind": "Apply by email",
    "page": "https://www.uni-bamberg.de/fileadmin/xai/open_positions/2026/xAI_jobposting_englisch_postdoc-phd_20261117.pdf",
    "match": 6,
    "chance": 4,
@@ -2524,7 +2527,9 @@
    "competition": "Medium",
    "deadline": "2026-12-20",
    "note": "The post is open to PhD or postdoc level, check the contract percentage.",
-   "hot": false
+   "hot": false,
+   "email": "email_bamberg_ledig.txt",
+   "address": "applications.xai@uni-bamberg.de"
   },
   {
    "id": "meduniwien_artis",
@@ -2533,7 +2538,7 @@
    "who": "Benedikt Sagl",
    "where": "Medical University of Vienna, AI-Dent Vienna, University Clinic of Dentistry, FFG BRIDGE project ARTIS",
    "why": "3D deep learning on dental scans, including shift between scanners, the same question as your microphone work. 30 h a week. Review already running.",
-   "kind": "Apply online",
+   "kind": "Apply by email",
    "page": "https://aidentvienna.org/positions/artis-phd/",
    "match": 6,
    "chance": 4,
@@ -2542,7 +2547,9 @@
    "competition": "Medium",
    "deadline": "rolling",
    "note": "Doctoral enrolment is implied, not stated. Ask.",
-   "hot": false
+   "hot": false,
+   "email": "email_artis_sagl.txt",
+   "address": "benedikt.sagl@meduniwien.ac.at"
   },
   {
    "id": "erasmus_retina",
@@ -2560,7 +2567,8 @@
    "competition": "Medium",
    "deadline": "2026-12-08",
    "note": "Deadline 8 Dec.",
-   "hot": true
+   "hot": true,
+   "email": "cover_erasmus_retina.txt"
   },
   {
    "id": "kit_gradexcpro",

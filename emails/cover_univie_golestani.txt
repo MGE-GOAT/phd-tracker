@@ -1,0 +1,19 @@
+To: University of Vienna job portal, Job ID 6181 (Brain and Language Lab, Prof. Narly Golestani)
+Subject: Motivation letter, University assistant predoctoral, Job ID 6181
+
+Dear Prof. Golestani,
+
+I am applying for the predoctoral position in the Brain and Language Lab. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, in the bioelectric track. The lab's combination of auditory processing, EEG/MEG and machine learning is where my signal processing background and my interest in the brain meet.
+
+My thesis was about speech. I built Noban, an always-on voice assistant for older adults who live alone, with a 75k-parameter int8 keyword model that runs in real time on a Raspberry Pi. Working with recordings from many people taught me how much individuals differ in how they say the same word, and my journal manuscript shows that a short measurement of a new microphone predicts how much the model will degrade on it, across 102 microphones. Individual differences and careful measurement are also at the centre of your lab's work.
+
+I have not worked with MRI, MEG or EEG in research yet. My signal processing comes from my bioelectric coursework and my thesis. I would build the doctoral project around analysis methods, for example machine learning on the existing multimodal datasets such as NEBULA101, and learn the neuroimaging side within the lab and the CoBeNe doctoral school.
+
+My thesis led to a paper accepted at ICBME 2026 and one submitted to ICEE 2027. My code is at github.com/MGE-GOAT. My German is at an intermediate level and my English is fluent.
+
+My CV, transcripts and certificates are attached. Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

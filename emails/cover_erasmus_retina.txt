@@ -1,0 +1,19 @@
+To: Erasmus MC application portal, vacancy 4190 (questions to Dr. Danilo Andrade De Jesus)
+Subject: Motivation letter, PhD Candidate in AI-Based Retinal Imaging for Retinitis Pigmentosa (4190)
+
+Dear Dr. Andrade De Jesus,
+
+I am applying for the PhD position on AI-based retinal imaging in the AICON project. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, in the bioelectric track. What draws me to the project is its last goal. A biomarker for clinical trials has to give the same answer on every scan, even when the retina it measures is irregular and the image quality changes from visit to visit.
+
+That question shaped my own research. For my thesis I built Noban, an always-on assistant for older adults who live alone. It detects falls from a camera, understands voice commands with a 75k-parameter int8 model on a Raspberry Pi, and alerts caregivers through a server and a mobile app. I tested it in continuous use for five weeks. The model worked on its training data and then failed on the device's own microphone. I spent the following months measuring why, and my journal manuscript shows that a short bench measurement of a new microphone predicts how much the model will degrade on it, across 102 microphones. Building a measurement that people can trust when the input changes is what I would like to keep doing, now with medical images.
+
+I should be clear about what I have not done yet. I have not worked with adaptive optics, OCT or ophthalmology data. My image work so far is the camera side of my device, where I built a YOLO and RTMPose pose pipeline for fall detection on a Raspberry Pi 4. My strengths are deep learning in Python with TensorFlow and PyTorch, careful evaluation, and reproducible pipelines that run outside the lab. I would start by learning the imaging and annotation process with your clinical team.
+
+My thesis led to two conference papers so far. One is accepted at ICBME 2026 and one is submitted to ICEE 2027. I also work as an applied AI scientist writing production Python, and my code is open at github.com/MGE-GOAT. Dutch is not required for the role, and my English is fluent.
+
+My CV, transcripts and certificates are attached. Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

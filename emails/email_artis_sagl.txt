@@ -1,0 +1,17 @@
+To: Benedikt Sagl <benedikt.sagl@meduniwien.ac.at>
+Subject: ARTIS PhD application
+
+Dear Mr. Sagl,
+
+Please find attached my application for the ARTIS PhD position in 3D deep learning for dental diagnostics, as a single PDF with my CV, transcripts and a one-page motivation letter.
+
+I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. Your posting says the models are trained on scans from different scanner systems. That caught my attention, because my thesis work was about a model that failed when the sensor changed. My journal manuscript shows that a short bench measurement of a new microphone predicts how much a keyword-spotting model will degrade on it, across 102 microphones.
+
+I have not worked with 3D data or graph neural networks yet, and I would start from the point cloud models you mention. I bring deep learning in TensorFlow and PyTorch, a real-time 75k-parameter model I deployed on a Raspberry Pi, and a camera pipeline with YOLO and RTMPose for fall detection. My code is at github.com/MGE-GOAT.
+
+Could you also confirm that the position includes enrolment in the doctoral programme of the Medical University of Vienna?
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

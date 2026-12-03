@@ -1,0 +1,19 @@
+To: IGNIDTE recruitment system, project DC3 (Prof. Clemens Dlaska, Assoc. Prof. Agnes Mayr)
+Subject: Ghazli_MotivationLetter, IGNIDTE DC3
+
+Dear Prof. Dlaska, dear Prof. Mayr,
+
+I am applying for the doctoral project DC3 on multimodal deep-learning-based risk assessment of microvascular injury after reperfused STEMI. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, in the bioelectric track. The project joins two things I care about, physiological signals and models that keep working when the measurement setup changes.
+
+For my thesis I built Noban, an always-on assistant for older adults who live alone. A 75k-parameter int8 model runs in real time on a Raspberry Pi, and a server and a mobile app alert caregivers. I tested the device in continuous use for five weeks. The model worked on its training data and then failed on the device's own microphone. My journal manuscript on this shows that a short bench measurement of a new microphone predicts how much a model will degrade on it, across 102 microphones and several architectures, and that augmentation can be sized from that measurement. An ECG encoder faces the same question across recording systems, lead placement and filtering, and I would like to study it there.
+
+I have not worked with ECG data or cardiac MRI in research yet. My background is signal processing from my bioelectric coursework, deep learning in TensorFlow and PyTorch, and building and testing complete systems. I learn quickly by building, and I would rely on the clinical team early to understand the patients and the imaging.
+
+My thesis led to a paper accepted at ICBME 2026 and one submitted to ICEE 2027. I also work as an applied AI scientist writing production Python, and my code is at github.com/MGE-GOAT. I have not lived in Austria, so I meet the mobility rule. My German is at an intermediate level.
+
+My CV, research proposal, transcripts and certificates are attached.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

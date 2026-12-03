@@ -1,0 +1,20 @@
+An: RWTH Aachen University, Lehrstuhl für Medizinische Informationstechnik, Prof. Dr. Steffen Leonhardt, Pauwelsstr. 20, 52074 Aachen
+Betreff: Bewerbung als Wissenschaftlicher Mitarbeiter im DFG-Projekt RUMPS, Kennziffer V000011724
+
+Nur per Post (Brief mit Lebenslauf, Zeugnissen und Übersetzungen). Kein Bewerbungsfoto. Aus Teheran mindestens drei Wochen Postlaufzeit einplanen, Frist 11.01.2027. Prüfen Sie jeden Satz und ändern Sie, was nicht Ihrer Ausdrucksweise entspricht.
+
+Sehr geehrter Herr Prof. Leonhardt,
+
+hiermit bewerbe ich mich um die Stelle als Wissenschaftlicher Mitarbeiter im DFG-Projekt RUMPS. Im September 2026 habe ich meinen Master in Biomedizinischer Technik an der Sharif University of Technology abgeschlossen, im Schwerpunkt Bioelektrik. Die Frage des Projekts, wie man Herz- und Atemfrequenz im Alltag mit nicht störenden Sensoren zuverlässig misst, passt genau zu dem, woran ich arbeiten möchte.
+
+In meiner Masterarbeit habe ich Noban entwickelt, einen Sprachassistenten für ältere Menschen, die allein leben. Ein Modell mit 75.000 Parametern läuft in Echtzeit auf einem Raspberry Pi, und ein Server und eine App informieren Angehörige im Notfall. Das Gerät lief fünf Wochen im Dauerbetrieb. Dabei habe ich gelernt, dass ein Modell, das auf Trainingsdaten gut ist, am echten Sensor scheitern kann. In meinem Zeitschriftenmanuskript zeige ich, dass eine kurze Messung eines neuen Mikrofons vorhersagt, wie stark das Modell darauf schlechter wird, über 102 Mikrofone. Diese Verbindung von Messtechnik, Signalverarbeitung und maschinellem Lernen möchte ich auf die kontaktarme Erfassung von Vitalparametern übertragen.
+
+Mit kardiorespiratorischen Signalen, Körperphantomen und Probandenstudien habe ich noch nicht gearbeitet. Ich bringe Signalverarbeitung aus dem bioelektrischen Studium, Python und maschinelles Lernen sowie Erfahrung mit dem Aufbau und Test kompletter Systeme mit. Ich lerne schnell, indem ich baue.
+
+Meine Deutschkenntnisse sind auf mittlerem Niveau, und ich arbeite weiter daran. Englisch spreche ich fließend. Aus der Masterarbeit sind bisher zwei Konferenzbeiträge entstanden, einer angenommen bei ICBME 2026 und einer eingereicht bei ICEE 2027. Mein Code ist unter github.com/MGE-GOAT einsehbar.
+
+Ich könnte zum nächstmöglichen Zeitpunkt beginnen. Über eine Einladung zu einem Gespräch, gern auch online, würde ich mich sehr freuen. Falls die Stelle V000011723 an Ihrem Lehrstuhl für mich besser passt, bitte ich Sie, meine Bewerbung auch dafür zu berücksichtigen.
+
+Mit freundlichen Grüßen
+Mahrad Ghazli
+mge.goat@gmail.com
