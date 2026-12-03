@@ -2435,6 +2435,24 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "deadline": "2027-03-02"
+  },
+  {
+   "id": "ignidte_apply",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Prof. Clemens Dlaska (DC3) / Prof. Daniel Baumgarten (DC10)",
+   "where": "Medical University of Innsbruck and University of Innsbruck, IGNIDTE",
+   "why": "Twelve funded doctoral posts in image-guided diagnostics, full-time 3-year contracts at about €3,776 a month x14. DC3 is cardiac risk after heart attack with multimodal deep learning (cardiology, Dlaska). DC10 is deep-learning reconstruction for magnetorelaxometry imaging at UIBK Biomedical Engineering (Baumgarten). Both are imaging-led, the closest Austrian options to bioelectric ML right now.",
+   "kind": "Apply online",
+   "hot": true,
+   "page": "https://ignidte.i-med.ac.at/apply/",
+   "match": 6,
+   "chance": 4,
+   "approved": "A",
+   "verified": "2026-12-03",
+   "competition": "Medium",
+   "deadline": "2026-12-10",
+   "note": "Apply through the programme form. You can rank projects; applicants may shape their own proposal within a project's scope."
   }
  ]
 }
