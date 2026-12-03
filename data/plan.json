@@ -2457,6 +2457,58 @@
    "competition": "High",
    "deadline": "2026-12-14",
    "note": "You emailed him on 23 Nov, one day before this advert went up. If he has not replied, apply anyway and mention the earlier email. Ask HR (k.t.caris@tue.nl) whether the project needs a knowledge-security screening for an Iranian applicant."
+  },
+  {
+   "id": "uva_llm_uncertainty_apply",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Dr. Vlad Niculae and Dr. Wilker Aziz",
+   "where": "University of Amsterdam, Language Technology Lab and ILLC",
+   "why": "Two PhDs on LLM reasoning agents that communicate uncertainty and cite evidence on long clinical records. PhD 2 (evidence-grounded explanations, tool-using XAI agents) matches your GraphRAG assistant that learned to refuse without evidence. 4-year Dutch contract.",
+   "kind": "Apply online",
+   "hot": true,
+   "page": "https://www.academictransfer.com/en/jobs/365548/2-phds-in-nlp-llm-reasoning-for-uncertainty-communication-and-explanation-in-healthcare/",
+   "email": "notes_uva_llm_uncertainty.txt",
+   "match": 8,
+   "chance": 3,
+   "approved": "A",
+   "verified": "2026-12-03",
+   "competition": "High",
+   "deadline": "2026-12-06",
+   "note": "DEADLINE SUNDAY 6 DEC CET. The letter must be your own writing, max 1 page, no GenAI. The card holds talking points, not a letter. Thesis is in Persian, so attach an English abstract."
+  },
+  {
+   "id": "uva_ai4science_apply",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Prof. Evangelos Kanoulas and Dr. Ana Lucic",
+   "where": "University of Amsterdam, IRLab (EVELYN project)",
+   "why": "Position 1 adapts multimodal foundation models with parameter-efficient methods and grounds predictions in retrieved data, including sensor time series. Your QLoRA and GraphRAG work fits. 4-year Dutch contract.",
+   "kind": "Apply online",
+   "page": "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam/",
+   "match": 8,
+   "chance": 3,
+   "approved": "A",
+   "verified": "2026-12-03",
+   "competition": "High",
+   "deadline": "2027-01-15",
+   "note": "Letter up to 2 pages, MSc module list with grades, a writing sample (your journal manuscript works, state your contribution), CV with months, GitHub link."
+  },
+  {
+   "id": "vu_mydiag_apply",
+   "batch": 2,
+   "country": "Netherlands",
+   "who": "Dr. N. Su",
+   "where": "VU Amsterdam / ACTA, MYDIAG.AI",
+   "why": "Multimodal AI screening for cardiometabolic disease from oral and clinical data, including LLMs and VLMs, with clinical validation. Fits a biomedical engineer with ML. 4-year Dutch contract.",
+   "kind": "Apply online",
+   "page": "https://www.academictransfer.com/en/jobs/365626/phd-ai-for-early-detection-of-cardiometabolic-diseases-using-oral-health-data/",
+   "match": 7,
+   "chance": 4,
+   "approved": "A",
+   "verified": "2026-12-03",
+   "competition": "Medium",
+   "deadline": "2027-03-02"
   }
  ]
 }
