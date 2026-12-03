@@ -1,6 +1,6 @@
 # PhD tracker
 
-Last updated 2026-12-02. Open `index.html` for the full view with filters.
+Last updated 2026-12-03. Open `index.html` for the full view with filters.
 
 ## Countries
 
@@ -38,9 +38,16 @@ Last updated 2026-12-02. Open `index.html` for the full view with filters.
 | 2026-12-18 | 6 | new | Sweden | Linkoping University (LiU) | Assistant Professor Khac-Hoang Ngo | [PhD student in Communication-Efficient Distributed Inference](https://liu.se/en/work-at-liu/vacancies/30232) |
 | rolling | 9 | new | Germany | Karlsruhe Institute of Technology (KIT) | Prof. Dr. Michael Beigl | [Wearable Computing in Health Technologies (hardware, systems, AI) (full time, E13 payment)](https://www.teco.kit.edu/jobs/doktorand-oder-postdoc-informatik-gesundheitstechnologie-und-ki-full-time-e13-payment) |
 | rolling | 8 | new | Germany | Karlsruhe Institute of Technology (KIT) | Prof. Dr. Michael Beigl | [Toolchain for Wearable Computing and Hardware Development (full time, E13 payment)](https://www.teco.kit.edu/jobs/phd-position-toolchain-for-wearable-computing-full-time-e13-payment) |
+| rolling | 8 | new | Germany | Lamarr Institute / University of Bonn | Dr. Mehdi Ali | [PhD or Postdoc, foundation models with a focus on agent systems](https://lamarr-institute.org/wp-content/uploads/Stellenausschreibung_Agentensysteme_EN_2026_02_06.pdf) |
+| rolling | 7 | new | Germany | University Hospital Bonn / University of Bonn | Prof. Dr. Shadi Albarqouni | [Ph.D. position in AI in Medicine: Foundation Models and Vision-Language Models (CIR/01/2027)](https://albarqouni.github.io/positions/phd-cir012027/) |
+| rolling | 7 | new | Germany | University of Bonn / Lamarr Institute | Prof. Dr. Lucie Flek | [Research Scientist (PhD) in AI for Physics, up to 4 positions](https://lamarr-institute.org/wp-content/uploads/Postitions_PhDs_and_Postdocs_AI_in_Physics_Flek.pdf) |
+| rolling | 6 | new | Germany | University of Bonn | Prof. Dr. Dominik Bach | [PhD, unsupervised machine learning on VR and motion-capture movement data](https://bernstein-network.de/wp-content/uploads/2026/06/260628_Stellenangebot_PhD_Bach.pdf) |
 | 2026-11-26 | 9 | expired | Sweden | KTH Royal Institute of Technology | Associate Professor Seraina Dual (KTH), co-supervised with Associate Professor Eric Rullman (Karolinska Institute) | [Doctoral student in Wearable Biofeedback Systems for Cardiovascular Health](https://www.kth.se/lediga-jobb/984498?l=en) |
 | 2026-11-30 | 7 | expired | Switzerland | University of Bern | Group not named in the advert | [PhD in Machine Learning in Medicine](https://jobs.unibe.ch/job-vacancies/phd-in-machine-learning-in-medicine/6a1bff95-646a-4364-bcbc-44573750bc5f) |
 | rolling | 10 | skip | Austria | TU Graz, Institute of Technical Informatics | Assoc. Prof. Olga Saukh | [PhD Student in Embedded Machine Learning (MSCA Doctoral Network, Embedded AI Systems and Applications)](https://tugraz.at/en/institutes/iti/jobs-training/jobs/project-assistant-m-f-x-phd-student-in-embedded-machine-learning) |
+| rolling | 5 | skip | Germany | University of Bonn | Prof. Dr. Sven Behnke | [Standing call, fully funded PhD positions](https://www.ais.uni-bonn.de/jobs.html) |
+| rolling | 3 | skip | Germany | University of Bonn | Prof. Dr. Maren Bennewitz | [Two PhD positions, active perception and VLM/VLA robot reasoning](https://www.hrl.uni-bonn.de/jobs/application) |
+| rolling | 3 | skip | Germany | University of Bonn / Lamarr Institute | Prof. Dr. Jürgen Bajorath | [Research Assistant (PhD) in AI for the Life Sciences](https://lamarr-institute.org/wp-content/uploads/Research-Assistant-in-Artificial-Intelligence-for-the-Life-Sciences-Uni-Bonn.pdf) |
 
 ## Cold-email targets
 

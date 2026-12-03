@@ -1,0 +1,19 @@
+To: Lamarr Institute, Foundation Models Research Lab <doelp@iai.uni-bonn.de>
+Subject: Application, PhD position in foundation models with a focus on agent systems (FMR-Lab, Dr. Mehdi Ali)
+
+Dear Dr. Ali,
+
+I would like to apply for the PhD position on agent systems in the Foundation Models Research Lab, advertised as open until all positions are filled. If the position has already been filled, I would be grateful for a short note.
+
+I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. I also work as an applied AI scientist, where I build tool-using LLM agents. On my own I wrote MGE_GOAT, an agentic coding command-line tool of about 13,000 lines with a tool-use loop, MCP and plugins, running on a local model with a remote fallback. I also built a GraphRAG assistant and fine-tuned it with QLoRA on an RTX 3050 so that it refuses when it has no evidence. Refusal accuracy went from 33% to 100% on my test set. Improving how agents use tools and plan is the part of this work I enjoy most.
+
+I should be honest about one requirement. I have trained and fine-tuned models on single GPUs, but I have not yet worked with distributed training at scale. I would expect to learn it in the first months.
+
+My MSc thesis was an always-on voice assistant for older adults, with a 75k-parameter int8 model running in real time on a Raspberry Pi. It led to a paper accepted at ICBME 2026 and one submitted to ICEE 2027. My code is at github.com/MGE-GOAT.
+
+My CV, cover letter and certificates are attached as PDFs.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com
