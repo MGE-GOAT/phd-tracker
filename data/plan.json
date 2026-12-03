@@ -2476,6 +2476,24 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "note": "Address him by name and attach PDFs only (CV, a statement of interest, code links), otherwise the lab's filter marks it as spam."
+  },
+  {
+   "id": "tue_stuijk_apply",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Dr.ir. Sander Stuijk",
+   "where": "TU Eindhoven, Electronic Systems, FIND program with ASMPT",
+   "why": "PhD on running foundation models on embedded and edge hardware with compression and quantization co-designed with accelerators. Full-time 4-year Dutch PhD contract, €3,204 to €4,051 a month. Your int8 on-device model fits the compression side, but the advert asks for strong hardware design, computer architecture and FPGA skills, which you do not have yet.",
+   "kind": "Apply online",
+   "hot": true,
+   "page": "https://www.academictransfer.com/en/jobs/365824/phd-in-computer-architecture-for-real-time-ai-at-the-edge/",
+   "match": 6,
+   "chance": 3,
+   "approved": "A",
+   "verified": "2026-12-03",
+   "competition": "High",
+   "deadline": "2026-12-14",
+   "note": "You emailed him on 23 Nov, one day before this advert went up. If he has not replied, apply anyway and mention the earlier email. Ask HR (k.t.caris@tue.nl) whether the project needs a knowledge-security screening for an Iranian applicant."
   }
  ]
 }
