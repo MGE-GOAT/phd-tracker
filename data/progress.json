@@ -123,9 +123,10 @@
   "ref_javanmardi": "2026-11-24T10:00:33.605Z",
   "ref_baharifar": "2026-11-24T10:04:06.688Z",
   "jku_neuro": "2026-11-27T06:32:06.124Z",
-  "umcu_heart_apply": "2026-11-28T07:27:09.730Z"
+  "umcu_heart_apply": "2026-11-28T07:27:09.730Z",
+  "erasmus_retina": "2026-12-06T15:38:33.593Z"
  },
- "updated": "2026-11-30T12:39:04.710Z",
+ "updated": "2026-12-06T15:38:37.270Z",
  "log": [
   {
    "kind": "sent",
@@ -1014,6 +1015,12 @@
    "id": "knowcenter",
    "on": true,
    "at": "2026-11-30T12:39:01.212Z"
+  },
+  {
+   "kind": "opened",
+   "id": "erasmus_retina",
+   "on": true,
+   "at": "2026-12-06T15:38:33.593Z"
   }
  ]
 }
