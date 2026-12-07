@@ -132,9 +132,10 @@
   "hannover_apply": "2026-12-07T09:05:16.720Z",
   "salzburg_ai_apply": "2026-12-07T09:15:28.006Z",
   "leiden_apply": "2026-12-07T09:05:46.802Z",
-  "rwth_leonhardt_general": "2026-12-07T09:25:24.824Z"
+  "rwth_leonhardt_general": "2026-12-07T09:25:24.824Z",
+  "rwth_leonhardt_rumps": "2026-12-07T09:26:46.062Z"
  },
- "updated": "2026-12-07T09:25:27.949Z",
+ "updated": "2026-12-07T09:26:49.424Z",
  "log": [
   {
    "kind": "sent",
@@ -1143,6 +1144,12 @@
    "id": "rwth_leonhardt_general",
    "on": true,
    "at": "2026-12-07T09:25:24.824Z"
+  },
+  {
+   "kind": "opened",
+   "id": "rwth_leonhardt_rumps",
+   "on": true,
+   "at": "2026-12-07T09:26:46.062Z"
   }
  ],
  "skipped": {
