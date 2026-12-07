@@ -130,9 +130,10 @@
   "ignidte_apply": "2026-12-07T08:37:43.640Z",
   "hannover_mail": "2026-12-07T08:41:57.294Z",
   "hannover_apply": "2026-12-07T09:05:16.720Z",
-  "salzburg_ai_apply": "2026-12-07T09:05:00.150Z"
+  "salzburg_ai_apply": "2026-12-07T09:05:00.150Z",
+  "leiden_apply": "2026-12-07T09:05:46.802Z"
  },
- "updated": "2026-12-07T09:05:20.061Z",
+ "updated": "2026-12-07T09:05:50.034Z",
  "log": [
   {
    "kind": "sent",
@@ -1111,6 +1112,12 @@
    "id": "hannover_apply",
    "on": true,
    "at": "2026-12-07T09:05:16.720Z"
+  },
+  {
+   "kind": "opened",
+   "id": "leiden_apply",
+   "on": true,
+   "at": "2026-12-07T09:05:46.802Z"
   }
  ],
  "skipped": {
