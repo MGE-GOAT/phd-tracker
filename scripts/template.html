@@ -106,7 +106,9 @@ const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>(
 const KEY="phdplan-sent-v1";
 let sent={};try{sent=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
 let replied={},followed={};try{replied=JSON.parse(localStorage.getItem("phdplan-replied-v1")||"{}");followed=JSON.parse(localStorage.getItem("phdplan-followed-v1")||"{}")}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(sent));localStorage.setItem("phdplan-replied-v1",JSON.stringify(replied));localStorage.setItem("phdplan-followed-v1",JSON.stringify(followed))}catch(e){}};
+let skipped={};try{skipped=JSON.parse(localStorage.getItem("phdplan-skipped-v1")||"{}")}catch(e){}
+const isSkipped=id=>skipped[id]!==undefined?!!skipped[id]:!!(D.progress&&D.progress.skipped&&D.progress.skipped[id]);
+const save=()=>{try{localStorage.setItem("phdplan-skipped-v1",JSON.stringify(skipped));localStorage.setItem(KEY,JSON.stringify(sent));localStorage.setItem("phdplan-replied-v1",JSON.stringify(replied));localStorage.setItem("phdplan-followed-v1",JSON.stringify(followed))}catch(e){}};
 const TK="phdplan-gh-token",REPO="MGE-GOAT/phd-tracker",PFILE="data/progress.json";
 const tok=()=>{try{return localStorage.getItem(TK)||""}catch(e){return""}};
 const gst=m=>{const e=document.getElementById("gst");if(e)e.textContent=m};
@@ -124,9 +126,10 @@ async function flush(n){if(!q.length)return;const batch=q.splice(0);try{const g=
 async function loadProgress(){try{let p;if(tok()){const g=await gh("GET");if(g.ok)p=JSON.parse(b64d((await g.json()).content))}
  if(!p){const r=await fetch("data/progress.json?"+Date.now());if(r.ok)p=await r.json()}
  if(!p)return;let ch=false;for(const k in (p.sent||{}))if(sent[k]===undefined){sent[k]=p.sent[k];ch=true}
- if(tok()){for(const k in sent)if(sent[k]&&!(p.sent||{})[k]){logEvent("sent",k,true)}}
+ if(tok()){for(const k in sent)if(sent[k]&&!(p.sent||{})[k]){logEvent("sent",k,true)};for(const k in skipped)if(skipped[k]&&!(p.skipped||{})[k]){logEvent("skipped",k,true)}}
  for(const k in (p.replied||{}))if(replied[k]===undefined){replied[k]=p.replied[k];ch=true}
  for(const k in (p.followed||{}))if(followed[k]===undefined){followed[k]=p.followed[k];ch=true}
+ for(const k in (p.skipped||{}))if(skipped[k]===undefined){skipped[k]=true;ch=true}
  if(ch){save();render()}}catch(e){}}
 function footer(){const f=$("#foot");if(tok()){f.innerHTML='Saving to GitHub automatically, Claude can see it. <span id="gst"></span> <a href="#" id="disc">Disconnect</a>';$("#disc").onclick=e=>{e.preventDefault();try{localStorage.removeItem(TK)}catch(x){}footer()}}
  else{f.innerHTML='<b>Save my progress for Claude.</b> Create a token that can only edit this one repo, paste it once, and every email you open or mark as sent is saved to GitHub. <a target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new">Create the token</a> (Repository access: only phd-tracker. Permissions: Contents, Read and write). <input id="tkin" type="password" placeholder="paste token here" style="width:230px"> <button class="btn" id="tksave">Connect</button> <span id="gst"></span>';
@@ -141,7 +144,7 @@ function fl(c){return (FLAG[c]||"")+" "}
 function gmailReply(st){return "https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(st.reply_to||st.address||"")+"&su="+encodeURIComponent(st.reply_subject||("Re: "+(st.subject||"")))+"&body="+encodeURIComponent(st.reply_body||"")}
 function days(d){return Math.round((new Date(d)-new Date(D.updated))/864e5)}
 function planView(){
-  const steps=[...(D.plan.steps||[])].sort((a,b)=>(a.batch-b.batch)||((b.hot?1:0)-(a.hot?1:0))||((a.deadline||'9999').localeCompare(b.deadline||'9999'))||((b.match||0)+(b.chance||0)-(a.match||0)-(a.chance||0))),done=steps.filter(s=>sent[s.id]).length,next=steps.find(s=>!sent[s.id]);
+  const allSteps=[...(D.plan.steps||[])].sort((a,b)=>(a.batch-b.batch)||((b.hot?1:0)-(a.hot?1:0))||((a.deadline||'9999').localeCompare(b.deadline||'9999'))||((b.match||0)+(b.chance||0)-(a.match||0)-(a.chance||0))),steps=allSteps.filter(s=>!isSkipped(s.id)),crossed=allSteps.filter(s=>isSkipped(s.id)),done=steps.filter(s=>sent[s.id]).length,next=steps.find(s=>!sent[s.id]);
   let h=`<section class="next">${next?`<small>Your next step</small><h2>${fl(next.country)}${esc(next.kind==="Apply online"?"Apply to":"Email")} ${esc(next.who)}, ${esc(next.where)}</h2><p>${esc(next.why)}</p>`
     :`<small>Batch done</small><h2>All sent. Now wait for replies.</h2><p>When someone answers, paste it to Claude and it will write your reply. If nobody answers in 10 days, ask Claude for follow-ups and batch 2.</p>`}</section>
   <div class="bar"><i style="width:${steps.length?100*done/steps.length:0}%"></i></div><div class="count">${done} of ${steps.length} done</div>
@@ -167,10 +170,12 @@ function planView(){
           :`<a class="btn main" data-open="${st.id}" href="${esc(st.page)}" target="_blank" rel="noopener">Open application</a>`}
         ${st.kit?`<a class="btn main" href="#kit=${st.id}">Copy-paste page</a>`:""}
         <button class="btn ${isDone?"ok":""}" data-sent="${st.id}">${isDone?"Sent ✓":"Mark as sent"}</button>
+        <button class="btn" data-skip="${st.id}" title="Not applying, take it off my list">Cross out</button>
       </div>
       ${st.body?`<details class="preview"><summary>${apply(st)?"Read the cover letter":"Read the email"}</summary><pre${/[؀-ۿ]/.test(st.body)?' dir="rtl" style="text-align:right"':''}>${apply(st)?"":`Subject: ${esc(st.subject)}\n\n`}${esc(st.body)}</pre></details>`:""}
     </div></article>`;
   });
+  if(crossed.length)h+=`<details class="preview" style="margin:14px 0"><summary>Crossed out (${crossed.length}), tap to bring one back</summary>${crossed.map(st=>`<div class="how" style="display:flex;justify-content:space-between;gap:10px;align-items:center"><span>${fl(st.country)}${esc(st.who)}, ${esc(st.where)}</span><button class="btn" data-skip="${st.id}">Bring back</button></div>`).join("")}</details>`;
   h+=`<h3>Visa, in one line each</h3><div class="how visa"><b>Austria</b> is the easiest, you can file via Istanbul. <b>Germany</b>, register on the embassy waitlist as soon as you have any offer. <b>Netherlands</b>, the entry visa for Iranians was suspended in August, ask the university early.</div>`;
   return h;
 }
@@ -259,6 +264,7 @@ function render(){
   document.querySelectorAll("[data-copyreply]").forEach(b=>b.onclick=()=>{const st=D.plan.steps.find(s=>s.id===b.dataset.copyreply);copy(st.reply_body,"Reply copied")});
   document.querySelectorAll("[data-fureply]").forEach(b=>b.onclick=()=>{const id=b.dataset.fureply;replied[id]=replied[id]?false:new Date().toISOString();save();logEvent("replied",id,!!replied[id]);render()});
   document.querySelectorAll("[data-fufollow]").forEach(b=>b.onclick=()=>{const id=b.dataset.fufollow;followed[id]=followed[id]?false:new Date().toISOString();save();logEvent("followed",id,!!followed[id]);render()});
+  document.querySelectorAll("[data-skip]").forEach(b=>b.onclick=()=>{const id=b.dataset.skip,now=!isSkipped(id);skipped[id]=now;save();logEvent("skipped",id,now);render()});
   document.querySelectorAll("[data-sent]").forEach(b=>b.onclick=()=>{const id=b.dataset.sent;sent[id]=!sent[id];save();logEvent("sent",id,!!sent[id]);render()});
   document.querySelectorAll("[data-open]").forEach(a=>a.addEventListener("click",()=>logEvent("opened",a.dataset.open,true)));
 }

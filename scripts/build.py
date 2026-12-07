@@ -130,7 +130,7 @@ def main():
             st["subject"] = lines[1].replace("Subject:", "").strip()
             st["body"] = "\n".join(lines[2:]).strip()
     prog = load(ROOT / "data" / "progress.json", {})
-    snapshot = {k: prog.get(k, {}) for k in ("sent", "replied", "followed")}
+    snapshot = {k: prog.get(k, {}) for k in ("sent", "replied", "followed", "skipped")}
     payload = json.dumps({"progress": snapshot, "positions": items, "countries": countries, "updated": today, "statuses": STATUSES, "leads": leads, "plan": plan}, ensure_ascii=False)
     page = TEMPLATE.read_text(encoding="utf8").replace("/*DATA*/null", payload.replace("</", "<\\/"))
     (ROOT / "index.html").write_text(page, encoding="utf8")
