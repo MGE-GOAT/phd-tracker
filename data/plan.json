@@ -2563,7 +2563,7 @@
    "who": "Prof. Dr. Steffen Leonhardt (contact also Prof. Dr. Marian Walter)",
    "where": "RWTH Aachen University, Chair for Medical Information Technology (MedIT), Helmholtz Institute for Biomed",
    "why": "Unobtrusive everyday monitoring of heart and respiration, cardiorespiratory models, sensor fusion with signal processing and ML, artefact reduction. E13 100%, 3 years plus 2. The closest bioelectric match found.",
-   "kind": "Apply by post",
+   "kind": "Apply by email",
    "page": "https://www.rwth-aachen.de/go/id/kbag/file/V000011724/",
    "match": 8,
    "chance": 3,
@@ -2571,9 +2571,10 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "deadline": "2027-01-11",
-   "note": "Letter in German, postal only to Pauwelsstr. 20, 52074 Aachen, no photo. Post it by mid-December. It also asks to be considered for V000011723.",
+   "note": "The advert text says post only, but the Jetzt bewerben button on the RWTH job page is an email to medit@hia.rwth-aachen.de, so email the application. The email is in German and asks them to say if they also need paper. Attach the three PDFs from Downloads/Aachen-upload (Anschreiben, CV, transcripts). No photo. One email covers both posts, V000011724 and V000011723. Do it before 11 Jan, the sooner the better.",
    "hot": true,
-   "email": "cover_rwth_leonhardt.txt"
+   "email": "email_rwth_leonhardt.txt",
+   "address": "medit@hia.rwth-aachen.de"
   },
   {
    "id": "rwth_leonhardt_general",
@@ -2590,7 +2591,7 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "deadline": "2027-01-11",
-   "note": "Postal application, German required, teaching duties.",
+   "note": "Same chair and same email as the RUMPS card above. One email covers both posts, nothing separate to send. Cross this card out once the RUMPS email is sent.",
    "hot": false
   },
   {
