@@ -129,9 +129,9 @@
   "erasmus_retina": "2026-12-07T08:25:50.118Z",
   "ignidte_apply": "2026-12-07T08:37:43.640Z",
   "hannover_mail": "2026-12-07T08:41:57.294Z",
-  "hannover_apply": "2026-12-07T08:58:32.131Z"
+  "hannover_apply": "2026-12-07T09:01:49.515Z"
  },
- "updated": "2026-12-07T08:58:35.426Z",
+ "updated": "2026-12-07T09:01:52.720Z",
  "log": [
   {
    "kind": "sent",
@@ -1086,6 +1086,12 @@
    "id": "hannover_apply",
    "on": true,
    "at": "2026-12-07T08:58:32.131Z"
+  },
+  {
+   "kind": "opened",
+   "id": "hannover_apply",
+   "on": true,
+   "at": "2026-12-07T09:01:49.515Z"
   }
  ],
  "skipped": {
