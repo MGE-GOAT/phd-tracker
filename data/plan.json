@@ -2682,6 +2682,133 @@
     "filesNote": "On your computer these are in Downloads/Erasmus-upload.",
     "letter": true
    }
+  },
+  {
+   "id": "eth_sipl_neuromotor",
+   "batch": 2,
+   "country": "Switzerland",
+   "who": "Sensing, Interaction & Perception Lab (ETH Zürich)",
+   "where": "ETH Zürich, Department of Computer Science, Sensing, Interaction & Perception Lab",
+   "why": "Fully funded PhD decoding muscle signals (surface EMG) with signal processing and machine learning, combined with egocentric vision, for robot teleoperation. EMG varies across users, sessions and electrode placement, which is the same kind of problem as your microphone shift. The advert says it is not biomedical and has no health focus, and it asks for an excellent master's degree. Backup country, not one of your three.",
+   "kind": "Apply online",
+   "hot": true,
+   "page": "https://jobs.ethz.ch/job/view/JOPG_ethz_fEsJT6dU0XVbGPtHhO",
+   "email": "cover_eth_sipl.txt",
+   "match": 7,
+   "chance": 3,
+   "approved": "check",
+   "verified": "2026-12-07",
+   "competition": "High",
+   "note": "Open until filled, no deadline, reviews are rolling so apply soon. Upload in the ETH portal only, applications emailed to the lab are ignored. Motivation letter of at most one page, CV, BSc and MSc transcripts, and one or two referees with a PhD. Nothing in the advert asks for an English test. Switzerland is a labelled backup.",
+   "kit": {
+    "title": "ETH Zürich, Doctoral Student in Neuromotor Interfaces (EMG and egocentric vision)",
+    "intro": "Open until filled. Press Open the application form, then Apply online now on the ETH page and upload the three PDFs. I have not seen the ETH portal form itself, so if a field is not covered here send a screenshot. Do not email the lab, those emails are ignored.",
+    "blocks": [
+     {
+      "heading": "Your details",
+      "note": "Date of birth, phone and home address are yours to type, they are saved only in your browser.",
+      "fields": [
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Email",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "private": true,
+        "hint": "Yours to type"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "private": true,
+        "hint": "Yours to type"
+       },
+       {
+        "label": "Street and postal code",
+        "value": "",
+        "private": true,
+        "hint": "Yours to type"
+       },
+       {
+        "label": "Highest degree",
+        "value": "MSc in Biomedical Engineering, Sharif University of Technology, requirements completed 23 September 2026"
+       }
+      ]
+     },
+     {
+      "heading": "References",
+      "note": "ETH wants one or two academic referees who hold a PhD. Both of yours do.",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Associate Professor, Department of Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis. hoda@sharif.edu",
+        "multiline": true,
+        "rows": 3
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Associate Professor, Department of Electrical Engineering, Sharif University of Technology. I was his teaching assistant in the Biomedical Engineering Laboratory. jahed@sharif.edu",
+        "multiline": true,
+        "rows": 3
+       }
+      ]
+     },
+     {
+      "heading": "Links",
+      "note": "The portal asks for an optional GitHub link or website.",
+      "fields": [
+       {
+        "label": "GitHub",
+        "value": "https://github.com/MGE-GOAT"
+       },
+       {
+        "label": "Personal site",
+        "value": "https://mge-goat.github.io/"
+       },
+       {
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/mahrad-ghazli-679703240"
+       }
+      ]
+     }
+    ],
+    "files": [
+     {
+      "slot": "Motivation letter",
+      "file": "1_Motivation_letter.pdf",
+      "note": "1 page"
+     },
+     {
+      "slot": "Curriculum vitae",
+      "file": "2_CV.pdf",
+      "note": "one-page academic CV"
+     },
+     {
+      "slot": "University transcripts of records, Bachelor's and Master's",
+      "file": "3_Transcripts_BSc_and_MSc.pdf",
+      "note": "MSc transcript, official Azad BSc degree, BSc grades in English"
+     }
+    ],
+    "filesNote": "On your computer these are in Downloads/ETH-upload.",
+    "letter": true
+   }
   }
  ]
 }

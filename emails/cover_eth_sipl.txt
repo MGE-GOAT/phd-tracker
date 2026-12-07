@@ -1,0 +1,17 @@
+To: ETH Zürich job portal (jobs.ethz.ch), Sensing, Interaction & Perception Lab. Applications sent to the lab email are ignored, upload everything in the portal.
+Subject: Motivation letter, Doctoral Student in Neuromotor Interfaces, EMG and egocentric vision
+
+Dear members of the Sensing, Interaction & Perception Lab,
+
+I am applying for the doctoral position on neuromotor interfaces that combine surface EMG and egocentric vision. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, in the bioelectric track.
+
+I have not worked with EMG, egocentric vision or robotics yet, so I want to show the closest things I have built. For my thesis I made Noban, an always-on assistant for older adults. A 75k-parameter int8 model runs in real time on a Raspberry Pi and listens through MEMS microphones on a hardware audio interface. A second pipeline runs a YOLO and RTMPose pose model on a Raspberry Pi 4. Real-time sensing from physical sensors, signal acquisition and embedded inference are the work I know best.
+
+The part of your project that matches my research most is robustness across users and sessions. Noban worked on its training data and then failed on the device's own microphone, and I spent the following months measuring why. My manuscript shows that one bench measurement of a microphone predicts how much a model will degrade on it, across 102 microphones, and that the same measurement sizes the augmentation the model needs. EMG has the same problem with electrode placement, skin contact and different users. I would like to bring this measure-first approach to neuromotor decoding.
+
+My strengths are signal processing from the bioelectric coursework, including bio-instrumentation and neural modeling, Python with PyTorch and TensorFlow, careful evaluation with grouped cross-validation and repeated runs, and building complete systems. My thesis led to two conference papers, one accepted at ICBME 2026 and one submitted to ICEE 2027, and my code is open at github.com/MGE-GOAT. I would learn EMG acquisition, robotics and egocentric vision in the lab. My English is fluent.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com
