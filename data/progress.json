@@ -129,9 +129,10 @@
   "erasmus_retina": "2026-12-07T08:25:50.118Z",
   "ignidte_apply": "2026-12-07T08:37:43.640Z",
   "hannover_mail": "2026-12-07T08:41:57.294Z",
-  "hannover_apply": "2026-12-07T09:01:49.515Z"
+  "hannover_apply": "2026-12-07T09:01:49.515Z",
+  "salzburg_ai_apply": "2026-12-07T09:05:00.150Z"
  },
- "updated": "2026-12-07T09:03:08.920Z",
+ "updated": "2026-12-07T09:05:03.889Z",
  "log": [
   {
    "kind": "sent",
@@ -1098,6 +1099,12 @@
    "id": "jku_sp",
    "on": true,
    "at": "2026-12-07T09:03:05.084Z"
+  },
+  {
+   "kind": "opened",
+   "id": "salzburg_ai_apply",
+   "on": true,
+   "at": "2026-12-07T09:05:00.150Z"
   }
  ],
  "skipped": {
