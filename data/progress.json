@@ -131,9 +131,10 @@
   "hannover_mail": "2026-12-07T08:41:57.294Z",
   "hannover_apply": "2026-12-07T09:05:16.720Z",
   "salzburg_ai_apply": "2026-12-07T09:15:28.006Z",
-  "leiden_apply": "2026-12-07T09:05:46.802Z"
+  "leiden_apply": "2026-12-07T09:05:46.802Z",
+  "rwth_leonhardt_general": "2026-12-07T09:22:55.467Z"
  },
- "updated": "2026-12-07T09:15:31.433Z",
+ "updated": "2026-12-07T09:22:59.314Z",
  "log": [
   {
    "kind": "sent",
@@ -1130,6 +1131,12 @@
    "id": "salzburg_ai_apply",
    "on": true,
    "at": "2026-12-07T09:15:28.006Z"
+  },
+  {
+   "kind": "opened",
+   "id": "rwth_leonhardt_general",
+   "on": true,
+   "at": "2026-12-07T09:22:55.467Z"
   }
  ],
  "skipped": {
