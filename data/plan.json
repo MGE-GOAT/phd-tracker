@@ -2345,7 +2345,7 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "deadline": "2026-12-10",
-   "note": "Apply in the recruitment system and pick DC3. Upload Ghazli_CV, Ghazli_MotivationLetter, Ghazli_ResearchProposal (proposal_ignidte_dc3.txt, check it against the DC3 sheet first), transcripts with certified English translations. Iranian documents may need embassy legalisation. The call requires you to disclose any generative AI tool used for your documents, so state that Claude helped draft the letter and proposal.",
+   "note": "Apply in the recruitment system and pick DC3. Upload Ghazli_CV, Ghazli_MotivationLetter, Ghazli_ResearchProposal (2 pages, about DC3, read it and change anything that is not what you would do), degree and transcripts with certified English translations, and proof of residence covering Dec 2023 to Dec 2026 (MSCA mobility rule, one document is not enough). If the MSc certificate is not issued yet, upload a signed and stamped confirmation letter from Sharif under the degree section. Name the generative AI tool used (Claude helped draft the letter and proposal). Iranian documents may need legalisation. Questions: phd-ignidte@i-med.ac.at.",
    "email": "cover_ignidte_motivation.txt"
   },
   {

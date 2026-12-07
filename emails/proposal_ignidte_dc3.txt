@@ -20,7 +20,7 @@ Objective 3. Risk assessment and clinical value
 Combine the ECG representation with routine clinical variables to predict microvascular injury and, where follow-up exists, outcomes. Report calibration, decision curves and performance per subgroup. Use explainability methods to check that the model relies on ECG features cardiologists recognise, such as ST-segment resolution and Q-wave patterns.
 
 Methods and data
-Retrospective STEMI cohort from the Department of Cardiology with paired ECG and cardiac MR (with radiology for MR labels), plus public ECG data for pre-training. Python with PyTorch, reproducible pipelines, and pre-registered evaluation splits. Ethics and data protection follow the clinic's approvals.
+The project uses a retrospective STEMI cohort with paired ECG and cardiac MR from the Departments of Cardiology and Radiology, as described in the DC3 project, plus public ECG data for pre-training. Python with PyTorch, reproducible pipelines, and pre-registered evaluation splits. Ethics and data protection follow the clinic's approvals.
 
 Expected outcomes
 An ECG model for microvascular injury that is validated across acquisition settings, a measurement protocol that predicts when an ECG model will degrade on a new system, and at least three first-author papers in cardiology and medical AI venues.
