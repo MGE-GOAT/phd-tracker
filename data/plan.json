@@ -1026,7 +1026,112 @@
    "verified": "2026-12-02",
    "competition": "Medium",
    "latest": "bird and wildlife sound recognition, low-power and low-tech devices",
-   "note": "Needs a 1-page motivation letter, a 1-page research statement, a full CV and two referees. They want shown interest in animal sound, and they say they do not want LLMs in the project, so leave the LLM work out. Kit coming next."
+   "note": "Vacancy ID 17078. Needs a 1-page motivation letter, a 1-page research statement, a full CV with links to publications and the names and emails of two referees who agreed to be contacted. The advert says they do not want LLMs used in the project. The letter says openly that you have no animal sound experience yet.",
+   "email": "cover_leiden.txt",
+   "kit": {
+    "title": "Leiden University, PhD in Audio Machine Learning for Low-Tech Hardware (17078)",
+    "intro": "Deadline 18 December. Press Open the application form, then the blue Apply button. The form fields are not visible without starting, so if one is not covered here send a screenshot.",
+    "blocks": [
+     {
+      "heading": "Your details",
+      "note": "Date of birth and phone are yours to type.",
+      "fields": [
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Email",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "private": true,
+        "hint": "Yours to type, it is saved only in your browser"
+       }
+      ]
+     },
+     {
+      "heading": "Referees",
+      "note": "Names and emails only. Check that both agreed to be contacted.",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Associate Professor, Department of Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis. hoda@sharif.edu",
+        "multiline": true,
+        "rows": 3
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Associate Professor, Department of Electrical Engineering, Sharif University of Technology. I was his teaching assistant in the Biomedical Engineering Laboratory. jahed@sharif.edu",
+        "multiline": true,
+        "rows": 3
+       }
+      ]
+     },
+     {
+      "heading": "Research statement, text",
+      "note": "The same text is in the PDF. Copy it only if the form has a text box.",
+      "fields": [
+       {
+        "label": "Research statement",
+        "value": "Research statement\nAnimal sound recognition on old smartphones, a measurement-first approach\n\nQuestion\nCan a small audio model, running on a phone that would otherwise be thrown away, recognise animal sounds well enough to help monitor biodiversity? Two things make this hard. The model must be small enough to run on old processors without a GPU, and old phones differ from each other, so a model tuned on one microphone may fail on another.\n\nApproach\n1. Measure the hardware. In my thesis work, a short bench sweep through a microphone gave one severity number that ranked how much a model would degrade on that microphone, across 102 microphones. I would repeat this on a set of old phones and test whether the number also ranks the loss of an animal sound classifier. This is an open question, because animal sounds differ from speech in spectrum and loudness.\n2. Build a small baseline. Train compact convolutional models on public bird sound collections such as Xeno-canto, and compare size, speed and accuracy with the large models used today. This comparison makes the low-tech claim concrete.\n3. Close the phone gap cheaply. Use the measured severity to decide how much augmentation a phone needs, and compare this with recording a small amount of new audio through each phone. The result tells a project which phones are usable before anyone trains a model for them.\n4. Run it on the device. Quantise the model, run it on several old Android phones, and measure battery use, memory and delay. Other low-tech platforms named in the project, such as game consoles, would follow the same steps if the team wants them.\n5. Trial with users. Work with the permacomputing researcher and the Naturalis team to test with real user groups, and change the design from what they report.\n\nExpected results\nAn open method and code base that run animal sound recognition on old phones, a bench check that predicts whether a given phone is good enough, and two first-author papers.\n\nLimits\nI have not worked with animal sounds before, so the first months would go to learning the data and the species with Dr. Stowell's group. This plan is a starting point that I would change together with the team. It does not use language models.",
+        "multiline": true,
+        "rows": 14
+       }
+      ]
+     },
+     {
+      "heading": "Links",
+      "fields": [
+       {
+        "label": "GitHub",
+        "value": "https://github.com/MGE-GOAT"
+       },
+       {
+        "label": "Personal site",
+        "value": "https://mge-goat.github.io/"
+       },
+       {
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/mahrad-ghazli-679703240"
+       }
+      ]
+     }
+    ],
+    "files": [
+     {
+      "slot": "Motivation letter",
+      "file": "1_Motivation_letter.pdf",
+      "note": "1 page"
+     },
+     {
+      "slot": "Research statement",
+      "file": "2_Research_statement.pdf",
+      "note": "1 page"
+     },
+     {
+      "slot": "Full CV with links",
+      "file": "3_CV.pdf",
+      "note": "one-page academic CV"
+     }
+    ],
+    "filesNote": "On your computer these are in Downloads/Leiden-upload.",
+    "letter": true
+   }
   },
   {
    "id": "salzburg_ai_apply",
@@ -1044,7 +1149,80 @@
    "approved": "check",
    "verified": "2026-12-02",
    "competition": "Medium",
-   "note": "Reference FB AI/HI / 2026 / 337. Application in English. They want maths, CS or data science or a closely related field, so the letter must argue the link."
+   "note": "Reference FB AI/HI / 2026 / 337. The advert wants ONE PDF in English with a short cover letter, a 1-page motivation letter with research interests, CV, Bachelor and Master certificates with grades, and the title page of the MSc thesis. That PDF is ready (9 pages). The MSc certificate is not issued yet, the short letter says so. The thesis title page is in Persian.",
+   "email": "cover_salzburg.txt",
+   "kit": {
+    "title": "University of Salzburg, PraeDoc in AI (FB AI/HI / 2026 / 337)",
+    "intro": "Deadline 16 December. Open the job portal, press Jetzt bewerben and upload the single PDF. I have not seen the portal form itself, so if a field is not covered here send a screenshot.",
+    "blocks": [
+     {
+      "heading": "Your details",
+      "note": "Date of birth and phone are yours to type.",
+      "fields": [
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Email",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "private": true,
+        "hint": "Yours to type, it is saved only in your browser"
+       },
+       {
+        "label": "Highest degree",
+        "value": "MSc in Biomedical Engineering, Sharif University of Technology, requirements completed 23 September 2026"
+       },
+       {
+        "label": "Earliest start",
+        "value": "As soon as possible after the visa"
+       }
+      ]
+     },
+     {
+      "heading": "Links",
+      "fields": [
+       {
+        "label": "GitHub",
+        "value": "https://github.com/MGE-GOAT"
+       },
+       {
+        "label": "Personal site",
+        "value": "https://mge-goat.github.io/"
+       },
+       {
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/mahrad-ghazli-679703240"
+       }
+      ]
+     }
+    ],
+    "files": [
+     {
+      "slot": "Application, one PDF",
+      "file": "Ghazli_Application_Salzburg_FB-AIHI-2026-337.pdf",
+      "note": "short cover letter, motivation letter, CV, transcripts and BSc degree, MSc thesis title page"
+     }
+    ],
+    "filesNote": "On your computer this is in Downloads/Salzburg-upload.",
+    "letter": true
+   }
   },
   {
    "id": "umcg_radiology_apply",
@@ -2419,9 +2597,78 @@
    "verified": "2026-12-03",
    "competition": "Medium",
    "deadline": "2026-12-08",
-   "note": "Deadline 8 Dec.",
+   "note": "Deadline 8 Dec. The form has two steps, personal details and then two uploads, a CV and a cover letter.",
    "hot": true,
-   "email": "cover_erasmus_retina.txt"
+   "email": "cover_erasmus_retina.txt",
+   "kit": {
+    "title": "Erasmus MC, AI-based retinal imaging PhD (vacancy 4190)",
+    "intro": "Deadline 8 December. Press Open the application form. Step 1 is your personal details, step 2 is two uploads. Nothing else is asked.",
+    "blocks": [
+     {
+      "heading": "Your details",
+      "note": "Date of birth and phone are yours to type.",
+      "fields": [
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Email",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "private": true,
+        "hint": "Yours to type, it is saved only in your browser"
+       }
+      ]
+     },
+     {
+      "heading": "Links",
+      "fields": [
+       {
+        "label": "GitHub",
+        "value": "https://github.com/MGE-GOAT"
+       },
+       {
+        "label": "Personal site",
+        "value": "https://mge-goat.github.io/"
+       },
+       {
+        "label": "LinkedIn",
+        "value": "https://www.linkedin.com/in/mahrad-ghazli-679703240"
+       }
+      ]
+     }
+    ],
+    "files": [
+     {
+      "slot": "CV",
+      "file": "2_CV.pdf",
+      "note": "one-page academic CV"
+     },
+     {
+      "slot": "Cover letter",
+      "file": "1_Cover_letter.pdf",
+      "note": "one page, mentions that transcripts are available on request"
+     }
+    ],
+    "filesNote": "On your computer these are in Downloads/Erasmus-upload.",
+    "letter": true
+   }
   }
  ]
 }

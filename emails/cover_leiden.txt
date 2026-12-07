@@ -1,0 +1,17 @@
+To: Leiden University application portal on AcademicTransfer, vacancy 17078 (questions to Dr. Dan Stowell, d.stowell@liacs.leidenuniv.nl)
+Subject: Motivation letter, PhD in Audio Machine Learning for Low-Tech Hardware (vacancy 17078)
+
+Dear Dr. Stowell,
+
+I am applying for the PhD position on audio machine learning for low-tech hardware. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, in the bioelectric track.
+
+The part of the position that I know best is making a small audio model work on hardware that nobody tuned it for. For my thesis I built Noban, an always-on voice assistant for older adults, around a 75k-parameter int8 model that runs in real time on a Raspberry Pi. The whole pipeline is in C++ and TensorFlow Lite, and I tested it in continuous use for five weeks. The model worked on its training data and then failed on the device's own microphone. I spent the following months measuring why. My manuscript shows that one bench measurement of a microphone predicts how much a model will degrade on it, across 102 microphones. Old smartphones differ from each other in exactly this way, and I would like to bring this measurement to bioacoustics.
+
+I should be clear about what I have not done. I have not worked with animal sounds or biodiversity data, and I cannot point to earlier work in that area. I am curious about the problem, and I would start by learning the species, the recordings and the questions that the Naturalis researchers care about. My strengths are Python with PyTorch and TensorFlow, embedded deployment and careful evaluation. I was a teaching assistant in the Biomedical Engineering Laboratory at Sharif, so working with students is familiar to me.
+
+My thesis led to two conference papers, one accepted at ICBME 2026 and one submitted to ICEE 2027, and my code is open at github.com/MGE-GOAT. My English is fluent. My CV, my research statement and the names of two referees are in the application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

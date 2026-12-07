@@ -1,0 +1,21 @@
+To: Leiden University application portal on AcademicTransfer, vacancy 17078
+Subject: Research statement, animal sound recognition on old smartphones
+
+Research statement
+Animal sound recognition on old smartphones, a measurement-first approach
+
+Question
+Can a small audio model, running on a phone that would otherwise be thrown away, recognise animal sounds well enough to help monitor biodiversity? Two things make this hard. The model must be small enough to run on old processors without a GPU, and old phones differ from each other, so a model tuned on one microphone may fail on another.
+
+Approach
+1. Measure the hardware. In my thesis work, a short bench sweep through a microphone gave one severity number that ranked how much a model would degrade on that microphone, across 102 microphones. I would repeat this on a set of old phones and test whether the number also ranks the loss of an animal sound classifier. This is an open question, because animal sounds differ from speech in spectrum and loudness.
+2. Build a small baseline. Train compact convolutional models on public bird sound collections such as Xeno-canto, and compare size, speed and accuracy with the large models used today. This comparison makes the low-tech claim concrete.
+3. Close the phone gap cheaply. Use the measured severity to decide how much augmentation a phone needs, and compare this with recording a small amount of new audio through each phone. The result tells a project which phones are usable before anyone trains a model for them.
+4. Run it on the device. Quantise the model, run it on several old Android phones, and measure battery use, memory and delay. Other low-tech platforms named in the project, such as game consoles, would follow the same steps if the team wants them.
+5. Trial with users. Work with the permacomputing researcher and the Naturalis team to test with real user groups, and change the design from what they report.
+
+Expected results
+An open method and code base that run animal sound recognition on old phones, a bench check that predicts whether a given phone is good enough, and two first-author papers.
+
+Limits
+I have not worked with animal sounds before, so the first months would go to learning the data and the species with Dr. Stowell's group. This plan is a starting point that I would change together with the team. It does not use language models.

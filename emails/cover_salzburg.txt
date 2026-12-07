@@ -1,0 +1,17 @@
+To: University of Salzburg job portal, reference FB AI/HI / 2026 / 337 (questions to Prof. Susanne Saminger-Platz, susanne.saminger-platz@plus.ac.at)
+Subject: Motivation letter, PraeDoc position in Artificial Intelligence, reference FB AI/HI / 2026 / 337
+
+Dear Prof. Saminger-Platz,
+
+I am applying for the PraeDoc position in your working group. My MSc is in Biomedical Engineering (bioelectric track) from Sharif University of Technology. It is not in mathematics or computer science, so I want to show why the position fits my work.
+
+My research interest is learning that keeps working when the data no longer matches training. It began on a real device. For my thesis I built Noban, an always-on voice assistant for older adults, around a 75k-parameter int8 model that runs on a Raspberry Pi. The model worked on its training data and then fired nearly three times as often on the device's own microphone. I spent the following months measuring why. My manuscript shows that one bench measurement of a microphone's frequency response ranks how much a model degrades on it, across 102 microphones and several architectures, and that the same measurement sizes the augmentation the model needs. This is out-of-distribution learning with domain knowledge in it, because the shift is a known physical filter and not an unknown change in the data.
+
+What I would like to study in your group is the question my work leaves open. My measurement says which microphones are hard, but it does not say how sure the model should be on a new one. I would like to ask whether uncertainty estimates can use a measured shift like this, so that a deployed model can tell when it should not be trusted.
+
+My background is stronger on the engineering side than on theory. I took courses in statistical learning and digital signal processing, I work in Python with PyTorch and TensorFlow, and I evaluate with grouped cross-validation and repeated runs. I have not worked on causal learning or learning theory, and I would learn them from your group. My thesis led to two conference papers, one accepted at ICBME 2026 and one submitted to ICEE 2027. My English is fluent and my German is intermediate.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com
