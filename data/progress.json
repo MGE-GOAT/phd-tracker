@@ -133,9 +133,10 @@
   "salzburg_ai_apply": "2026-12-07T09:15:28.006Z",
   "leiden_apply": "2026-12-07T09:05:46.802Z",
   "rwth_leonhardt_general": "2026-12-07T09:25:24.824Z",
-  "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z"
+  "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
+  "univie_golestani": "2026-12-07T09:36:58.177Z"
  },
- "updated": "2026-12-07T09:29:10.201Z",
+ "updated": "2026-12-07T09:37:01.365Z",
  "log": [
   {
    "kind": "sent",
@@ -1156,6 +1157,12 @@
    "id": "rwth_leonhardt_rumps",
    "on": true,
    "at": "2026-12-07T09:29:07.060Z"
+  },
+  {
+   "kind": "opened",
+   "id": "univie_golestani",
+   "on": true,
+   "at": "2026-12-07T09:36:58.177Z"
   }
  ],
  "skipped": {
