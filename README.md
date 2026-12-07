@@ -1,6 +1,6 @@
 # PhD tracker
 
-Last updated 2026-12-03. Open `index.html` for the full view with filters.
+Last updated 2026-12-07. Open `index.html` for the full view with filters.
 
 ## Countries
 
@@ -32,7 +32,6 @@ Last updated 2026-12-03. Open `index.html` for the full view with filters.
 
 | Deadline | Fit | Status | Country | Institution | PI | Position |
 |---|---|---|---|---|---|---|
-| 2026-12-06 | 9 | new | Germany | Ulm University | Prof. Dr. Fabian Just | [Doctoral student, Wearable Knee Orthosis for Personalized Rehabilitation](https://www.uni-ulm.de/in/bmt/institut/stellenangebote/wearable-knee-orthosis/) |
 | 2026-12-08 | 6 | new | Netherlands | Erasmus MC (University Medical Center Rotterdam) | Dr. Danilo Andrade De Jesus (Assistant Professor of AI and Medical Image Analysis in Ophthalmology) | [PhD Candidate in AI-Based Retinal Imaging for Retinitis Pigmentosa](https://www.werkenbijerasmusmc.nl/en/vacancy/1358429/phd-candidate-ai-based-retinal-imaging-retinitis-pigmentosa-4190) |
 | 2026-12-10 | 6 | new | Austria | Medical University of Innsbruck / University of Innsbruck | Prof. Clemens Dlaska (DC3), Prof. Daniel Baumgarten (DC10) | [IGNIDTE doctoral candidates, 12 projects; best fits DC3 (multimodal deep learning risk after STEMI, Dlaska/Mayr) and DC10 (magnetorelaxometry imaging with deep-learning reconstruction, Baumgarten/Grams)](https://ignidte.i-med.ac.at/apply/) |
 | 2026-12-15 | 7 | new | Austria | JKU Linz, Institute of Signal Processing | Assoz.Univ.-Prof. Michael Lunglmayr | [Project staff with master's degree in research, doctoral position, advert 38200-2026-002208](https://karriere.jku.at/hcm/jobexchange/showJobOfferList.do?lang=en) |
@@ -44,6 +43,7 @@ Last updated 2026-12-03. Open `index.html` for the full view with filters.
 | rolling | 8 | new | Germany | Karlsruhe Institute of Technology (KIT) | Prof. Dr. Michael Beigl | [Toolchain for Wearable Computing and Hardware Development (full time, E13 payment)](https://www.teco.kit.edu/jobs/phd-position-toolchain-for-wearable-computing-full-time-e13-payment) |
 | 2026-11-26 | 9 | expired | Sweden | KTH Royal Institute of Technology | Associate Professor Seraina Dual (KTH), co-supervised with Associate Professor Eric Rullman (Karolinska Institute) | [Doctoral student in Wearable Biofeedback Systems for Cardiovascular Health](https://www.kth.se/lediga-jobb/984498?l=en) |
 | 2026-11-30 | 7 | expired | Switzerland | University of Bern | Group not named in the advert | [PhD in Machine Learning in Medicine](https://jobs.unibe.ch/job-vacancies/phd-in-machine-learning-in-medicine/6a1bff95-646a-4364-bcbc-44573750bc5f) |
+| 2026-12-06 | 9 | expired | Germany | Ulm University | Prof. Dr. Fabian Just | [Doctoral student, Wearable Knee Orthosis for Personalized Rehabilitation](https://www.uni-ulm.de/in/bmt/institut/stellenangebote/wearable-knee-orthosis/) |
 | 2026-12-06 | 8 | skip | Netherlands | University of Amsterdam (UvA) | Dr. Vlad Niculae, Dr. Wilker Aziz | [2 PhDs in NLP: LLM Reasoning for Uncertainty Communication and Explanation in Healthcare (15645)](https://www.academictransfer.com/en/jobs/365548/2-phds-in-nlp-llm-reasoning-for-uncertainty-communication-and-explanation-in-healthcare/) |
 | 2026-12-07 | 5 | skip | Germany | LMU Munich and TU Munich, Munich Center for Machine Learning (MCML) | Multiple PIs (matchmaking) | [MCML Call for Fully Funded PhD Positions 2027](https://mcml.ai/opportunities/for-phd-applicants/phd2027/) |
 | 2026-12-14 | 6 | skip | Netherlands | Eindhoven University of Technology (TU/e) | Dr.ir. Sander Stuijk | [PhD in Computer Architecture for Real-Time AI at the Edge (2026/752)](https://www.academictransfer.com/en/jobs/365824/phd-in-computer-architecture-for-real-time-ai-at-the-edge/) |

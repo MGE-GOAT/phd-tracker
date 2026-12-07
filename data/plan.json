@@ -1029,24 +1029,6 @@
    "note": "Needs a 1-page motivation letter, a 1-page research statement, a full CV and two referees. They want shown interest in animal sound, and they say they do not want LLMs in the project, so leave the LLM work out. Kit coming next."
   },
   {
-   "id": "tuwien_drone_mail",
-   "batch": 1,
-   "country": "Austria",
-   "who": "Dr. Reza Farahani",
-   "where": "TU Wien, Distributed Systems Group",
-   "why": "EdgeAI-Drone pre-doc project assistant, quantized model inference on embedded devices across edge and cloud. 36 months, 30 hours a week, start January 2027. Official advert not posted yet, he collects CVs by email.",
-   "kind": "Email",
-   "hot": true,
-   "page": "https://informatics.tuwien.ac.at/news/3280",
-   "address": "r.farahani@dsg.tuwien.ac.at",
-   "match": 7,
-   "chance": 5,
-   "approved": "check",
-   "verified": "2026-12-02",
-   "competition": "Medium",
-   "note": "Send one PDF (letter plus CV). It uses vision, not audio, and the degree list is computer science or computer engineering. Email draft coming."
-  },
-  {
    "id": "salzburg_ai_apply",
    "batch": 1,
    "country": "Austria",
