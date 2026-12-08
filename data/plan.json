@@ -1013,7 +1013,7 @@
      },
      {
       "heading": "TAB 3, Berufsausbildung: Praktika and Ausbildungen (internships, vocational training): skip",
-      "note": "Leave these two blocks empty. Fill only the Studiengänge block below, it is on the same tab.",
+      "note": "Leave both blocks empty. Ausbildung means vocational training or an apprenticeship, and your CV lists no internship (Praktikum). Fill only the Studiengänge block below, it is on the same tab.",
       "fields": []
      },
      {
@@ -1076,30 +1076,64 @@
       "fields": [
        {
         "label": "#1 Ausgeübter Beruf (job)",
-        "value": "Embedded / ML Systems Engineer"
+        "value": "Applied AI Scientist (LLM agents and RAG systems)"
        },
        {
         "label": "#1 Unternehmen (company)",
-        "value": "Nobin, Tehran"
+        "value": "Peekage, remote (Canada)"
        },
        {
-        "label": "#1 Zeitraum von (from)",
-        "value": "10/2024"
+        "label": "#1 Zeitraum von (from, month and year)",
+        "value": "02/2026"
        },
        {
         "label": "#1 Zeitraum bis (to)",
-        "value": "11/2026",
-        "hint": "From your CV. If you still work there, leave the end date empty."
+        "value": "",
+        "hint": "Leave empty, you still work there"
+       },
+       {
+        "label": "#2 Ausgeübter Beruf (job)",
+        "value": "Full-Stack Engineer"
+       },
+       {
+        "label": "#2 Unternehmen (company)",
+        "value": "Spun Holding, Iran"
+       },
+       {
+        "label": "#2 Zeitraum von (from)",
+        "value": "04/2026"
+       },
+       {
+        "label": "#2 Zeitraum bis (to)",
+        "value": "",
+        "hint": "Leave empty, you still work there"
+       },
+       {
+        "label": "#3 Ausgeübter Beruf (job)",
+        "value": "Embedded / ML Systems Engineer"
+       },
+       {
+        "label": "#3 Unternehmen (company)",
+        "value": "Nobin, Tehran"
+       },
+       {
+        "label": "#3 Zeitraum von (from)",
+        "value": "10/2024"
+       },
+       {
+        "label": "#3 Zeitraum bis (to)",
+        "value": "11/2026"
        }
-      ]
+      ],
+      "note": "Three jobs from your CV, most relevant first. If you still work somewhere, leave Zeitraum bis empty, the form says so itself. #4 and #5 stay empty."
      },
      {
       "heading": "TAB 5, Sonstiges (other), the starred fields are required",
       "fields": [
        {
         "label": "Aktuelle Tätigkeit * (current activity)",
-        "value": "",
-        "hint": "Pick from the list. Berufstätig means employed, Arbeit suchend means job-seeking. Your CV says the Nobin job ended in November 2026, so choose what is true today."
+        "value": "Berufstätig",
+        "hint": "Pick from the list. Berufstätig means employed, you work at Peekage and Spun Holding."
        },
        {
         "label": "Arbeitsaufnahme mögl. ab (earliest start)",
