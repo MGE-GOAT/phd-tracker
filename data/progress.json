@@ -129,14 +129,14 @@
   "erasmus_retina": "2026-12-07T08:25:50.118Z",
   "ignidte_apply": "2026-12-07T08:37:43.640Z",
   "hannover_mail": "2026-12-07T08:41:57.294Z",
-  "hannover_apply": "2026-12-07T09:05:16.720Z",
+  "hannover_apply": "2026-12-08T07:23:57.067Z",
   "salzburg_ai_apply": "2026-12-07T09:15:28.006Z",
   "leiden_apply": "2026-12-07T09:05:46.802Z",
   "rwth_leonhardt_general": "2026-12-07T09:25:24.824Z",
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
   "univie_golestani": "2026-12-07T09:36:58.177Z"
  },
- "updated": "2026-12-07T09:37:01.365Z",
+ "updated": "2026-12-08T07:24:00.250Z",
  "log": [
   {
    "kind": "sent",
@@ -1163,6 +1163,12 @@
    "id": "univie_golestani",
    "on": true,
    "at": "2026-12-07T09:36:58.177Z"
+  },
+  {
+   "kind": "opened",
+   "id": "hannover_apply",
+   "on": true,
+   "at": "2026-12-08T07:23:57.067Z"
   }
  ],
  "skipped": {
