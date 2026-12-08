@@ -956,22 +956,19 @@
      },
      {
       "heading": "Wohnsitz (home address)",
-      "note": "Yours to type, saved only in your browser.",
+      "note": "Your address is filled in. Date of birth and phone are yours to type once, they are saved only in your browser.",
       "fields": [
        {
         "label": "Straße * (street)",
-        "value": "",
-        "private": true
+        "value": "10th West Street, Mehrabi, North Sazeman Barname, Ayatollah Kashani"
        },
        {
         "label": "Hausnummer * (house number)",
-        "value": "",
-        "private": true
+        "value": "Block 9, Flat 16"
        },
        {
         "label": "PLZ * (postal code)",
-        "value": "",
-        "private": true
+        "value": "1483993969"
        },
        {
         "label": "Ort * (city)",
@@ -1332,7 +1329,7 @@
     "blocks": [
      {
       "heading": "Persönliche Daten (personal data)",
-      "note": "Fields with a star are required. Date of birth, phone, street and postal code are yours to type, they are saved only in your browser.",
+      "note": "Your address is filled in. Date of birth and phone are yours to type once, they are saved only in your browser.",
       "fields": [
        {
         "label": "Vorname (first name) *",
@@ -1380,14 +1377,11 @@
        },
        {
         "label": "Straße & Nr. (street and number)",
-        "value": "",
-        "private": true,
-        "hint": "Not marked required"
+        "value": "Flat 16, Block 9, 10th West Street, Mehrabi, North Sazeman Barname, Ayatollah Kashani"
        },
        {
         "label": "Postleitzahl (postal code) *",
-        "value": "",
-        "private": true
+        "value": "1483993969"
        },
        {
         "label": "Stadt (city) *",
@@ -2881,7 +2875,7 @@
     "blocks": [
      {
       "heading": "Your details",
-      "note": "Date of birth, phone and home address are yours to type, they are saved only in your browser.",
+      "note": "Your address is filled in. Date of birth and phone are yours to type once, they are saved only in your browser.",
       "fields": [
        {
         "label": "First name",
@@ -2917,9 +2911,7 @@
        },
        {
         "label": "Street and postal code",
-        "value": "",
-        "private": true,
-        "hint": "Yours to type"
+        "value": "Flat 16, Block 9, 10th West Street, Mehrabi, North Sazeman Barname, Ayatollah Kashani, 1483993969, Tehran"
        },
        {
         "label": "Highest degree",
