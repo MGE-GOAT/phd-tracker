@@ -1170,7 +1170,7 @@
      },
      {
       "heading": "TAB 5, Anlagen (uploads), at the bottom of the same tab",
-      "note": "Upload in the field sonstige Dokumente *. If it accepts only one file, use the ALL_IN_ONE file.",
+      "note": "The field sonstige Dokumente * takes up to 10 files of 10 MB each, as pdf or jpg. Upload the three PDFs listed under Files to upload. Do not upload the ALL_IN_ONE file as well. Bewerbung pausieren saves your progress if you need to stop.",
       "fields": []
      },
      {
@@ -1206,11 +1206,6 @@
       "slot": "sonstige Dokumente *, file 3",
       "file": "3_Transcripts_MSc_BSc_and_BSc_degree.pdf",
       "note": "MSc transcript, BSc degree, BSc grades in English"
-     },
-     {
-      "slot": "or one file only",
-      "file": "Ghazli_Application_Hannover_ALL_IN_ONE.pdf",
-      "note": "all three above merged, use only if the slot takes one file"
      }
     ],
     "filesNote": "On your computer these are in Downloads/Hannover-upload. At the end tick the data protection box. Leave Feedback and Newsletter empty.",
