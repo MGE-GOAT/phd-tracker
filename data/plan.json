@@ -1018,11 +1018,11 @@
      },
      {
       "heading": "TAB 3, Berufsausbildung: Studiengänge (university degrees), fill this",
-      "note": "This is where the MSc and the BSc go. #1 is the latest, #2 the one before. If a field asks for the university, enter the name.",
+      "note": "This is where the MSc and the BSc go. #1 is the latest, #2 the one before. The form has NO university field, so the university name goes at the end of Studienfach.",
       "fields": [
        {
         "label": "#1 Studienfach (subject)",
-        "value": "Biomedical Engineering, bioelectric track"
+        "value": "Biomedical Engineering, bioelectric track, Sharif University of Technology"
        },
        {
         "label": "#1 Zeitraum von (from, month and year)",
@@ -1046,12 +1046,8 @@
         "value": "16.89 of 20"
        },
        {
-        "label": "#1 university",
-        "value": "Sharif University of Technology, Tehran"
-       },
-       {
         "label": "#2 Studienfach (subject)",
-        "value": "Biomedical Engineering"
+        "value": "Biomedical Engineering, Islamic Azad University, Science and Research Branch"
        },
        {
         "label": "#2 Zeitraum von (from)",
@@ -1072,10 +1068,6 @@
        {
         "label": "#2 Abschlussnote (grade)",
         "value": "16.68 of 20"
-       },
-       {
-        "label": "#2 university",
-        "value": "Islamic Azad University, Science and Research Branch, Tehran"
        }
       ]
      },
@@ -1087,7 +1079,7 @@
         "value": "Embedded / ML Systems Engineer"
        },
        {
-        "label": "#1 employer",
+        "label": "#1 Unternehmen (company)",
         "value": "Nobin, Tehran"
        },
        {
