@@ -908,10 +908,10 @@
    "note": "OPEN and Prof. Will invited you to apply. He replied on 7 Dec that you would be a doctoral student and the University of Hannover would award the doctorate. He warned that with intermediate German you need to be much stronger than applicants who speak better German, but he finds your topic really interesting. The form is in German, the copy-paste page translates every field. Deadline 13 Dec.",
    "kit": {
     "title": "Hochschule Hannover, fall detection and dialogue assistant (PM 1133-2026)",
-    "intro": "Deadline 13 December. Prof. Will replied on 7 December and told you to apply. The form is in German, every German label is translated below. Only the starred fields (*) are required, leave everything else empty. Press Open the application form, fill the tabs in order, and tick the data protection box at the end.",
+    "intro": "Deadline 13 December. Prof. Will replied on 7 December and told you to apply. The form is in German and has 7 tabs, this page follows them in order. Only the starred fields (*) are required. Tab 2 you skip, and on tab 3 you fill only the degrees. Press Open the application form to start.",
     "blocks": [
      {
-      "heading": "Daten zur Person (personal data)",
+      "heading": "TAB 1 of 7, Persönliche Daten: Daten zur Person (personal data)",
       "fields": [
        {
         "label": "Titel (title)",
@@ -945,7 +945,7 @@
       ]
      },
      {
-      "heading": "Schwerbehinderung (severe disability)",
+      "heading": "TAB 1, Schwerbehinderung (severe disability)",
       "fields": [
        {
         "label": "Ja / Nein / keine Angabe (yes / no / no answer)",
@@ -955,7 +955,7 @@
       ]
      },
      {
-      "heading": "Wohnsitz (home address)",
+      "heading": "TAB 1, Wohnsitz (home address)",
       "note": "Your address is filled in. Date of birth and phone are yours to type once, they are saved only in your browser.",
       "fields": [
        {
@@ -977,7 +977,7 @@
       ]
      },
      {
-      "heading": "Kommunikation (contact)",
+      "heading": "TAB 1, Kommunikation (contact)",
       "fields": [
        {
         "label": "Telefon (phone)",
@@ -1002,13 +1002,23 @@
       ]
      },
      {
-      "heading": "Schulbildung, Praktika, Ausbildungen (school, internships, vocational training)",
-      "note": "Optional, leave all of it empty. Only fill the blocks below.",
+      "heading": "TAB 1, Bewerbungsschreiben (the cover letter box at the top of tab 1)",
+      "note": "Paste the cover letter text from the box at the bottom of this page into the big text box at the top of tab 1. The same letter is in the PDF.",
       "fields": []
      },
      {
-      "heading": "Studiengänge (degrees)",
-      "note": "If a field asks for the university, enter the name. #1 is the latest, #2 the one before.",
+      "heading": "TAB 2, Schulbildung (school): skip it",
+      "note": "Optional and nothing is starred. Leave Höchster Schulabschluss, Sonstiger Abschluss and both Schule entries empty, then click the next tab.",
+      "fields": []
+     },
+     {
+      "heading": "TAB 3, Berufsausbildung: Praktika and Ausbildungen (internships, vocational training): skip",
+      "note": "Leave these two blocks empty. Fill only the Studiengänge block below, it is on the same tab.",
+      "fields": []
+     },
+     {
+      "heading": "TAB 3, Berufsausbildung: Studiengänge (university degrees), fill this",
+      "note": "This is where the MSc and the BSc go. #1 is the latest, #2 the one before. If a field asks for the university, enter the name.",
       "fields": [
        {
         "label": "#1 Studienfach (subject)",
@@ -1070,7 +1080,7 @@
       ]
      },
      {
-      "heading": "Berufserfahrung (work experience)",
+      "heading": "TAB 4, Berufserfahrung (work experience)",
       "fields": [
        {
         "label": "#1 Ausgeübter Beruf (job)",
@@ -1092,7 +1102,7 @@
       ]
      },
      {
-      "heading": "Sonstiges (other)",
+      "heading": "TAB 5, Sonstiges (other), the starred fields are required",
       "fields": [
        {
         "label": "Aktuelle Tätigkeit * (current activity)",
@@ -1133,12 +1143,12 @@
       ]
      },
      {
-      "heading": "Bewerbungsschreiben (cover letter text box)",
-      "note": "Paste the cover letter text from the box at the bottom of this page. The same letter is in the PDF.",
+      "heading": "TAB 5, Anlagen (uploads), at the bottom of the same tab",
+      "note": "Upload in the field sonstige Dokumente *. If it accepts only one file, use the ALL_IN_ONE file.",
       "fields": []
      },
      {
-      "heading": "Stellenspezifisch (job-specific question)",
+      "heading": "TAB 6, Stellenspezifisch (job-specific question)",
       "note": "The question means: what would interest you most, or be most fun, about the topics of this job? English is fine.",
       "fields": [
        {
@@ -1150,8 +1160,8 @@
       ]
      },
      {
-      "heading": "Anlagen (attachments)",
-      "note": "Upload in the field sonstige Dokumente *. If it accepts only one file, use the ALL_IN_ONE file.",
+      "heading": "TAB 7, Kontrolle (final check)",
+      "note": "Check the summary, tick the data protection box (Datenschutzhinweisen), and submit. Leave Feedback and Newsletter empty. Keep the confirmation email.",
       "fields": []
      }
     ],
