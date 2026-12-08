@@ -1141,13 +1141,13 @@
        },
        {
         "label": "Computerkenntnisse (computer skills)",
-        "value": "Python, PyTorch, TensorFlow and TensorFlow Lite, C++, Linux, Git, LaTeX, Raspberry Pi and embedded deployment",
+        "value": "Machine learning and deep learning with PyTorch, TensorFlow and TensorFlow Lite, scikit-learn and OpenCV, including quantization-aware training and on-device inference.\nAudio and embedded systems in Python and C++, with real-time audio capture over ALSA and I2S on Raspberry Pi, log-mel and PCEN features, MQTT, camera-based fall detection with pose models, and int8 models running on small devices.\nLanguage models and dialogue systems with local LLMs (llama.cpp), faster-whisper speech recognition, RAG and vector databases, tool-using agents with LangGraph, and LoRA and QLoRA fine-tuning.\nSoftware engineering in Python, C++, C, Rust, SQL and Bash, with Linux, Docker, Git, PostgreSQL, FastAPI and gRPC.",
         "multiline": true,
-        "rows": 3
+        "rows": 9
        },
        {
         "label": "Sprachkenntnisse (languages)",
-        "value": "Persian native, English fluent, German intermediate and improving",
+        "value": "Persian (native), English (fluent), German (intermediate, working toward B1), Chinese (intermediate)",
         "multiline": true,
         "rows": 3
        },
