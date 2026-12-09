@@ -1606,9 +1606,9 @@
        },
        {
         "label": "Education",
-        "value": "MSc in Biomedical Engineering (Bioelectric), Department of Electrical Engineering, Sharif University of Technology. GPA 16.89 out of 20. Thesis on an always-on edge AI voice assistant for older adults, three papers.",
-        "multiline": true,
-        "rows": 4
+        "value": "MSc Biomedical Engineering, bioelectric track",
+        "multiline": false,
+        "hint": "Short on purpose. The form rejected a longer text. If it still says not valid, remove the comma part."
        },
        {
         "label": "Graduated as",
@@ -1642,9 +1642,9 @@
        },
        {
         "label": "Education",
-        "value": "BSc in Biomedical Engineering, Islamic Azad University, Science and Research Branch. GPA 16.68 out of 20, 145 units.",
-        "multiline": true,
-        "rows": 3
+        "value": "BSc Biomedical Engineering",
+        "multiline": false,
+        "hint": "Short on purpose. The form rejected a longer text. If it still says not valid, remove the comma part."
        },
        {
         "label": "Graduated as",
@@ -1848,9 +1848,9 @@
        },
        {
         "label": "Education",
-        "value": "MSc in Biomedical Engineering (Bioelectric), Department of Electrical Engineering, Sharif University of Technology. GPA 16.89 out of 20. Thesis on an always-on edge AI voice assistant for older adults, three papers.",
-        "multiline": true,
-        "rows": 4
+        "value": "MSc Biomedical Engineering, bioelectric track",
+        "multiline": false,
+        "hint": "Short on purpose. The form rejected a longer text. If it still says not valid, remove the comma part."
        },
        {
         "label": "Graduated as",
@@ -1884,9 +1884,9 @@
        },
        {
         "label": "Education",
-        "value": "BSc in Biomedical Engineering, Islamic Azad University, Science and Research Branch. GPA 16.68 out of 20, 145 units.",
-        "multiline": true,
-        "rows": 3
+        "value": "BSc Biomedical Engineering",
+        "multiline": false,
+        "hint": "Short on purpose. The form rejected a longer text. If it still says not valid, remove the comma part."
        },
        {
         "label": "Graduated as",
