@@ -1,0 +1,17 @@
+To: Prof. Michael Beigl, KIT TECO (attach as PDF to the email)
+Subject: Motivation letter, PhD positions at TECO
+
+Dear Prof. Beigl,
+
+I am applying for the PhD position in Wearable Computing in Health Technologies at TECO, and I would also be glad to be considered for the toolchain position. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
+
+What draws me to your work is tiny AI for health sensing, models small enough to run on the body and still good enough to trust. For my thesis I built Noban, an always-on assistant for older adults, around a 75k-parameter wake-word model. I quantized it to int8 so that it fits in 182 KB and runs in about 20 ms on a Raspberry Pi 4, and I wrote the device pipeline in C++ around I2S microphones. On the real device the model fired far too often on its own microphone. Retraining on data from that microphone cut false activations from 60 to 3 in a long stress test. After the thesis I wrote a manuscript that shows how one bench measurement of a microphone's frequency response ranks how much a model degrades on it, across 102 microphones and several architectures. I would like to bring the same habit to wearables, which is to measure the sensor first and then design the model.
+
+I work in Python with PyTorch and TensorFlow, and I keep open-source projects with tests, including a small int8 keyword-spotting model (github.com/MGE-GOAT). In coursework I classified hand gestures from EMG signals and denoised ECG recordings, so I know the health side of the data. I also work as an applied AI scientist and build tool-using language-model agents, which is relevant to your chat-based hardware design tools.
+
+I have not designed a PCB or written firmware for a microcontroller, and I have not worked with hospitals on an evaluation. I would like to learn both, because I love learning anything hardware and AI related, and I learn fast by building. My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027. My CV and transcripts are attached.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

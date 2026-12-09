@@ -1,0 +1,17 @@
+To: University of Siegen job portal (questions to Prof. Dr. Kristof Van Laerhoven, kvl@eti.uni-siegen.de)
+Subject: Motivation letter, Wissenschaftliche/r Mitarbeiter/in Ubiquitous Computing, project "Learning To Sense"
+
+Dear Prof. Van Laerhoven,
+
+I am applying for the research position in your project "Learning To Sense". I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. I wrote to you on 23 November about on-body audio and small models, and I was glad to see this position published.
+
+The project asks how a smartwatch can sense and learn more efficiently. That is close to the problem I worked on for my thesis. I built Noban, an always-on assistant for older adults, around a 75k-parameter wake-word model. I quantized it to int8 so that it fits in 182 KB and runs in about 20 ms on a Raspberry Pi 4, and I wrote the device pipeline in C++ around I2S microphones. The model worked on its training data and then fired far too often on the device's own microphone. Retraining on data from that microphone cut false activations from 60 to 3 in a long stress test. After the thesis I wrote a manuscript that shows how one bench measurement of a microphone's frequency response ranks how much a model degrades on it, across 102 microphones and several architectures. So I know what it means to learn from a real sensor with a small budget.
+
+I should be clear about what I have not done. Your advert asks for a degree in computer science and for experience in activity recognition. My MSc is in biomedical engineering, and I have not worked with inertial data from smartwatches. My closest work is in coursework, where I classified hand gestures from EMG signals and denoised ECG recordings. I would start by reading your group's work on inertial sensing, and I would ask for help early.
+
+I learn fast by building, and I love learning anything hardware and AI related. I also work as an applied AI scientist writing production Python, and I keep open-source projects with tests at github.com/MGE-GOAT. My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027. My English is fluent and my German is intermediate. My CV and transcripts are attached. Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

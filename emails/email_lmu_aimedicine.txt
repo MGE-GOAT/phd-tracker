@@ -1,0 +1,15 @@
+To: AI-application@som.lmu.de
+Subject: AIMedicine
+
+Dear Prof. Feuerriegel and team,
+
+I would like to apply for the Research Assistant (PhD candidate) position in Artificial Intelligence in Medicine. As your advert asks, I attach my CV and my transcripts as PDF files.
+
+I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. My degree is not one of the subjects listed in your advert, so I want to say what I bring instead. I work in Python with PyTorch and TensorFlow, and I evaluate models with grouped cross-validation and repeated runs. For my thesis I built an assistant for older adults around a small int8 model and measured why it failed on real hardware, which led to a manuscript on how sensor differences rank model degradation across 102 microphones. In coursework I worked with EMG, ECG and medical images. I also work as an applied AI scientist. My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027.
+
+My code is at github.com/MGE-GOAT. My English is fluent. Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

@@ -1,0 +1,17 @@
+To: Prof. Michael Beigl <michael.beigl@kit.edu>
+Subject: Application with CV, transcripts and motivation letter, PhD positions at TECO (Wearable Computing in Health Technologies, Toolchain for Wearable Computing)
+
+Dear Prof. Beigl,
+
+I wrote to you on 23 November about the PhD position in Wearable Computing in Health Technologies. Your advert asks for a CV, a transcript of records and a motivation letter, so I am sending all three now. They are attached as PDF files. I would be glad to be considered for this position and also for the toolchain position.
+
+I finished my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. For my thesis I built Noban, an always-on assistant for older adults with a 75k-parameter int8 model that runs in about 20 ms on a Raspberry Pi 4. I wrote the device pipeline in C++ around I2S microphones. Retraining the model on the device's own microphone cut false activations from 60 to 3 in a long stress test. That is tiny AI on real sensor data, which is what your advert describes.
+
+Your advert asks for a strong background in machine learning or embedded hardware projects. I work in Python with PyTorch and TensorFlow, and I have built the software side of an embedded device. I have not designed a PCB or written microcontroller firmware, and I would like to learn it. In coursework I worked with EMG and ECG signals, which I hope is useful for the health side of the work.
+
+My code is at github.com/MGE-GOAT. Could you tell me whether the positions are still open?
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

@@ -1,0 +1,19 @@
+To: TU/e AcademicTransfer application, vacancy 2026/796 (questions to the IRIS secretary, wsinsan@tue.nl, with the subject "Hardware-Accelerated Edge AI")
+Subject: Cover letter, PhD on Hardware-Accelerated Edge AI, vacancy 2026/796
+
+Dear members of the selection committee,
+
+I am applying for the PhD position on Hardware-Accelerated Edge AI in the IRIS cluster. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, and I would like to move from running small models on edge devices to understanding the hardware underneath them.
+
+My thesis is Noban, an always-on assistant for older adults that runs entirely on a Raspberry Pi. I designed a 75k-parameter wake-word model and quantized it to int8, so that it fits in 182 KB and runs in about 20 ms on a Raspberry Pi 4. I wrote the device pipeline in C++ around I2S microphones. Getting there taught me what your advert describes. Memory, latency and energy decide what a model is allowed to be, and the cheapest accuracy often comes from changing the arithmetic and not the network. Your interest in approximate computing, where small controlled errors buy area, delay and power, fits that experience, and I would like to study it properly.
+
+On the AI side I work in PyTorch and TensorFlow, and I have trained compact models and compared their size, speed and accuracy on the device. After the thesis I wrote a manuscript on how a bench measurement of a microphone's frequency response ranks how much a model degrades on it, across 102 microphones and several architectures. I keep open-source projects with tests at github.com/MGE-GOAT, including an int8 keyword-spotting model.
+
+My background is on the software side. I have not done digital circuit design, I have not used EDA tools such as Vivado, and I have not worked on accelerator architectures. Your advert welcomes software backgrounds and asks for motivation to learn the rest, and I have that. I love learning anything hardware and AI related, and I learn fast by building. I would start with FPGA prototyping of a small int8 model and ask for help early.
+
+My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027. My English is fluent. My CV, which includes my publications, and my transcripts are attached.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com
