@@ -67,7 +67,8 @@
   "hannover_mail": "2026-12-07T08:58:29.283Z",
   "hannover_apply": "2026-12-08T08:13:56.257Z",
   "jku_sp": "2026-12-09T07:05:01.774Z",
-  "salzburg_ai_apply": "2026-12-09T08:36:23.013Z"
+  "salzburg_ai_apply": "2026-12-09T08:36:23.013Z",
+  "leiden_apply": "2026-12-09T08:49:28.123Z"
  },
  "opened": {
   "schiele": "2026-11-23T09:33:36.851Z",
@@ -139,7 +140,7 @@
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
   "univie_golestani": "2026-12-07T09:36:58.177Z"
  },
- "updated": "2026-12-09T08:38:06.602Z",
+ "updated": "2026-12-09T08:49:31.704Z",
  "log": [
   {
    "kind": "sent",
@@ -1208,6 +1209,12 @@
    "id": "leiden_apply",
    "on": true,
    "at": "2026-12-09T08:38:02.146Z"
+  },
+  {
+   "kind": "sent",
+   "id": "leiden_apply",
+   "on": true,
+   "at": "2026-12-09T08:49:28.123Z"
   }
  ],
  "skipped": {
