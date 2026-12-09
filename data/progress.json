@@ -130,7 +130,7 @@
   "ref_javanmardi": "2026-11-24T10:00:33.605Z",
   "ref_baharifar": "2026-11-24T10:04:06.688Z",
   "jku_neuro": "2026-12-09T08:49:31.368Z",
-  "umcu_heart_apply": "2026-11-28T07:27:09.730Z",
+  "umcu_heart_apply": "2026-12-09T08:58:08.419Z",
   "erasmus_retina": "2026-12-07T08:25:50.118Z",
   "ignidte_apply": "2026-12-07T08:37:43.640Z",
   "hannover_mail": "2026-12-07T08:41:57.294Z",
@@ -141,7 +141,7 @@
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
   "univie_golestani": "2026-12-07T09:36:58.177Z"
  },
- "updated": "2026-12-09T08:55:25.578Z",
+ "updated": "2026-12-09T08:58:13.080Z",
  "log": [
   {
    "kind": "sent",
@@ -1228,6 +1228,12 @@
    "id": "jku_neuro",
    "on": true,
    "at": "2026-12-09T08:55:21.995Z"
+  },
+  {
+   "kind": "opened",
+   "id": "umcu_heart_apply",
+   "on": true,
+   "at": "2026-12-09T08:58:08.419Z"
   }
  ],
  "skipped": {
