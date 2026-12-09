@@ -156,9 +156,10 @@ function planView(){
    <b>Steps that say "Apply online"</b> go through the university's own portal, not email. Press <b>Copy cover letter</b>, paste it into a document, save it as PDF and upload it with your CV.
    <div class="visa" style="margin-top:8px">Send 2 or 3 a day, in the morning Europe time. Orange ones are real open PhD positions, do those first.<br><b>Match</b> is how close their research is to yours. <b>Chance</b> is a rough guess of getting a positive reply, based on competition and whether they have money now. Ten emails at chance 5 usually give two or three real conversations.</div></div>
 `;
-  let lastBatch=0;
-  steps.forEach((st,i)=>{
-    if(st.batch!==lastBatch){lastBatch=st.batch;h+=`<h3>${({1:"Batch 1, this week",2:"Batch 2, next week (easier places, more chances)",3:"Batch 3, the week after (broad list, send 3 to 5 a day)"})[st.batch]}</h3>`}
+  let lastGroup='';
+  [...steps.filter(x=>!sent[x.id]),...steps.filter(x=>sent[x.id])].forEach((st,i)=>{
+    const grp=sent[st.id]?'done':'todo';
+    if(grp!==lastGroup){lastGroup=grp;h+=`<h3>${grp==='todo'?"Still to do":"Already sent (waiting for replies)"}</h3>`}
     const isDone=!!sent[st.id],dl=st.deadline?`<span class="tag dl">Deadline ${esc(st.deadline)}, ${days(st.deadline)} days</span>`:"";
     h+=`<article class="step ${st.hot?"hot":""} ${isDone?"done":""}"><div class="num">${isDone?"✓":i+1}</div><div>
       <div class="who">${fl(st.country)}${st.kit?`<a class="whol" href="#kit=${st.id}" title="Open the copy-paste page">${esc(st.who)}</a>`:esc(st.who)}</div><div class="where">${esc(st.where)}, ${esc(st.country)}</div>
