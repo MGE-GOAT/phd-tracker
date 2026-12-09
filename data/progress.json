@@ -140,9 +140,10 @@
   "rwth_leonhardt_general": "2026-12-07T09:25:24.824Z",
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
   "univie_golestani": "2026-12-07T09:36:58.177Z",
-  "tue_edgeai_apply": "2026-12-09T13:47:17.485Z"
+  "tue_edgeai_apply": "2026-12-09T13:47:17.485Z",
+  "siegen_apply": "2026-12-09T13:47:44.252Z"
  },
- "updated": "2026-12-09T13:47:22.170Z",
+ "updated": "2026-12-09T13:47:47.967Z",
  "log": [
   {
    "kind": "sent",
@@ -1247,6 +1248,12 @@
    "id": "tue_edgeai_apply",
    "on": true,
    "at": "2026-12-09T13:47:17.485Z"
+  },
+  {
+   "kind": "opened",
+   "id": "siegen_apply",
+   "on": true,
+   "at": "2026-12-09T13:47:44.252Z"
   }
  ],
  "skipped": {
