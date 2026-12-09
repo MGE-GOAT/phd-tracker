@@ -68,7 +68,8 @@
   "hannover_apply": "2026-12-08T08:13:56.257Z",
   "jku_sp": "2026-12-09T07:05:01.774Z",
   "salzburg_ai_apply": "2026-12-09T08:36:23.013Z",
-  "leiden_apply": "2026-12-09T08:49:28.123Z"
+  "leiden_apply": "2026-12-09T08:49:28.123Z",
+  "jku_neuro": "2026-12-09T08:55:21.995Z"
  },
  "opened": {
   "schiele": "2026-11-23T09:33:36.851Z",
@@ -140,7 +141,7 @@
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
   "univie_golestani": "2026-12-07T09:36:58.177Z"
  },
- "updated": "2026-12-09T08:49:35.033Z",
+ "updated": "2026-12-09T08:55:25.578Z",
  "log": [
   {
    "kind": "sent",
@@ -1221,6 +1222,12 @@
    "id": "jku_neuro",
    "on": true,
    "at": "2026-12-09T08:49:31.368Z"
+  },
+  {
+   "kind": "sent",
+   "id": "jku_neuro",
+   "on": true,
+   "at": "2026-12-09T08:55:21.995Z"
   }
  ],
  "skipped": {
