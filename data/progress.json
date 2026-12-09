@@ -66,7 +66,8 @@
   "erasmus_retina": "2026-12-07T08:30:38.473Z",
   "hannover_mail": "2026-12-07T08:58:29.283Z",
   "hannover_apply": "2026-12-08T08:13:56.257Z",
-  "jku_sp": "2026-12-09T07:05:01.774Z"
+  "jku_sp": "2026-12-09T07:05:01.774Z",
+  "salzburg_ai_apply": "2026-12-09T08:36:23.013Z"
  },
  "opened": {
   "schiele": "2026-11-23T09:33:36.851Z",
@@ -138,7 +139,7 @@
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
   "univie_golestani": "2026-12-07T09:36:58.177Z"
  },
- "updated": "2026-12-09T07:05:22.965Z",
+ "updated": "2026-12-09T08:36:26.813Z",
  "log": [
   {
    "kind": "sent",
@@ -1195,6 +1196,12 @@
    "id": "salzburg_ai_apply",
    "on": true,
    "at": "2026-12-09T07:05:19.706Z"
+  },
+  {
+   "kind": "sent",
+   "id": "salzburg_ai_apply",
+   "on": true,
+   "at": "2026-12-09T08:36:23.013Z"
   }
  ],
  "skipped": {
