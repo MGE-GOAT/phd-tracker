@@ -139,9 +139,10 @@
   "leiden_apply": "2026-12-09T08:38:02.146Z",
   "rwth_leonhardt_general": "2026-12-07T09:25:24.824Z",
   "rwth_leonhardt_rumps": "2026-12-07T09:29:07.060Z",
-  "univie_golestani": "2026-12-07T09:36:58.177Z"
+  "univie_golestani": "2026-12-07T09:36:58.177Z",
+  "tue_edgeai_apply": "2026-12-09T13:43:17.677Z"
  },
- "updated": "2026-12-09T08:58:13.080Z",
+ "updated": "2026-12-09T13:43:24.688Z",
  "log": [
   {
    "kind": "sent",
@@ -1234,6 +1235,12 @@
    "id": "umcu_heart_apply",
    "on": true,
    "at": "2026-12-09T08:58:08.419Z"
+  },
+  {
+   "kind": "opened",
+   "id": "tue_edgeai_apply",
+   "on": true,
+   "at": "2026-12-09T13:43:17.677Z"
   }
  ],
  "skipped": {
