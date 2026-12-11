@@ -1,6 +1,6 @@
 # PhD tracker
 
-Last updated 2026-12-09. Open `index.html` for the full view with filters.
+Last updated 2026-12-11. Open `index.html` for the full view with filters.
 
 ## Countries
 
@@ -32,7 +32,6 @@ Last updated 2026-12-09. Open `index.html` for the full view with filters.
 
 | Deadline | Fit | Status | Country | Institution | PI | Position |
 |---|---|---|---|---|---|---|
-| 2026-12-10 | 6 | new | Austria | Medical University of Innsbruck / University of Innsbruck | Prof. Clemens Dlaska (DC3), Prof. Daniel Baumgarten (DC10) | [IGNIDTE doctoral candidates, 12 projects; best fits DC3 (multimodal deep learning risk after STEMI, Dlaska/Mayr) and DC10 (magnetorelaxometry imaging with deep-learning reconstruction, Baumgarten/Grams)](https://ignidte.i-med.ac.at/apply/) |
 | 2026-12-15 | 7 | new | Austria | JKU Linz, Institute of Signal Processing | Assoz.Univ.-Prof. Michael Lunglmayr | [Project staff with master's degree in research, doctoral position, advert 38200-2026-002208](https://karriere.jku.at/hcm/jobexchange/showJobOfferList.do?lang=en) |
 | 2026-12-18 | 8 | new | Austria | JKU Linz, Neurology clinic | Dr. Ramona Leenings | [University assistant (Ph.D. position) for AI in neuroscience, advert 61140-2026-002205](https://karriere.jku.at/hcm/jobexchange/showJobOfferList.do?lang=en) |
 | 2027-02-01 | 6 | new | Austria | University of Vienna | Prof. Narly Golestani | [University assistant predoctoral (Job ID 6181), Brain and Language Lab](https://jobs.univie.ac.at/job/University-assistant-predoctoral/1435337633/) |
@@ -45,6 +44,7 @@ Last updated 2026-12-09. Open `index.html` for the full view with filters.
 | 2026-12-06 | 8 | skip | Netherlands | University of Amsterdam (UvA) | Dr. Vlad Niculae, Dr. Wilker Aziz | [2 PhDs in NLP: LLM Reasoning for Uncertainty Communication and Explanation in Healthcare (15645)](https://www.academictransfer.com/en/jobs/365548/2-phds-in-nlp-llm-reasoning-for-uncertainty-communication-and-explanation-in-healthcare/) |
 | 2026-12-07 | 5 | skip | Germany | LMU Munich and TU Munich, Munich Center for Machine Learning (MCML) | Multiple PIs (matchmaking) | [MCML Call for Fully Funded PhD Positions 2027](https://mcml.ai/opportunities/for-phd-applicants/phd2027/) |
 | 2026-12-08 | 6 | expired | Netherlands | Erasmus MC (University Medical Center Rotterdam) | Dr. Danilo Andrade De Jesus (Assistant Professor of AI and Medical Image Analysis in Ophthalmology) | [PhD Candidate in AI-Based Retinal Imaging for Retinitis Pigmentosa](https://www.werkenbijerasmusmc.nl/en/vacancy/1358429/phd-candidate-ai-based-retinal-imaging-retinitis-pigmentosa-4190) |
+| 2026-12-10 | 6 | expired | Austria | Medical University of Innsbruck / University of Innsbruck | Prof. Clemens Dlaska (DC3), Prof. Daniel Baumgarten (DC10) | [IGNIDTE doctoral candidates, 12 projects; best fits DC3 (multimodal deep learning risk after STEMI, Dlaska/Mayr) and DC10 (magnetorelaxometry imaging with deep-learning reconstruction, Baumgarten/Grams)](https://ignidte.i-med.ac.at/apply/) |
 | 2026-12-14 | 6 | skip | Netherlands | Eindhoven University of Technology (TU/e) | Dr.ir. Sander Stuijk | [PhD in Computer Architecture for Real-Time AI at the Edge (2026/752)](https://www.academictransfer.com/en/jobs/365824/phd-in-computer-architecture-for-real-time-ai-at-the-edge/) |
 | 2026-12-18 | 6 | skip | Sweden | Linkoping University (LiU) | Assistant Professor Khac-Hoang Ngo | [PhD student in Communication-Efficient Distributed Inference](https://liu.se/en/work-at-liu/vacancies/30232) |
 | 2026-12-20 | 6 | skip | Germany | Otto-Friedrich-Universität Bamberg | Prof. Dr. Christian Ledig | [Doctoral Student - Scientific Employee (m/f/d) (or PostDoc)](https://www.uni-bamberg.de/fileadmin/xai/open_positions/2026/xAI_jobposting_englisch_postdoc-phd_20261117.pdf) |
