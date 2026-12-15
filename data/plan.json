@@ -3266,6 +3266,47 @@
      }
     ]
    }
+  },
+  {
+   "id": "bremen_mll",
+   "batch": 1,
+   "country": "Germany",
+   "who": "Prof. Dr.-Ing. Tanja Schultz, Dr. Saurav Pahuja",
+   "where": "University of Bremen, Cognitive Systems Lab, Machine Listening Lab",
+   "why": "Doctoral position (Dr.-Ing.) in the DFG project activeEARS, EEG-guided deep-learning target speaker extraction for brain-controlled hearing aids. Audio deep learning plus a biosignal, your exact mix. Full-time E13 for 36 months.",
+   "kind": "Email",
+   "hot": true,
+   "deadline": "2027-01-15",
+   "page": "https://www.uni-bremen.de/universitaet/die-uni-als-arbeitgeber/offene-stellen/job/4594?cHash=5e1f6e1ac31423b78a98bb06c741483c",
+   "email": "email_bremen_c1.txt",
+   "address": "pahuja@uni-bremen.de",
+   "match": 9,
+   "chance": 5,
+   "approved": "check",
+   "verified": "2026-12-14",
+   "competition": "Medium",
+   "latest": "EEG-steered target speaker extraction, machine listening",
+   "note": "Reference A202-26, deadline 15 Jan 2027. Step 1 (this card): ask Dr. Pahuja whether C1 English can be shown without a test certificate. Check his address on the advert first, it was read from a copy of the ad. Step 2 after the reply: apply with ONE PDF in English by email to Prof. Schultz quoting A202-26, with motivation letter, CV, certificates, transcripts, master thesis or papers, and contact details of academic referees (not letters). An anabin printout or ZAB evaluation of the Iranian degree may be asked. Hiring is subject to available funds."
+  },
+  {
+   "id": "tuwien_biodevx",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Prof. Gärtner, Prof. Heid",
+   "where": "TU Wien, doctoral college BioDevX, Research Project 10",
+   "why": "Prae-Doc on data-efficient time series AI for biosensors and medical devices. Biomedical signals plus machine learning. 30 h a week, EUR 2,877.10 gross x14. German is preferred, not required.",
+   "kind": "Email",
+   "hot": true,
+   "deadline": "2027-01-14",
+   "page": "https://jobs.tuwien.ac.at/Job/269051",
+   "email": "email_tuwien_biodevx_c1.txt",
+   "match": 8,
+   "chance": 5,
+   "approved": "A",
+   "verified": "2026-12-14",
+   "competition": "Medium",
+   "latest": "AI for biosensor and medical-device time series",
+   "note": "Deadline 14 Jan 2027, apply at https://jobs.tuwien.ac.at/Register/269051. The advert asks for English C1 with no test named, and TU Wien doctoral admission generally needs no language proof. Step 1 (this card): ask the contact named in the advert whether C1 can be shown without a certificate, copy their address from the job page. Step 2: application with Europass CV, motivation letter ranking up to 3 projects plus an AI-use disclosure, degree certificates, thesis summary, and 2 referees."
   }
  ]
 }
