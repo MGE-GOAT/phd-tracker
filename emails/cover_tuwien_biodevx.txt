@@ -1,0 +1,19 @@
+To: TU Wien job portal, doctoral college BioDevX (jobs.tuwien.ac.at/Register/269051)
+Subject: Motivation letter, doctoral college BioDevX, Research Project 10
+
+Dear members of the BioDevX selection committee,
+
+I am applying to the doctoral college BioDevX. My first and only choice is Research Project 10, data-efficient time series AI for biosensors and medical devices. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
+
+Project 10 is about learning well from small amounts of sensor data, and that is the problem I have worked on. For my thesis I built Noban, an always-on voice assistant for older adults that runs entirely on a Raspberry Pi. I designed a 75k-parameter model on a dataset from about 50 speakers, quantized it to int8 so that it fits in 182 KB and runs in about 20 ms, and wrote the device pipeline in C++ around I2S microphones. On the real device the model fired far too often on its own microphone, and retraining on data from that sensor cut false activations from 60 to 3 in a long stress test. After the thesis I wrote a manuscript that shows how one bench measurement of a sensor's frequency response ranks how much a model degrades on it, across 102 microphones and several architectures, and how the same measurement sizes the data augmentation the model needs. That is a way to get robustness without collecting new data for every device.
+
+I also worked with biosignals in coursework. I classified hand gestures from EMG signals and denoised ECG recordings. I work in Python with PyTorch and TensorFlow, and I evaluate with grouped cross-validation and repeated runs. I have not worked with medical device regulation or with clinical partners, and I would learn both in the college.
+
+My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027, and a journal manuscript is under submission. My English is fluent. I write and publish in English and I work remotely in English for a Canadian company, and I am glad to show this in an interview. My German is intermediate and still improving.
+
+Use of AI tools. I used an AI assistant to help with the wording and formatting of my application documents. The work, results and experience described are my own.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

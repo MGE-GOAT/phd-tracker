@@ -1,0 +1,19 @@
+To: Prof. Dr.-Ing. Tanja Schultz, University of Bremen, by email quoting A202-26 (address on the advert)
+Subject: Application A202-26, doctoral position in the Machine Listening Lab
+
+Dear Prof. Schultz,
+
+I am applying for the doctoral position in the Machine Listening Lab, reference A202-26. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. Your project joins two things I have worked on, deep learning on audio and physiological signals, and I would like to bring them together in hearing technology.
+
+For my thesis I built Noban, an always-on voice assistant for older adults. All of its processing runs on a Raspberry Pi. I designed a 75k-parameter wake-word model, quantized it to int8 so that it fits in 182 KB and runs in about 20 ms on a Raspberry Pi 4, and wrote the device pipeline in C++ around I2S microphones. The model worked on its training data and then fired far too often on the device's own microphone. Retraining on that microphone cut false activations from 60 to 3 in a long stress test. After the thesis I wrote a manuscript that shows how one bench measurement of a microphone's frequency response ranks how much a model degrades on it, across 102 microphones and several architectures. I learned there how much the acoustic front end shapes what a model hears, which matters for target speaker extraction in real hearing devices.
+
+On the physiological side, I classified hand gestures from EMG signals and denoised ECG recordings in coursework. I have not worked with EEG yet, and I have not trained a speaker extraction model. I would start by reading your group's work on EEG-based auditory attention and building a baseline extraction model, and I would ask for help early.
+
+I work in Python with PyTorch and TensorFlow, and I keep open-source projects with tests at github.com/MGE-GOAT. My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027, and a journal manuscript is under submission. My English is fluent. I write and publish in English and I work remotely in English as an applied AI scientist for a Canadian company. I am glad to show this in an interview. My German is intermediate.
+
+This PDF contains this letter, my CV, my MSc and BSc transcripts in English translation, the English title page and abstract of my MSc thesis, and my ICBME 2026 paper. Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com
