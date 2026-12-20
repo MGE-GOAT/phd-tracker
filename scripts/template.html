@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PhD Plan</title>
+<title>Tracker</title>
 <style>
 :root{--bg:#f5f6f8;--card:#fff;--ink:#141c26;--muted:#5c6a79;--line:#dfe4ea;--accent:#16707b;--accent-ink:#fff;--accent-soft:#e2f1f2;
 --hot:#a4570a;--hot-soft:#fdf0df;--done:#1f7a3f;--done-soft:#e4f4e9;--chip:#eef1f5}
@@ -82,18 +82,21 @@ th{color:var(--muted);font-weight:600;font-size:13px}
 a{color:var(--accent)}
 footer{color:var(--muted);font-size:13px;margin:30px 0 40px}
 @media (max-width:560px){.step{grid-template-columns:1fr}.num{display:none}}
+#track{display:flex;gap:10px;margin:8px 0 12px}#track button{flex:1;font-size:19px;font-weight:700;padding:14px 10px;border-radius:12px;border:2px solid var(--line,#cfd8e3);background:#fff;color:var(--ink,#1d2733);cursor:pointer}#track button.on{background:var(--ink,#1d2733);color:#fff;border-color:var(--ink,#1d2733)}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <h1>PhD Plan</h1>
+  <h1>Tracker</h1>
+  <div id="track"><button data-k="phd">PhD</button><button data-k="masters">Masters</button></div>
   <div class="sub" id="sub"></div>
   <nav id="tabs">
     <button data-t="plan" class="on">What to do</button>
     <button data-t="fu">Follow-up</button>
     <button data-t="db">All positions</button>
     <button data-t="countries">Countries</button>
+    <button data-t="mfacts" style="display:none">Funding facts</button>
   </nav>
 </header>
 <main id="main"></main>
@@ -134,7 +137,8 @@ async function loadProgress(){try{let p;if(tok()){const g=await gh("GET");if(g.o
 function footer(){const f=$("#foot");if(tok()){f.innerHTML='Saving to GitHub automatically, Claude can see it. <span id="gst"></span> <a href="#" id="disc">Disconnect</a>';$("#disc").onclick=e=>{e.preventDefault();try{localStorage.removeItem(TK)}catch(x){}footer()}}
  else{f.innerHTML='<b>Save my progress for Claude.</b> Create a token that can only edit this one repo, paste it once, and every email you open or mark as sent is saved to GitHub. <a target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new">Create the token</a> (Repository access: only phd-tracker. Permissions: Contents, Read and write). <input id="tkin" type="password" placeholder="paste token here" style="width:230px"> <button class="btn" id="tksave">Connect</button> <span id="gst"></span>';
   $("#tksave").onclick=async()=>{const v=$("#tkin").value.trim();if(!v)return;try{localStorage.setItem(TK,v)}catch(e){}const g=await gh("GET");if(g.ok){gst("");footer();gst("Connected");loadProgress()}else{try{localStorage.removeItem(TK)}catch(e){}gst("That token did not work. Check it is only for phd-tracker with Contents read and write.")}}}}
-let tab="plan";
+let tab="plan";let track="phd";try{track=localStorage.getItem("tracker-track")||"phd"}catch(e){}
+const inTrack=s=>(s.track||"phd")===track,TS=()=>(D.plan.steps||[]).filter(inTrack);
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1600)}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){prompt("Copy this text",t)}}
 function gmail(st){return "https://mail.google.com/mail/?view=cm&fs=1"+(st.address?"&to="+encodeURIComponent(st.address):"")+"&su="+encodeURIComponent(st.subject||"")+"&body="+encodeURIComponent(st.body||"")}
@@ -144,7 +148,7 @@ function fl(c){return (FLAG[c]||"")+" "}
 function gmailReply(st){return "https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(st.reply_to||st.address||"")+"&su="+encodeURIComponent(st.reply_subject||("Re: "+(st.subject||"")))+"&body="+encodeURIComponent(st.reply_body||"")}
 function days(d){return Math.round((new Date(d)-new Date(D.updated))/864e5)}
 function planView(){
-  const allSteps=[...(D.plan.steps||[])].sort((a,b)=>(a.batch-b.batch)||((b.hot?1:0)-(a.hot?1:0))||((a.deadline||'9999').localeCompare(b.deadline||'9999'))||((b.match||0)+(b.chance||0)-(a.match||0)-(a.chance||0))),steps=allSteps.filter(s=>!isSkipped(s.id)),crossed=allSteps.filter(s=>isSkipped(s.id)),done=steps.filter(s=>sent[s.id]).length,next=steps.find(s=>!sent[s.id]);
+  const allSteps=[...TS()].sort((a,b)=>(a.batch-b.batch)||((b.hot?1:0)-(a.hot?1:0))||((a.deadline||'9999').localeCompare(b.deadline||'9999'))||((b.match||0)+(b.chance||0)-(a.match||0)-(a.chance||0))),steps=allSteps.filter(s=>!isSkipped(s.id)),crossed=allSteps.filter(s=>isSkipped(s.id)),done=steps.filter(s=>sent[s.id]).length,next=steps.find(s=>!sent[s.id]);
   let h=`<section class="next">${next?`<small>Your next step</small><h2>${fl(next.country)}${esc(next.kind==="Apply online"?"Apply to":"Email")} ${esc(next.who)}, ${esc(next.where)}</h2><p>${esc(next.why)}</p>`
     :`<small>Batch done</small><h2>All sent. Now wait for replies.</h2><p>When someone answers, paste it to Claude and it will write your reply. If nobody answers in 10 days, ask Claude for follow-ups and batch 2.</p>`}</section>
   <div class="bar"><i style="width:${steps.length?100*done/steps.length:0}%"></i></div><div class="count">${done} of ${steps.length} done</div>
@@ -180,6 +184,9 @@ function planView(){
   h+=`<h3>Visa, in one line each</h3><div class="how visa"><b>Austria</b> is the easiest, you can file via Istanbul. <b>Germany</b>, register on the embassy waitlist as soon as you have any offer. <b>Netherlands</b>, the entry visa for Iranians was suspended in August, ask the university early.</div>`;
   return h;
 }
+function mfactsView(){
+  const M=D.masters||{};const it=M.facts||[];
+  return `<p class="sub">${esc(M.intro||"")}</p>`+it.map(x=>`<section class="how"><b>${esc(x.title)}</b><br>${esc(x.text)}</section>`).join("")||"<p>Nothing here yet.</p>"}
 function dbView(){
   const P=D.positions,cs=[...new Set(P.map(p=>p.country))].sort();
   return `<div class="dbbar"><input id="q" placeholder="Search"><select id="fc"><option value="">All countries</option>${cs.map(c=>`<option>${esc(c)}</option>`).join("")}</select></div><div id="dbl"></div>`;
@@ -239,7 +246,7 @@ function fuGmail(st,sa){
   return "https://mail.google.com/mail/?view=cm&fs=1"+(st.address?"&to="+encodeURIComponent(st.address):"")+"&su="+encodeURIComponent(su)+"&body="+encodeURIComponent(body);
 }
 function fuView(){
-  const now=Date.now(),rows=(D.plan.steps||[]).filter(s=>(s.kind==="Email"||s.kind==="Apply by email")&&(sent[s.id]||(D.progress&&D.progress.sent&&D.progress.sent[s.id])));
+  const now=Date.now(),rows=TS().filter(s=>(s.kind==="Email"||s.kind==="Apply by email")&&(sent[s.id]||(D.progress&&D.progress.sent&&D.progress.sent[s.id])));
   const info=rows.map(st=>{const sa=sentAt(st.id),got=replied[st.id]||st.reply,fu=followed[st.id];
     let due=null;if(sa){due=new Date(sa.getTime()+fuDays(st)*DAY);if(typeof fu==="string")due=new Date(Math.max(due.getTime(),new Date(fu).getTime()+7*DAY))}
     return {st,sa,got,fu,due,dleft:due?Math.ceil((due.getTime()-now)/DAY):null,ago:sa?Math.floor((now-sa.getTime())/DAY):null}});
@@ -259,7 +266,12 @@ function fuView(){
 function render(){
   const ks=kitStep();
   if(ks){$("#main").innerHTML=kitView(ks);kitWire();return}
-  $("#main").innerHTML=tab==="plan"?planView():tab==="fu"?fuView():tab==="db"?dbView():countryView();
+  const mk=track==="masters";
+  [...$("#track").children].forEach(b=>b.classList.toggle("on",b.dataset.k===track));
+  [...$("#tabs").children].forEach(b=>{const t=b.dataset.t;b.style.display=mk?((t==="plan"||t==="mfacts")?"":"none"):(t==="mfacts"?"none":"");b.classList.toggle("on",t===tab)});
+  if(mk&&tab!=="plan"&&tab!=="mfacts")tab="plan";if(!mk&&tab==="mfacts")tab="plan";
+  $("#sub").textContent=mk?`Funded Master's programmes in bioelectric and biomedical engineering. Updated ${D.updated}.`:`Fully funded PhDs in the Netherlands, Austria and Germany. Updated ${D.updated}.`;
+  $("#main").innerHTML=tab==="plan"?planView():tab==="mfacts"?mfactsView():tab==="fu"?fuView():tab==="db"?dbView():countryView();
   if(tab==="db"){dbList();$("#q").oninput=dbList;$("#fc").oninput=dbList}
   document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{const st=D.plan.steps.find(s=>s.id===b.dataset.copy);copy(apply(st)?st.body:`Subject: ${st.subject}\n\n${st.body}`,apply(st)?"Cover letter copied":"Email copied")});
   document.querySelectorAll("[data-copyreply]").forEach(b=>b.onclick=()=>{const st=D.plan.steps.find(s=>s.id===b.dataset.copyreply);copy(st.reply_body,"Reply copied")});
@@ -269,8 +281,8 @@ function render(){
   document.querySelectorAll("[data-sent]").forEach(b=>b.onclick=()=>{const id=b.dataset.sent;sent[id]=!sent[id];save();logEvent("sent",id,!!sent[id]);render()});
   document.querySelectorAll("[data-open]").forEach(a=>a.addEventListener("click",()=>logEvent("opened",a.dataset.open,true)));
 }
-$("#sub").textContent=`Fully funded PhDs in the Netherlands, Austria and Germany. Updated ${D.updated}.`;
 footer();
+$("#track").onclick=e=>{const k=e.target.dataset.k;if(!k)return;track=k;tab="plan";try{localStorage.setItem("tracker-track",k)}catch(x){}if(location.hash){history.replaceState(null,"",location.pathname+location.search)}render()};
 $("#tabs").onclick=e=>{if(!e.target.dataset.t)return;tab=e.target.dataset.t;if(location.hash){history.replaceState(null,"",location.pathname+location.search)}[...$("#tabs").children].forEach(b=>b.classList.toggle("on",b===e.target));render()};
 if(location.hash==="#followup"){tab="fu";[...$("#tabs").children].forEach(b=>b.classList.toggle("on",b.dataset.t==="fu"))}
 (function(){const m=location.hash.match(/^#setup=([\w\-+/=]+)/);if(!m)return;try{const o=JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")))));for(const k in (o.v||{}))if(/^phdkit-/.test(k))localStorage.setItem(k,String(o.v[k]));history.replaceState(null,"",location.pathname+location.search);if(o.go)location.hash="#kit="+o.go;setTimeout(()=>toast("Saved in this browser"),400)}catch(e){}})();
