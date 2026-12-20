@@ -3307,6 +3307,198 @@
    "competition": "Medium",
    "latest": "AI for biosensor and medical-device time series",
    "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10 and has the AI-use line the advert asks for, check it is true for you), CV, transcripts, English thesis title and abstract as thesis summary. STILL MISSING: 2 referees (ask Dr. Mohammadzade first). The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. Degree certificates: the MSc certificate is not issued yet, the transcripts stand in."
+  },
+  {
+   "id": "m_maia",
+   "track": "masters",
+   "batch": 1,
+   "country": "Spain",
+   "who": "MAIA, Erasmus Mundus Joint Master in Medical Image Analysis",
+   "where": "Universities of Girona, Dijon (Bourgogne Europe) and Cassino, 2 years",
+   "why": "Medical imaging and AI for engineering graduates. Full scholarship: tuition and fees waived, EUR 1,400 a month for 24 months and insurance. About 17 scholarships per intake worldwide.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-02-19",
+   "page": "https://maiamaster.org/admission/",
+   "match": 8,
+   "chance": 3,
+   "competition": "High",
+   "verified": "2026-12-20",
+   "note": "OPEN since 24 Nov 2026, deadline 19 Feb 2027, start September 2027. Iran is not excluded. English B2 minimum with PTE Academic, Aptis ESOL or LanguageCert accepted, Duolingo and TOEFL Home Edition are NOT accepted, and a Persian-taught degree gives no waiver. Programme is software heavy, she needs Python or machine learning evidence in her CV. After selection, degree and transcripts need official translation. Apply form: https://form.jotform.com/262772787590372",
+   "kit": {
+    "title": "MAIA, Medical Image Analysis (Erasmus Mundus)",
+    "intro": "Deadline 19 February 2027. The form needs two referees, who get an email from the system.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her name, address, grades and references come from the form she fills out. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "Letter of motivation",
+        "value": "",
+        "hint": "Specific to medical imaging, mention Python or ML projects"
+       },
+       {
+        "label": "CV",
+        "value": "",
+        "hint": "Any format, Europass recommended"
+       },
+       {
+        "label": "Bachelor degree copy and transcripts",
+        "value": "",
+        "hint": "English translation needed for Persian documents"
+       },
+       {
+        "label": "English test result",
+        "value": "",
+        "hint": "PTE Academic, Aptis ESOL or LanguageCert, B2 or higher"
+       },
+       {
+        "label": "Passport copy and photo",
+        "value": "",
+        "hint": ""
+       },
+       {
+        "label": "Two referees (name and institutional email)",
+        "value": "",
+        "hint": "They get an automatic evaluation form"
+       }
+      ]
+     },
+     {
+      "heading": "English test rule (read before she books a test)",
+      "fields": [
+       {
+        "label": "Accepted",
+        "value": "PTE Academic, Aptis ESOL, LanguageCert. NOT Duolingo, NOT TOEFL Home Edition. Source: maiamaster.org/admission/faqs"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_kuleuven",
+   "track": "masters",
+   "batch": 1,
+   "country": "Belgium",
+   "who": "KU Leuven, Inspiring the Outstanding Scholarship",
+   "where": "KU Leuven, Master of Biomedical Engineering (English, 2 years)",
+   "why": "Full tuition waiver plus EUR 13,200 a year for up to two years. Only 1 award, so treat it as a lottery ticket on top of a normal admission. Biomedical Engineering fits her BSc directly.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-15",
+   "page": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+   "match": 7,
+   "chance": 1,
+   "competition": "High",
+   "verified": "2026-12-20",
+   "note": "Deadline 15 Jan 2027, 23:59 CET, only 26 days. Needs a COMPLETE master application plus the scholarship candidacy form, and the English test must already be done. All nationalities are eligible. Accepted tests: TOEFL iBT including Home Edition, IELTS Academic including the online test (minimum 6.5), Cambridge C1 or C2, ITACE C1 or C2. Without the scholarship the tuition is high, so the normal application matters too. Belgian visa proof of means is about EUR 1,062 a month unless the scholarship letter counts.",
+   "kit": {
+    "title": "KU Leuven, Inspiring the Outstanding",
+    "intro": "Deadline 15 January 2027. Apply at https://www.kuleuven.be/english/apply and register the scholarship candidacy online.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her name, address, grades and references come from the form she fills out. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "Complete master application",
+        "value": "",
+        "hint": "KU Leuven application tool, programme: Master of Biomedical Engineering"
+       },
+       {
+        "label": "KU Leuven Scholarships and Master Mind Candidacy Form",
+        "value": "",
+        "hint": "Annex to the application"
+       },
+       {
+        "label": "English test result",
+        "value": "",
+        "hint": "IELTS Academic 6.5 or TOEFL iBT, home or online editions are accepted"
+       },
+       {
+        "label": "Transcripts and degree",
+        "value": "",
+        "hint": "Check the programme page for translation rules"
+       },
+       {
+        "label": "One-minute motivation video",
+        "value": "",
+        "hint": "Only if nominated, due 16 March 2027"
+       }
+      ]
+     },
+     {
+      "heading": "English test rule (read before she books a test)",
+      "fields": [
+       {
+        "label": "Accepted",
+        "value": "TOEFL iBT (home edition ok), IELTS Academic (online ok, minimum 6.5, no One Skill Retake), Cambridge C1/C2, ITACE C1/C2. Source: kuleuven.be/english/apply/language-requirements"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_eminent",
+   "track": "masters",
+   "batch": 1,
+   "country": "Germany",
+   "who": "EMINENT, European Master on Embedded Intelligence Nanosystems Engineering",
+   "where": "University of Siegen with Greece, Portugal and France, 2 years",
+   "why": "Electronics and smart sensors, the nearest neighbour of a bioelectric BSc. The scholarship is EUR 1,400 a month for up to 24 months, and every application counts as a scholarship application. Even without it there is no tuition.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-03-01",
+   "page": "https://eminent-master.eu/apply-now/",
+   "match": 6,
+   "chance": 3,
+   "competition": "Medium",
+   "verified": "2026-12-20",
+   "note": "Application period 1 Nov 2026 to 1 March 2027. Not biomedical-branded. BSc final grade, converted to the German scale, must be at least 2.7, check the conversion of her GPA. English: upper B2 from a test centre only (no online home tests): TOEFL iBT 93, IELTS Academic 6.5, PTE Academic 63, Cambridge 178. Two letters of recommendation from scholars of her undergraduate programme. Iran eligibility is not stated explicitly, no exclusion was found.",
+   "kit": {
+    "title": "EMINENT (Siegen and partners)",
+    "intro": "Deadline 1 March 2027. Application through the Siegen portal, linked on the card.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her name, address, grades and references come from the form she fills out. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "BSc certificate and transcripts",
+        "value": "",
+        "hint": "180 ECTS equivalent, certified English translation"
+       },
+       {
+        "label": "English test certificate",
+        "value": "",
+        "hint": "Test centre only, no online home tests"
+       },
+       {
+        "label": "Two letters of recommendation",
+        "value": "",
+        "hint": "From scholars of her undergraduate programme"
+       },
+       {
+        "label": "Europass CV",
+        "value": "",
+        "hint": "In the programme's template"
+       }
+      ]
+     },
+     {
+      "heading": "English test rule (read before she books a test)",
+      "fields": [
+       {
+        "label": "Accepted",
+        "value": "TOEFL iBT 93, IELTS Academic 6.5 (no part below 6), PTE Academic 63, Cambridge 178, Oxford Test of English Advanced. Test centre only. Source: eminent-master.eu/application-requirement"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }

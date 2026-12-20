@@ -143,7 +143,7 @@ function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");setT
 async function copy(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){prompt("Copy this text",t)}}
 function gmail(st){return "https://mail.google.com/mail/?view=cm&fs=1"+(st.address?"&to="+encodeURIComponent(st.address):"")+"&su="+encodeURIComponent(st.subject||"")+"&body="+encodeURIComponent(st.body||"")}
 function apply(st){return st.kind==="Apply online"}
-const FLAG={Germany:"🇩🇪",Austria:"🇦🇹",Netherlands:"🇳🇱",Sweden:"🇸🇪",Finland:"🇫🇮",Switzerland:"🇨🇭"};
+const FLAG={Germany:"🇩🇪",Austria:"🇦🇹",Netherlands:"🇳🇱",Sweden:"🇸🇪",Finland:"🇫🇮",Switzerland:"🇨🇭",Belgium:"🇧🇪",Spain:"🇪🇸",Luxembourg:"🇱🇺",Italy:"🇮🇹",France:"🇫🇷"};
 function fl(c){return (FLAG[c]||"")+" "}
 function gmailReply(st){return "https://mail.google.com/mail/?view=cm&fs=1&to="+encodeURIComponent(st.reply_to||st.address||"")+"&su="+encodeURIComponent(st.reply_subject||("Re: "+(st.subject||"")))+"&body="+encodeURIComponent(st.reply_body||"")}
 function days(d){return Math.round((new Date(d)-new Date(D.updated))/864e5)}
@@ -152,13 +152,13 @@ function planView(){
   let h=`<section class="next">${next?`<small>Your next step</small><h2>${fl(next.country)}${esc(next.kind==="Apply online"?"Apply to":"Email")} ${esc(next.who)}, ${esc(next.where)}</h2><p>${esc(next.why)}</p>`
     :`<small>Batch done</small><h2>All sent. Now wait for replies.</h2><p>When someone answers, paste it to Claude and it will write your reply. If nobody answers in 10 days, ask Claude for follow-ups and batch 2.</p>`}</section>
   <div class="bar"><i style="width:${steps.length?100*done/steps.length:0}%"></i></div><div class="count">${done} of ${steps.length} done</div>
-  <div class="how"><b>How each email works</b><ol>
+  ${track==="masters"?`<div class="how"><b>How this tab works</b><ol><li>Each card is a programme that pays tuition and living costs. Deadlines are close, the first is 15 January.</li><li>Press <b>Copy-paste page</b> for the documents and the exact English-test rule, then <b>Open application</b>.</li><li>Press <b>Mark as sent</b> when the application is submitted.</li></ol><div class="visa" style="margin-top:8px">Read <b>Funding facts</b> first. The English test is the biggest blocker, and there are cheaper tuition-only options listed there.</div></div>`:`<div class="how"><b>How each email works</b><ol>
    <li>Press <b>Open in Gmail</b>. The subject and text are filled in for you.</li>
    <li>Press <b>Professor's page</b> and copy their email address into the "To" box (it is filled already when we know it).</li>
    <li>Attach your CV, <code>Mahrad_Ghazli_Academic_CV_2026-11-13.pdf</code>.</li>
    <li>Send, then press <b>Mark as sent</b> here.</li></ol>
    <b>Steps that say "Apply online"</b> go through the university's own portal, not email. Press <b>Copy cover letter</b>, paste it into a document, save it as PDF and upload it with your CV.
-   <div class="visa" style="margin-top:8px">Send 2 or 3 a day, in the morning Europe time. Orange ones are real open PhD positions, do those first.<br><b>Match</b> is how close their research is to yours. <b>Chance</b> is a rough guess of getting a positive reply, based on competition and whether they have money now. Ten emails at chance 5 usually give two or three real conversations.</div></div>
+   <div class="visa" style="margin-top:8px">Send 2 or 3 a day, in the morning Europe time. Orange ones are real open PhD positions, do those first.<br><b>Match</b> is how close their research is to yours. <b>Chance</b> is a rough guess of getting a positive reply, based on competition and whether they have money now. Ten emails at chance 5 usually give two or three real conversations.</div>`}</div>
 `;
   let lastGroup='';
   [...steps.filter(x=>!sent[x.id]),...steps.filter(x=>sent[x.id])].forEach((st,i)=>{
