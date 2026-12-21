@@ -3286,7 +3286,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027, verified live on 21 Dec 2026 on career.uni-bremen.de. Send ONE English PDF by email to Prof. Tanja Schultz, quoting A202-26. Everything the advert asks for is inside the PDF (17 pages, 1.9 MB). English C1 at the time of hiring, no test named. See the copy-paste page for the steps. BSc certificate: replace the self-made translation page with a certified translation before sending.",
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. You can send TODAY. The PDF (16 pages, 1.4 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, ICBME paper and referees. The certified translation of the BSc certificate follows by a second email before 15 Jan (text on the copy-paste page). English C1 at the time of hiring, no test named.",
    "kit": {
     "title": "University of Bremen, Machine Listening Lab (A202-26)",
     "intro": "Deadline 15 January 2027. This is an email application, no portal. Press Open in Gmail on the card, or copy the fields below.",
@@ -3312,7 +3312,7 @@
        {
         "label": "Attachment",
         "value": "Bremen-upload/Ghazli_Application_A202-26.pdf",
-        "hint": "One PDF, 17 pages, all in English, no photo"
+        "hint": "One PDF, 16 pages, all in English, no photo"
        }
       ]
      },
@@ -3332,9 +3332,9 @@
         "value": "Page 3, third-party funding: none"
        },
        {
-        "label": "BSc degree certificate",
-        "value": "Certified English translation (stamped) plus the Persian original",
-        "hint": "NEEDS AN OFFICIAL TRANSLATION first. Take the original BSc certificate (and the BSc transcript) to an official translator in Tehran (دارالترجمه رسمی), ask for a certified English translation with the translator's stamp, scan the stamped translation together with the Persian original, and upload that one PDF. Do not upload the self-made translation page. Plan: get it by about 5 Jan, then fill the form in one sitting."
+        "label": "Degree documents",
+        "value": "Statement on degree documents (page 4)",
+        "hint": "MSc certificate not issued yet. BSc certified translation follows by a second email before 15 Jan"
        },
        {
         "label": "Transcripts",
@@ -3366,6 +3366,24 @@
         "label": "Check",
         "value": "Open the PDF once and read page 1 and the referees page",
         "hint": "Make sure no page is upside down or blurry"
+       }
+      ]
+     },
+     {
+      "heading": "Step 4, second email before 15 Jan",
+      "fields": [
+       {
+        "label": "Subject",
+        "value": "A202-26, certified translation of my BSc degree certificate"
+       },
+       {
+        "label": "Body",
+        "value": "As announced in my application for reference A202-26, I attach the certified English translation of my BSc degree certificate, together with the Persian original, as one PDF file."
+       },
+       {
+        "label": "Attachment",
+        "value": "The stamped translation plus the Persian original as one PDF",
+        "hint": "Get it from an official translator in Tehran first"
        }
       ]
      }
