@@ -145,9 +145,10 @@
   "siegen_apply": "2026-12-09T13:47:44.252Z",
   "teco_apply": "2026-12-09T13:47:47.931Z",
   "tuwien_biodevx": "2026-12-21T08:40:10.062Z",
-  "hannover_update": "2026-12-21T08:40:12.700Z"
+  "hannover_update": "2026-12-21T08:40:12.700Z",
+  "bremen_mll": "2026-12-21T09:49:02.943Z"
  },
- "updated": "2026-12-21T09:47:56.221Z",
+ "updated": "2026-12-21T09:49:06.508Z",
  "log": [
   {
    "kind": "sent",
@@ -1312,6 +1313,12 @@
    "id": "tuwien_biodevx",
    "on": true,
    "at": "2026-12-21T09:47:52.758Z"
+  },
+  {
+   "kind": "opened",
+   "id": "bremen_mll",
+   "on": true,
+   "at": "2026-12-21T09:49:02.943Z"
   }
  ],
  "skipped": {
