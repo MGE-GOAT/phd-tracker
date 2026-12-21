@@ -3313,11 +3313,48 @@
     "blocks": [
      {
       "heading": "Referees (all three confirmed)",
-      "note": "Their names and emails are not kept on this public page. Open the private file ~/Downloads/referees-copy-paste.html on your computer and copy from there.",
+      "note": "The TU Wien portal asks for 2, use the first two. Hannover has three slots. Leave the box about the referent sending a letter directly unticked unless a referee told you they will.",
       "fields": [
        {
-        "label": "Where",
-        "value": "~/Downloads/referees-copy-paste.html"
+        "label": "Reference 1, Name",
+        "value": "Dr. Hoda Mohammadzadeh"
+       },
+       {
+        "label": "Reference 1, Job title reference (max 100 characters)",
+        "value": "Assoc. Professor, Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis"
+       },
+       {
+        "label": "Reference 1, Email address",
+        "value": "hoda@sharif.edu"
+       },
+       {
+        "label": "Reference 2, Name",
+        "value": "Dr. Mehran Jahed"
+       },
+       {
+        "label": "Reference 2, Job title reference (max 100 characters)",
+        "value": "Assoc. Professor, Electrical Engineering, Sharif University. Supervisor of the BME Lab, I was TA"
+       },
+       {
+        "label": "Reference 2, Email address",
+        "value": "jahed@sharif.edu"
+       },
+       {
+        "label": "Reference 3, Name",
+        "value": "Dr. Bijan Vosoughi Vahdat"
+       },
+       {
+        "label": "Reference 3, Job title reference (max 100 characters)",
+        "value": "Electrical Engineering, Sharif University of Technology. Instructor of Neural Modeling (I was TA)"
+       },
+       {
+        "label": "Reference 3, Email address",
+        "value": "vahdat@sharif.edu"
+       },
+       {
+        "label": "Telephone number (all three)",
+        "value": "",
+        "hint": "Optional, leave empty if you do not have it"
        }
       ]
      },
@@ -3795,11 +3832,48 @@
     "blocks": [
      {
       "heading": "Referees (all three confirmed)",
-      "note": "Their names and emails are not kept on this public page. Open the private file ~/Downloads/referees-copy-paste.html on your computer and copy from there.",
+      "note": "The TU Wien portal asks for 2, use the first two. Hannover has three slots. Leave the box about the referent sending a letter directly unticked unless a referee told you they will.",
       "fields": [
        {
-        "label": "Where",
-        "value": "~/Downloads/referees-copy-paste.html"
+        "label": "Reference 1, Name",
+        "value": "Dr. Hoda Mohammadzadeh"
+       },
+       {
+        "label": "Reference 1, Job title reference (max 100 characters)",
+        "value": "Assoc. Professor, Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis"
+       },
+       {
+        "label": "Reference 1, Email address",
+        "value": "hoda@sharif.edu"
+       },
+       {
+        "label": "Reference 2, Name",
+        "value": "Dr. Mehran Jahed"
+       },
+       {
+        "label": "Reference 2, Job title reference (max 100 characters)",
+        "value": "Assoc. Professor, Electrical Engineering, Sharif University. Supervisor of the BME Lab, I was TA"
+       },
+       {
+        "label": "Reference 2, Email address",
+        "value": "jahed@sharif.edu"
+       },
+       {
+        "label": "Reference 3, Name",
+        "value": "Dr. Bijan Vosoughi Vahdat"
+       },
+       {
+        "label": "Reference 3, Job title reference (max 100 characters)",
+        "value": "Electrical Engineering, Sharif University of Technology. Instructor of Neural Modeling (I was TA)"
+       },
+       {
+        "label": "Reference 3, Email address",
+        "value": "vahdat@sharif.edu"
+       },
+       {
+        "label": "Telephone number (all three)",
+        "value": "",
+        "hint": "Optional, leave empty if you do not have it"
        }
       ]
      },
