@@ -3286,7 +3286,90 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027, verified live on 21 Dec 2026 on career.uni-bremen.de. Send ONE PDF in English by email to Prof. Tanja Schultz, tanja.schultz@uni-bremen.de (the address printed on the advert), quoting A202-26. Questions about the content go to Dr. Saurav Pahuja, pahuja@uni-bremen.de. The PDF is ~/Downloads/Bremen-upload/Ghazli_Application_A202-26.pdf (14 pages: letter, CV with the publication list, transcripts, thesis title and abstract, ICBME paper, and a referees page with three confirmed referees). The advert asks for a motivation letter, CV, certificates, transcripts, publication list and referee contact details, no photos, copies only. English C1 at the time of hiring, no test named. An anabin printout or ZAB evaluation of the Iranian degree may be asked later. Hiring is subject to available funds."
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live on 21 Dec 2026 on career.uni-bremen.de. Send ONE English PDF by email to Prof. Tanja Schultz, quoting A202-26. Everything the advert asks for is inside the PDF (17 pages, 1.9 MB). English C1 at the time of hiring, no test named. See the copy-paste page for the steps.",
+   "kit": {
+    "title": "University of Bremen, Machine Listening Lab (A202-26)",
+    "intro": "Deadline 15 January 2027. This is an email application, no portal. Press Open in Gmail on the card, or copy the fields below.",
+    "blocks": [
+     {
+      "heading": "Step 1, the email",
+      "fields": [
+       {
+        "label": "To",
+        "value": "tanja.schultz@uni-bremen.de",
+        "hint": "Printed on the advert"
+       },
+       {
+        "label": "Questions about the content go to",
+        "value": "pahuja@uni-bremen.de",
+        "hint": "Dr. Saurav Pahuja, only if you have a question"
+       },
+       {
+        "label": "Subject",
+        "value": "Application A202-26, doctoral position in the Machine Listening Lab",
+        "hint": "The reference A202-26 must be in the subject or the text"
+       },
+       {
+        "label": "Attachment",
+        "value": "Bremen-upload/Ghazli_Application_A202-26.pdf",
+        "hint": "One PDF, 17 pages, all in English, no photo"
+       }
+      ]
+     },
+     {
+      "heading": "Step 2, what is inside the PDF (the advert's list)",
+      "fields": [
+       {
+        "label": "Page 1",
+        "value": "Motivation letter"
+       },
+       {
+        "label": "CV",
+        "value": "Page 2"
+       },
+       {
+        "label": "Publication list",
+        "value": "Page 3, third-party funding: none"
+       },
+       {
+        "label": "BSc degree certificate",
+        "value": "English translation page, then the Persian original"
+       },
+       {
+        "label": "Transcripts",
+        "value": "BSc and MSc, English translation"
+       },
+       {
+        "label": "MSc thesis",
+        "value": "English title page and abstract"
+       },
+       {
+        "label": "Paper",
+        "value": "ICBME 2026"
+       },
+       {
+        "label": "Referees",
+        "value": "Last page, three confirmed referees, contact details only"
+       }
+      ]
+     },
+     {
+      "heading": "Step 3, optional, before you send",
+      "fields": [
+       {
+        "label": "MSc verification letter",
+        "value": "~/Downloads/TUWien-BioDevX-upload/MSc_verification_letter_DRAFT_for_Dr_Mohammadzade_to_sign.docx",
+        "hint": "The same letter you need for TU Wien. Once Dr. Mohammadzade signs it, attach it as a second file, the email already says you can send it on request"
+       },
+       {
+        "label": "Check",
+        "value": "Open the PDF once and read page 1 and the referees page",
+        "hint": "Make sure no page is upside down or blurry"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "tuwien_biodevx",
