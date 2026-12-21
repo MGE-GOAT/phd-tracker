@@ -3499,6 +3499,237 @@
      }
     ]
    }
+  },
+  {
+   "id": "m_salzburg_ais",
+   "track": "masters",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Applied Image and Signal Processing (joint master of FH Salzburg and University of Salzburg)",
+   "where": "Salzburg, 4 semesters, English, 20 places per year",
+   "why": "LOW COST, not fully funded. Same city as your Salzburg PhD application. Tuition about EUR 363 to 726 a semester plus EUR 26.20. English is judged in an interview, no certificate needed. Signal processing fits a bioelectric BSc.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-02-28",
+   "page": "https://www.fh-salzburg.ac.at/studium/it/applied-image-and-signal-processing-joint-master/admission",
+   "match": 7,
+   "chance": 3,
+   "competition": "Medium",
+   "verified": "2026-12-21",
+   "note": "Non-EU deadline 28 Feb 2027, and that date also covers fully legalised and certified-translated documents, which is the main risk because legalisation takes months. The transcript must show programming, algorithms and signal-processing content (Laplace and Z transform). A deposit of EUR 389.20 must be paid by Visa or Mastercard, which is hard on an Iranian card. Final tuition for non-EU is not published, ask office.it@fh-salzburg.ac.at. Whether her Azad degree is accepted is unknown.",
+   "kit": {
+    "title": "Applied Image and Signal Processing, Salzburg",
+    "intro": "Deadline 28 February 2027. Interview in English replaces the English certificate.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her grades, referees and English proof come from her own files. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "CV",
+        "value": "",
+        "hint": ""
+       },
+       {
+        "label": "Degree and transcripts, legalised",
+        "value": "",
+        "hint": "Iran: ministry of education or science, then the foreign ministry, then the embassy of the destination country in Tehran, then a certified translation. Start now, it takes weeks to months."
+       },
+       {
+        "label": "Motivation letter",
+        "value": "",
+        "hint": ""
+       },
+       {
+        "label": "Interview preparation",
+        "value": "",
+        "hint": "Covers motivation, plans to pay living costs in Austria, and skills in informatics, maths and signal processing"
+       }
+      ]
+     },
+     {
+      "heading": "English rule (read before booking any test)",
+      "fields": [
+       {
+        "label": "Rule",
+        "value": "Adequate English is assumed and assessed in an individual interview. A certificate is welcome but not required. Source: fh-salzburg.ac.at admission guide"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_tuwien_bme",
+   "track": "masters",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Biomedical Engineering (TU Wien Master, specialisation Biomedical Signals and Instrumentation)",
+   "where": "Vienna, 4 semesters, English",
+   "why": "LOW COST, not fully funded. Best subject match of all. EUR 726.72 per semester plus EUR 26.20. Same city as your TU Wien BioDevX application.",
+   "kind": "Apply online",
+   "hot": false,
+   "deadline": "2027-07-15",
+   "page": "https://www.tuwien.at/en/studies/studies/master-programmes/electrical-engineering-and-information-technology/biomedical-engineering",
+   "match": 9,
+   "chance": 4,
+   "competition": "Medium",
+   "verified": "2026-12-21",
+   "note": "Applications from 16 Jan to 15 Jul 2027 for the winter semester (recommended window). An English B2 certificate is required with the application, without it she cannot apply. Accepted: Cambridge B2 First or C1 (160+), or a B2 exam of a university language centre in an EU, UK or US type country. Up to 30 ECTS of supplementary courses may be required, taught in German. Paper-only application, documents fully legalised. Whether her Azad degree is accepted is unknown.",
+   "kit": {
+    "title": "TU Wien Biomedical Engineering",
+    "intro": "Application window 16 Jan to 15 Jul 2027, paper application.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her grades, referees and English proof come from her own files. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "English B2 certificate",
+        "value": "",
+        "hint": "Needed with the application"
+       },
+       {
+        "label": "Degree and transcripts, legalised",
+        "value": "",
+        "hint": "Iran: ministry of education or science, then the foreign ministry, then the embassy of the destination country in Tehran, then a certified translation. Start now, it takes weeks to months."
+       },
+       {
+        "label": "CV and motivation letter",
+        "value": "",
+        "hint": ""
+       }
+      ]
+     },
+     {
+      "heading": "English rule (read before booking any test)",
+      "fields": [
+       {
+        "label": "Rule",
+        "value": "B2 or higher, valid for 2 years: Cambridge B2 First or C1 Advanced (160+), or a university language-centre B2 exam in the EU, EEA, UK, US, CA, AU or NZ. No Duolingo. Source: tuwien.at"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_fhooe_me",
+   "track": "masters",
+   "batch": 1,
+   "country": "Austria",
+   "who": "Medical Engineering (FH Upper Austria, Linz)",
+   "where": "Linz, English, full-time, 20 places",
+   "why": "LOW COST, not fully funded. Best fit of all (9/10). EUR 726.72 per semester plus EUR 26.20. Same city as your two JKU Linz applications. A merit scholarship halves the fee after the first semester.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-03-31",
+   "page": "https://fh-ooe.at/en/degree-programs/medical-engineering-master",
+   "match": 9,
+   "chance": 4,
+   "competition": "Medium",
+   "verified": "2026-12-21",
+   "note": "Non-EU deadlines 31 Jan 2027 and 31 Mar 2027 (the overview box says 31 May, plan for 31 Mar). English B2 certificate required: IELTS Academic 6.0, TOEFL iBT 78, Cambridge, PTE 62, Oxford Advanced 120. Duolingo and university English-medium letters are rejected, and the interview does not replace the certificate. Needs a biomedical BSc with at least 120 ECTS of medical-engineering content on a legalised transcript. She can send the transcript to mme@fh-linz.at for a suitability check first.",
+   "kit": {
+    "title": "FH Upper Austria Medical Engineering, Linz",
+    "intro": "Deadlines 31 January and 31 March 2027. Interview dates for non-EU: 16 Feb and 13 Apr 2027.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her grades, referees and English proof come from her own files. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "English B2 certificate",
+        "value": "",
+        "hint": "IELTS 6.0, TOEFL 78, Cambridge, PTE 62 or Oxford Advanced"
+       },
+       {
+        "label": "Degree and transcripts, legalised",
+        "value": "",
+        "hint": "Iran: ministry of education or science, then the foreign ministry, then the embassy of the destination country in Tehran, then a certified translation. Start now, it takes weeks to months."
+       },
+       {
+        "label": "Transcript suitability check",
+        "value": "",
+        "hint": "Email the transcript to mme@fh-linz.at"
+       },
+       {
+        "label": "CV and motivation letter",
+        "value": "",
+        "hint": ""
+       }
+      ]
+     },
+     {
+      "heading": "English rule (read before booking any test)",
+      "fields": [
+       {
+        "label": "Rule",
+        "value": "IELTS Academic 6.0, TOEFL iBT 78, Cambridge, PTE 62, Oxford Advanced 120. Duolingo, Babbel and English-instruction letters are not accepted. Source: fh-ooe.at"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "m_luh_nano",
+   "track": "masters",
+   "batch": 1,
+   "country": "Germany",
+   "who": "Nanotechnology M.Sc., English strand, specialisation Biomedical Engineering (Leibniz University Hannover)",
+   "where": "Hannover, 4 semesters",
+   "why": "LOW COST, not fully funded. No tuition at all, only a semester contribution of about EUR 450 to 480 that includes a public-transport ticket. Same city as your Hannover PhD application. Lowest English bar of all, B2.",
+   "kind": "Apply online",
+   "hot": false,
+   "deadline": "2027-07-15",
+   "page": "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/nanotechnology-1",
+   "match": 6,
+   "chance": 4,
+   "competition": "Low",
+   "verified": "2026-12-21",
+   "note": "Winter semester deadline 15 Jul 2027. English B2: IELTS 5.5, TOEFL iBT 72, PTE 59, Cambridge B2 First or telc. Needs at least 15 ECTS maths, 15 ECTS in one of chemistry, physics, electrical or mechanical engineering and 10 ECTS in each of the other three, so her transcript decides, a bioelectric BSc may lack chemistry or mechanical engineering. Non-EU applicants likely need a uni-assist document check (6 to 8 weeks), sources conflict. Biomedical Engineering is a specialisation inside a nanotechnology degree.",
+   "kit": {
+    "title": "LUH Nanotechnology, Hannover",
+    "intro": "Deadline 15 July 2027.",
+    "blocks": [
+     {
+      "heading": "Documents to prepare",
+      "note": "Her grades, referees and English proof come from her own files. Date of birth, phone and passport number she types herself.",
+      "fields": [
+       {
+        "label": "English B2 certificate",
+        "value": "",
+        "hint": "IELTS 5.5, TOEFL 72, PTE 59, Cambridge B2 First, telc"
+       },
+       {
+        "label": "Transcript with credits per subject",
+        "value": "",
+        "hint": "Maths, chemistry, physics, electrical and mechanical engineering"
+       },
+       {
+        "label": "uni-assist document check",
+        "value": "",
+        "hint": "Likely needed for non-EU, start early"
+       },
+       {
+        "label": "CV",
+        "value": "",
+        "hint": ""
+       }
+      ]
+     },
+     {
+      "heading": "English rule (read before booking any test)",
+      "fields": [
+       {
+        "label": "Rule",
+        "value": "B2: TOEFL iBT 72, IELTS Academic 5.5, Cambridge B2 First, PTE Academic 59, telc English B2-C1. A Persian-taught degree gives no waiver. Source: uni-hannover.de"
+       }
+      ]
+     }
+    ]
+   }
   }
  ]
 }
