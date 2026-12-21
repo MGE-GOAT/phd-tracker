@@ -143,9 +143,10 @@
   "tue_edgeai_apply": "2026-12-09T13:47:17.485Z",
   "siegen_apply": "2026-12-09T13:47:44.252Z",
   "teco_apply": "2026-12-09T13:47:47.931Z",
-  "tuwien_biodevx": "2026-12-21T08:40:10.062Z"
+  "tuwien_biodevx": "2026-12-21T08:40:10.062Z",
+  "hannover_update": "2026-12-21T08:40:12.700Z"
  },
- "updated": "2026-12-21T08:40:13.836Z",
+ "updated": "2026-12-21T08:40:15.887Z",
  "log": [
   {
    "kind": "sent",
@@ -1292,6 +1293,12 @@
    "id": "tuwien_biodevx",
    "on": true,
    "at": "2026-12-21T08:40:10.062Z"
+  },
+  {
+   "kind": "opened",
+   "id": "hannover_update",
+   "on": true,
+   "at": "2026-12-21T08:40:12.700Z"
   }
  ],
  "skipped": {
