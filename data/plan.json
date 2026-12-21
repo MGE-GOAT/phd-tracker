@@ -3309,8 +3309,216 @@
    "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, no AI-use line, the advert asks for an AI-use disclosure, add one if any AI helped write it), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the referees page. The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in.",
    "kit": {
     "title": "TU Wien BioDevX, Research Project 10",
-    "intro": "Deadline 14 January 2027. Apply at https://jobs.tuwien.ac.at/Register/269051 (press Open application).",
+    "intro": "Deadline 14 January 2027. Apply at https://jobs.tuwien.ac.at/Register/269051. The form has these steps in this order. Phone and date of birth are private and saved only in your browser.",
     "blocks": [
+     {
+      "heading": "Step 1, CV and personal information",
+      "note": "Upload 2_CV.pdf first, the form reads photo and details from it. Check every field it fills.",
+      "fields": [
+       {
+        "label": "CV upload",
+        "value": "TUWien-BioDevX-upload/2_CV.pdf"
+       },
+       {
+        "label": "Salutation",
+        "value": "Mr."
+       },
+       {
+        "label": "Gender *",
+        "value": "Male"
+       },
+       {
+        "label": "Title before name",
+        "value": "",
+        "hint": "Leave empty"
+       },
+       {
+        "label": "Title after name",
+        "value": "",
+        "hint": "Leave empty, the MSc certificate is not issued yet"
+       },
+       {
+        "label": "First name(s) *",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name(s) *",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Email address *",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone number",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth * (M/d/yyyy)",
+        "value": "",
+        "hint": "Month, day, year",
+        "private": true
+       },
+       {
+        "label": "Address",
+        "value": "Flat 16, Block 9, 10th West Street, North Sazeman Barname"
+       },
+       {
+        "label": "ZIP code",
+        "value": "1483993969"
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country *",
+        "value": "Iran",
+        "hint": "The form pre-fills Austria, change it"
+       },
+       {
+        "label": "Citizenship *",
+        "value": "Iran"
+       }
+      ]
+     },
+     {
+      "heading": "Step 2, documents and source",
+      "fields": [
+       {
+        "label": "Add more documents (max 10 MB each)",
+        "value": "3_Transcripts_MSc_and_BSc_English.pdf, 4_Thesis_summary_English.pdf, 5_Referees.pdf, and 1_Motivation_letter.pdf if the form has no own slot"
+       },
+       {
+        "label": "Where did you hear about us?",
+        "value": "TU Wien job board",
+        "hint": "Pick the closest option, not None"
+       },
+       {
+        "label": "Details",
+        "value": "jobs.tuwien.ac.at"
+       }
+      ]
+     },
+     {
+      "heading": "Step 3, Bachelor's degree",
+      "fields": [
+       {
+        "label": "Country *",
+        "value": "Iran"
+       },
+       {
+        "label": "Name *",
+        "value": "Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "Link to university website *",
+        "value": "https://srbiau.ac.ir"
+       },
+       {
+        "label": "Study program *",
+        "value": "Biomedical Engineering (Biomaterials)"
+       },
+       {
+        "label": "Enrollment day",
+        "value": "September 2019"
+       },
+       {
+        "label": "End / graduation",
+        "value": "November 2023"
+       },
+       {
+        "label": "GPA *",
+        "value": "16.68",
+        "hint": "Native 0 to 20 scale, from the BSc transcript"
+       },
+       {
+        "label": "Best possible passing grade *",
+        "value": "20"
+       },
+       {
+        "label": "Worst possible passing grade *",
+        "value": "10"
+       }
+      ]
+     },
+     {
+      "heading": "Step 4, Master's degree",
+      "fields": [
+       {
+        "label": "Country *",
+        "value": "Iran"
+       },
+       {
+        "label": "Name *",
+        "value": "Sharif University of Technology"
+       },
+       {
+        "label": "Link to university website *",
+        "value": "https://www.sharif.edu"
+       },
+       {
+        "label": "Study program *",
+        "value": "Biomedical Engineering, bioelectric track"
+       },
+       {
+        "label": "Enrollment day",
+        "value": "September 2024"
+       },
+       {
+        "label": "End",
+        "value": "23 September 2026",
+        "hint": "Requirements completed, the certificate is not issued yet"
+       },
+       {
+        "label": "GPA *",
+        "value": "16.89",
+        "hint": "Native 0 to 20 scale, from the Sharif transcript"
+       },
+       {
+        "label": "Best possible passing grade *",
+        "value": "20"
+       },
+       {
+        "label": "Worst possible passing grade *",
+        "value": "12"
+       },
+       {
+        "label": "Title of master's thesis",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       },
+       {
+        "label": "Additional academic titles",
+        "value": "",
+        "hint": "Leave empty"
+       }
+      ]
+     },
+     {
+      "heading": "Step 5, skills, interests, project, self-assessment",
+      "fields": [
+       {
+        "label": "Additional Skills",
+        "value": "Applied AI Scientist at Peekage (a Canadian company, remote), Feb 2026 to present: tool-using LLM agents and retrieval-augmented generation in Python. Embedded and ML systems engineer at Nobin, developer of the Noban device, Oct 2024 to Nov 2026: C++ device pipeline, int8 model deployment on Raspberry Pi. Teaching assistant at Sharif University of Technology in Fall 2025: Biomedical Engineering Lab, Computer Vision Lab and Neural Modeling. Open-source projects with tests at github.com/MGE-GOAT. English fluent, German intermediate."
+       },
+       {
+        "label": "Research Interests * (up to 5 keywords)",
+        "value": "biosignal processing, time-series machine learning, edge AI and TinyML, biomedical sensing, audio and speech machine learning"
+       },
+       {
+        "label": "Preferred Research Projects",
+        "value": "1. Project 10: Data-efficient timeseries: AI for Biosensors and medical Devices",
+        "hint": "Leave the second and third choices empty, the letter says Project 10 is the only choice"
+       },
+       {
+        "label": "Self-Assessment *",
+        "value": "",
+        "hint": "Pick the top-half option. Your GPA 16.89 is slightly above the class average (16.63 department, 16.7 university). Do not claim top 10 percent unless your department confirmed it."
+       }
+      ]
+     },
      {
       "heading": "Referees (all three confirmed)",
       "note": "The TU Wien portal asks for 2, use the first two. Hannover has three slots. Leave the box about the referent sending a letter directly unticked unless a referee told you they will.",
