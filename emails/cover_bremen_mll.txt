@@ -9,9 +9,9 @@ For my thesis I built Noban, an always-on voice assistant for older adults. All 
 
 On the physiological side, I classified hand gestures from EMG signals and denoised ECG recordings in coursework. I have not worked with EEG yet, and I have not trained a speaker extraction model. I would start by reading your group's work on EEG-based auditory attention and building a baseline extraction model, and I would ask for help early.
 
-I work in Python with PyTorch and TensorFlow, and I keep open-source projects with tests at github.com/MGE-GOAT. My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027, and a journal manuscript is under submission. My English is fluent. I write and publish in English and I work remotely in English as an applied AI scientist for a Canadian company. I am glad to show this in an interview. My German is intermediate.
+I work in Python with PyTorch and TensorFlow, and I keep open-source projects with tests at github.com/MGE-GOAT. My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027, and in December 2026 I submitted a journal manuscript to Measurement. My English is fluent. I write and publish in English and I work remotely in English as an applied AI scientist for a Canadian company. I am glad to show this in an interview. My German is intermediate.
 
-This PDF contains this letter, my CV, my MSc and BSc transcripts in English translation, the English title page and abstract of my MSc thesis, and my ICBME 2026 paper. Thank you for considering my application.
+This PDF contains this letter, my CV, my MSc and BSc transcripts in English translation, the English title page and abstract of my MSc thesis, and my ICBME 2026 paper, and the contact details of my three academic referees, who have agreed. Thank you for considering my application.
 
 Kind regards,
 Mahrad Ghazli

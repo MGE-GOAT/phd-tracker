@@ -9,7 +9,7 @@ Project 10 is about learning well from small amounts of sensor data, and that is
 
 I also worked with biosignals in coursework. I classified hand gestures from EMG signals and denoised ECG recordings. I work in Python with PyTorch and TensorFlow, and I evaluate with grouped cross-validation and repeated runs. I have not worked with medical device regulation or with clinical partners, and I would learn both in the college.
 
-My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027, and a journal manuscript is under submission. My English is fluent. I write and publish in English and I work remotely in English for a Canadian company, and I am glad to show this in an interview. My German is intermediate and still improving.
+My thesis led to two papers so far, one accepted at ICBME 2026 and one submitted to ICEE 2027, and in December 2026 I submitted a journal manuscript to Measurement. My English is fluent. I write and publish in English and I work remotely in English for a Canadian company, and I am glad to show this in an interview. My German is intermediate and still improving.
 
 Use of AI tools. I used an AI assistant to help with the wording and formatting of my application documents. The work, results and experience described are my own.
 
