@@ -3306,7 +3306,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "AI for biosensor and medical-device time series",
-   "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, has the AI-use line the advert asks for, check it is true for you), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the referees page. The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in.",
+   "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, no AI-use line, the advert asks for an AI-use disclosure, add one if any AI helped write it), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the referees page. The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in.",
    "kit": {
     "title": "TU Wien BioDevX, Research Project 10",
     "intro": "Deadline 14 January 2027. Apply at https://jobs.tuwien.ac.at/Register/269051 (press Open application).",
