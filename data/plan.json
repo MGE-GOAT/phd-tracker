@@ -3684,6 +3684,11 @@
        {
         "label": "Motivation Letter *",
         "value": "1_Motivation_letter.pdf"
+       },
+       {
+        "label": "Add more documents: statement on degree documents",
+        "value": "Use ONE file from the folder",
+        "hint": "11_..._translation_attached.pdf if you upload the certified BSc translation, or 11_..._translation_to_follow.pdf if the translation is not ready by the day you send, then email it to karriere@tuwien.ac.at before 14 Jan"
        }
       ]
      },
