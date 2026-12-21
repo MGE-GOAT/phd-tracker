@@ -3286,7 +3286,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. You can send TODAY. The PDF (16 pages, 1.4 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, ICBME paper and referees. The certified translation of the BSc certificate follows by a second email before 15 Jan (text on the copy-paste page). English C1 at the time of hiring, no test named.",
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. You can send TODAY. The PDF (44 pages, 2.7 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, all three papers (ICBME, ICEE, Measurement) and the referees. The certified translation of the BSc certificate follows by a second email before 15 Jan (text on the copy-paste page). English C1 at the time of hiring, no test named.",
    "kit": {
     "title": "University of Bremen, Machine Listening Lab (A202-26)",
     "intro": "Deadline 15 January 2027. This is an email application, no portal. Press Open in Gmail on the card, or copy the fields below.",
@@ -3312,7 +3312,7 @@
        {
         "label": "Attachment",
         "value": "Bremen-upload/Ghazli_Application_A202-26.pdf",
-        "hint": "One PDF, 16 pages, all in English, no photo"
+        "hint": "One PDF, 44 pages, 2.7 MB, all in English, no photo"
        }
       ]
      },
@@ -3345,8 +3345,8 @@
         "value": "English title page and abstract"
        },
        {
-        "label": "Paper",
-        "value": "ICBME 2026"
+        "label": "Papers",
+        "value": "ICBME 2026, ICEE 2027 (submitted), Measurement manuscript (submitted)"
        },
        {
         "label": "Referees",
