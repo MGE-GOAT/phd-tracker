@@ -3385,12 +3385,8 @@
       ]
      },
      {
-      "heading": "Step 2, documents and source",
+      "heading": "Step 2, source",
       "fields": [
-       {
-        "label": "Add more documents (max 10 MB each)",
-        "value": "3_Transcripts_MSc_and_BSc_English.pdf, 4_Thesis_summary_English.pdf, 5_Referees.pdf, and 1_Motivation_letter.pdf if the form has no own slot"
-       },
        {
         "label": "Where did you hear about us?",
         "value": "TU Wien job board",
@@ -3399,6 +3395,11 @@
        {
         "label": "Details",
         "value": "jobs.tuwien.ac.at"
+       },
+       {
+        "label": "Add more documents",
+        "value": "",
+        "hint": "Not needed, every document has its own slot below"
        }
       ]
      },
@@ -3520,74 +3521,105 @@
       ]
      },
      {
-      "heading": "Referees (all three confirmed)",
-      "note": "The TU Wien portal asks for 2, use the first two. Hannover has three slots. Leave the box about the referent sending a letter directly unticked unless a referee told you they will.",
+      "heading": "Step 6, references (2 required, English)",
+      "note": "IMPORTANT: the form says each referee must send a recommendation letter, and you must tell them. Letters can be uploaded in the two slots below the references or sent by the referee to karriere@tuwien.ac.at with your name and the position, by 14 Jan 2027. Send them the message from ~/Downloads/TUWien-referee-request.html today. The first box asks for first and last name, affiliation and telephone number in one line.",
       "fields": [
        {
-        "label": "Reference 1, Name",
-        "value": "Dr. Hoda Mohammadzadeh"
+        "label": "Reference 1 (name, affiliation, telephone)",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, Department of Electrical Engineering, Tehran, telephone: ",
+        "hint": "Add the telephone number you have for them. If you have none, ask them for one"
        },
        {
-        "label": "Reference 1, Job title reference (max 100 characters)",
-        "value": "Assoc. Professor, Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis"
-       },
-       {
-        "label": "Reference 1, Email address",
+        "label": "Reference 1: Email address *",
         "value": "hoda@sharif.edu"
        },
        {
-        "label": "Reference 2, Name",
-        "value": "Dr. Mehran Jahed"
+        "label": "Reference 2 (name, affiliation, telephone)",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, Department of Electrical Engineering, Tehran, telephone: ",
+        "hint": "Add the telephone number you have for them. If you have none, ask them for one"
        },
        {
-        "label": "Reference 2, Job title reference (max 100 characters)",
-        "value": "Assoc. Professor, Electrical Engineering, Sharif University. Supervisor of the BME Lab, I was TA"
-       },
-       {
-        "label": "Reference 2, Email address",
+        "label": "Reference 2: Email address *",
         "value": "jahed@sharif.edu"
        },
        {
-        "label": "Reference 3, Name",
-        "value": "Dr. Bijan Vosoughi Vahdat"
-       },
-       {
-        "label": "Reference 3, Job title reference (max 100 characters)",
-        "value": "Electrical Engineering, Sharif University of Technology. Instructor of Neural Modeling (I was TA)"
-       },
-       {
-        "label": "Reference 3, Email address",
-        "value": "vahdat@sharif.edu"
-       },
-       {
-        "label": "Telephone number (all three)",
-        "value": "",
-        "hint": "Optional, leave empty if you do not have it"
+        "label": "Recommendation letters (upload slots)",
+        "value": "Their letters if they give them to you, otherwise leave empty and they email karriere@tuwien.ac.at"
        }
       ]
      },
      {
-      "heading": "Documents (folder TUWien-BioDevX-upload in Downloads)",
+      "heading": "Step 7, previous experience (required text box)",
       "fields": [
        {
-        "label": "Motivation letter",
-        "value": "1_Motivation_letter.pdf"
+        "label": "Shortly describe your previous experience relevant to the research topic",
+        "value": "For my MSc thesis I built an on-device voice assistant for older adults. I designed a 75k-parameter wake-word model, quantized it to int8 so that it fits in 182 KB and runs in about 20 ms on a Raspberry Pi 4, and wrote the C++ pipeline around I2S microphones. Retraining on data from the device's own microphone cut false activations from 60 to 3 in a long stress test. After the thesis I wrote a manuscript, now submitted to the journal Measurement, showing that one bench measurement of a sensor's frequency response ranks how much a model degrades on it across 102 microphones, and sizes the augmentation it needs. That is the same problem as learning well from little sensor data. In coursework I classified hand gestures from EMG signals and denoised ECG recordings. My first-author paper from the thesis was accepted at ICBME 2026."
+       }
+      ]
+     },
+     {
+      "heading": "Step 8, uploads (all in English, folder TUWien-BioDevX-upload)",
+      "fields": [
+       {
+        "label": "Full transcript of BSc grades *",
+        "value": "3a_Transcript_BSc.pdf"
        },
        {
-        "label": "CV",
-        "value": "2_CV.pdf"
+        "label": "BSc Certificate *",
+        "value": "6_BSc_certificate_English_translation_and_original.pdf",
+        "hint": "English translation page first, then the Persian original. Certified translation and legalisation may be asked later"
        },
        {
-        "label": "Transcripts MSc and BSc, English",
-        "value": "3_Transcripts_MSc_and_BSc_English.pdf"
+        "label": "Full transcript of MSc grades",
+        "value": "3b_Transcript_MSc.pdf"
        },
        {
-        "label": "Thesis summary",
+        "label": "MSc Certificate",
+        "value": "MSc_verification_letter_DRAFT_for_Dr_Mohammadzade_to_sign.docx",
+        "hint": "Not awarded yet, the form wants a verification letter from your supervisor. Ask Dr. Mohammadzade to sign it on letterhead and upload the signed PDF"
+       },
+       {
+        "label": "MSc Thesis Summary *",
         "value": "4_Thesis_summary_English.pdf"
        },
        {
-        "label": "Referees",
-        "value": "5_Referees.pdf"
+        "label": "Publications (max 3)",
+        "value": "8_Publication1_ICBME2026.pdf, 9_Publication2_ICEE2027_submitted.pdf, 10_Publication3_Measurement_manuscript.pdf",
+        "hint": "Each file in its own slot if there are three, or choose the best three"
+       },
+       {
+        "label": "Language Proficiency Certificate (if available)",
+        "value": "",
+        "hint": "Leave empty, you have none"
+       },
+       {
+        "label": "Cover Letter * (project preference and use of AI)",
+        "value": "7_Cover_letter_project_and_AI.pdf",
+        "hint": "It says Project 10 only and that an AI assistant helped draft the documents. If that is not true for you, change the AI sentence before uploading, never say no AI if it was used"
+       },
+       {
+        "label": "Motivation Letter *",
+        "value": "1_Motivation_letter.pdf"
+       }
+      ]
+     },
+     {
+      "heading": "Step 9, checkboxes and Send",
+      "fields": [
+       {
+        "label": "I am an early-stage researcher *",
+        "value": "Yes",
+        "hint": "True: within four years of your first degree that entitles you to a doctorate, no doctorate yet"
+       },
+       {
+        "label": "I understand and accept the recruitment procedure *",
+        "value": "Yes",
+        "hint": "Read the position call first, link on the form"
+       },
+       {
+        "label": "Send",
+        "value": "",
+        "hint": "Do NOT press Send until every upload is done and checked. After Send you cannot access or change the documents."
        }
       ]
      }
