@@ -70,7 +70,8 @@
   "salzburg_ai_apply": "2026-12-09T08:36:23.013Z",
   "leiden_apply": "2026-12-09T08:49:28.123Z",
   "jku_neuro": "2026-12-09T08:55:21.995Z",
-  "tuwien_biodevx": "2026-12-21T09:51:27.000Z"
+  "tuwien_biodevx": "2026-12-21T09:51:27.000Z",
+  "bremen_mll": "2026-12-21T10:39:41.507Z"
  },
  "opened": {
   "schiele": "2026-11-23T09:33:36.851Z",
@@ -148,7 +149,7 @@
   "hannover_update": "2026-12-21T08:40:12.700Z",
   "bremen_mll": "2026-12-21T10:38:09.375Z"
  },
- "updated": "2026-12-21T10:38:12.907Z",
+ "updated": "2026-12-21T10:39:46.070Z",
  "log": [
   {
    "kind": "sent",
@@ -1337,6 +1338,12 @@
    "id": "bremen_mll",
    "on": true,
    "at": "2026-12-21T10:38:09.375Z"
+  },
+  {
+   "kind": "sent",
+   "id": "bremen_mll",
+   "on": true,
+   "at": "2026-12-21T10:39:41.507Z"
   }
  ],
  "skipped": {
