@@ -1,4 +1,4 @@
-To: Prof. Dr.-Ing. Tanja Schultz (copy her email address from the advert)
+To: Prof. Dr.-Ing. Tanja Schultz <tanja.schultz@uni-bremen.de>
 Subject: Application A202-26, doctoral position in the Machine Listening Lab
 
 Dear Prof. Schultz,

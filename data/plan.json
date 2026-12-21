@@ -1189,53 +1189,6 @@
       "heading": "TAB 7, Kontrolle (final check)",
       "note": "Check the summary, tick the data protection box (Datenschutzhinweisen), and submit. Leave Feedback and Newsletter empty. Keep the confirmation email.",
       "fields": []
-     },
-     {
-      "heading": "ADD BEFORE 14 JAN 2027: References (all three confirmed)",
-      "note": "Open your application in the portal, replace the CV and fill References. Leave the box about the referent sending a letter directly unticked unless a referee told you they will.",
-      "fields": [
-       {
-        "label": "Reference 1, Name",
-        "value": "Dr. Hoda Mohammadzadeh"
-       },
-       {
-        "label": "Reference 1, Job title reference (max 100 characters)",
-        "value": "Assoc. Professor, Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis"
-       },
-       {
-        "label": "Reference 1, Email address",
-        "value": "hoda@sharif.edu"
-       },
-       {
-        "label": "Reference 2, Name",
-        "value": "Dr. Mehran Jahed"
-       },
-       {
-        "label": "Reference 2, Job title reference (max 100 characters)",
-        "value": "Assoc. Professor, Electrical Engineering, Sharif University. Supervisor of the BME Lab, I was TA"
-       },
-       {
-        "label": "Reference 2, Email address",
-        "value": "jahed@sharif.edu"
-       },
-       {
-        "label": "Reference 3, Name",
-        "value": "Dr. Bijan Vosoughi Vahdat"
-       },
-       {
-        "label": "Reference 3, Job title reference (max 100 characters)",
-        "value": "Electrical Engineering, Sharif University of Technology. Instructor of Neural Modeling (I was TA)"
-       },
-       {
-        "label": "Reference 3, Email address",
-        "value": "vahdat@sharif.edu"
-       },
-       {
-        "label": "Telephone number (all three)",
-        "value": "",
-        "hint": "Optional, leave empty if you do not have it"
-       }
-      ]
      }
     ],
     "files": [
@@ -3324,16 +3277,16 @@
    "kind": "Apply by email",
    "hot": true,
    "deadline": "2027-01-15",
-   "page": "https://www.uni-bremen.de/universitaet/die-uni-als-arbeitgeber/offene-stellen/job/4594?cHash=5e1f6e1ac31423b78a98bb06c741483c",
+   "page": "https://career.uni-bremen.de/jobposting/3e0c231743cd8f11fd9d92b60d72ca1ade20b69d0",
    "email": "email_bremen_apply.txt",
-   "address": "",
+   "address": "tanja.schultz@uni-bremen.de",
    "match": 9,
    "chance": 5,
    "approved": "check",
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027. Send ONE PDF by email to Prof. Schultz, quoting A202-26. Copy her address from the advert, it is hidden on the page and I did not guess it. The PDF is ~/Downloads/Bremen-upload/Ghazli_Application_A202-26.pdf (14 pages: letter, CV, transcripts, thesis title and abstract, ICBME paper, and a referees page with three confirmed referees). The CV now lists the Measurement submission. The advert asks for referee contact details, not letters. An anabin printout or ZAB evaluation of the Iranian degree may be asked later. Hiring is subject to available funds."
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live on 21 Dec 2026 on career.uni-bremen.de. Send ONE PDF in English by email to Prof. Tanja Schultz, tanja.schultz@uni-bremen.de (the address printed on the advert), quoting A202-26. Questions about the content go to Dr. Saurav Pahuja, pahuja@uni-bremen.de. The PDF is ~/Downloads/Bremen-upload/Ghazli_Application_A202-26.pdf (14 pages: letter, CV with the publication list, transcripts, thesis title and abstract, ICBME paper, and a referees page with three confirmed referees). The advert asks for a motivation letter, CV, certificates, transcripts, publication list and referee contact details, no photos, copies only. English C1 at the time of hiring, no test named. An anabin printout or ZAB evaluation of the Iranian degree may be asked later. Hiring is subject to available funds."
   },
   {
    "id": "tuwien_biodevx",
@@ -3353,26 +3306,18 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "AI for biosensor and medical-device time series",
-   "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, has the AI-use line the advert asks for, check it is true for you), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the page (Mohammadzadeh and Jahed). The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in.",
+   "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, has the AI-use line the advert asks for, check it is true for you), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the referees page. The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in.",
    "kit": {
     "title": "TU Wien BioDevX, Research Project 10",
     "intro": "Deadline 14 January 2027. Apply at https://jobs.tuwien.ac.at/Register/269051 (press Open application).",
     "blocks": [
      {
       "heading": "Referees (all three confirmed)",
-      "note": "The portal asks for 2 referees. Use the first two, the third is a spare.",
+      "note": "Their names and emails are not kept on this public page. Open the private file ~/Downloads/referees-copy-paste.html on your computer and copy from there.",
       "fields": [
        {
-        "label": "Referee 1",
-        "value": "Dr. Hoda Mohammadzadeh, Assoc. Professor, Electrical Engineering, Sharif University of Technology. Advisor of my MSc thesis, hoda@sharif.edu"
-       },
-       {
-        "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Assoc. Professor, Electrical Engineering, Sharif University. Supervisor of the BME Lab, I was TA, jahed@sharif.edu"
-       },
-       {
-        "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Electrical Engineering, Sharif University of Technology. Instructor of Neural Modeling (I was TA), vahdat@sharif.edu"
+        "label": "Where",
+        "value": "~/Downloads/referees-copy-paste.html"
        }
       ]
      },
@@ -3821,6 +3766,49 @@
        {
         "label": "Rule",
         "value": "B2: TOEFL iBT 72, IELTS Academic 5.5, Cambridge B2 First, PTE Academic 59, telc English B2-C1. A Persian-taught degree gives no waiver. Source: uni-hannover.de"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "hannover_update",
+   "track": "phd",
+   "batch": 1,
+   "country": "Germany",
+   "who": "Prof. Dr. Jens Christian Will",
+   "where": "Hochschule Hannover, cAIre-lab, update your application",
+   "why": "Deadline extended to 14 Jan 2027. Add the new CV (it lists the Measurement submission) and your three confirmed referees to the application you already sent. It strengthens a warm lead.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-14",
+   "page": "https://karriere.hs-hannover.de/bewerbung/stelle-900000492-10057.html?naviID=900000007&brotID=0&vorschau=0",
+   "match": 6,
+   "chance": 5,
+   "competition": "Medium",
+   "verified": "2026-12-21",
+   "note": "Optional but worth ten minutes. Log in to the Hochschule Hannover portal, open your application, replace the CV with ~/Downloads/Hannover-update-by-14-Jan/2_CV_updated.pdf and fill the References page. Prof. Will's email of 14 Dec says documents can be added until 14 Jan.",
+   "kit": {
+    "title": "Hannover update before 14 Jan 2027",
+    "intro": "Replace the CV and add references. The portal's reference fields: name, job title (max 100 characters), telephone, email.",
+    "blocks": [
+     {
+      "heading": "Referees (all three confirmed)",
+      "note": "Their names and emails are not kept on this public page. Open the private file ~/Downloads/referees-copy-paste.html on your computer and copy from there.",
+      "fields": [
+       {
+        "label": "Where",
+        "value": "~/Downloads/referees-copy-paste.html"
+       }
+      ]
+     },
+     {
+      "heading": "File to upload",
+      "fields": [
+       {
+        "label": "Updated CV",
+        "value": "Hannover-update-by-14-Jan/2_CV_updated.pdf"
        }
       ]
      }
