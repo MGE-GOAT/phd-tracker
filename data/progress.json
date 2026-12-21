@@ -146,9 +146,9 @@
   "teco_apply": "2026-12-09T13:47:47.931Z",
   "tuwien_biodevx": "2026-12-21T08:40:10.062Z",
   "hannover_update": "2026-12-21T08:40:12.700Z",
-  "bremen_mll": "2026-12-21T09:49:02.943Z"
+  "bremen_mll": "2026-12-21T09:58:55.777Z"
  },
- "updated": "2026-12-21T09:49:06.508Z",
+ "updated": "2026-12-21T09:58:59.341Z",
  "log": [
   {
    "kind": "sent",
@@ -1319,6 +1319,12 @@
    "id": "bremen_mll",
    "on": true,
    "at": "2026-12-21T09:49:02.943Z"
+  },
+  {
+   "kind": "opened",
+   "id": "bremen_mll",
+   "on": true,
+   "at": "2026-12-21T09:58:55.777Z"
   }
  ],
  "skipped": {
