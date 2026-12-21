@@ -3286,7 +3286,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027, verified live on 21 Dec 2026 on career.uni-bremen.de. Send ONE English PDF by email to Prof. Tanja Schultz, quoting A202-26. Everything the advert asks for is inside the PDF (17 pages, 1.9 MB). English C1 at the time of hiring, no test named. See the copy-paste page for the steps.",
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live on 21 Dec 2026 on career.uni-bremen.de. Send ONE English PDF by email to Prof. Tanja Schultz, quoting A202-26. Everything the advert asks for is inside the PDF (17 pages, 1.9 MB). English C1 at the time of hiring, no test named. See the copy-paste page for the steps. BSc certificate: replace the self-made translation page with a certified translation before sending.",
    "kit": {
     "title": "University of Bremen, Machine Listening Lab (A202-26)",
     "intro": "Deadline 15 January 2027. This is an email application, no portal. Press Open in Gmail on the card, or copy the fields below.",
@@ -3333,7 +3333,8 @@
        },
        {
         "label": "BSc degree certificate",
-        "value": "English translation page, then the Persian original"
+        "value": "Certified English translation (stamped) plus the Persian original",
+        "hint": "NEEDS AN OFFICIAL TRANSLATION first. Take the original BSc certificate (and the BSc transcript) to an official translator in Tehran (دارالترجمه رسمی), ask for a certified English translation with the translator's stamp, scan the stamped translation together with the Persian original, and upload that one PDF. Do not upload the self-made translation page. Plan: get it by about 5 Jan, then fill the form in one sitting."
        },
        {
         "label": "Transcripts",
@@ -3389,7 +3390,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "AI for biosensor and medical-device time series",
-   "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, no AI-use line, the advert asks for an AI-use disclosure, add one if any AI helped write it), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the referees page. The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in.",
+   "note": "Deadline 14 Jan 2027, apply in the TU Wien portal. Upload folder ~/Downloads/TUWien-BioDevX-upload: motivation letter (ranks only Project 10, no AI-use line, the advert asks for an AI-use disclosure, add one if any AI helped write it), CV with the Measurement submission, transcripts, thesis summary, and a referees page. The portal wants 2 referees, use the first two on the referees page. The advert asks for a Europass CV, the CV here is your normal one, tell me if the portal refuses it. The MSc certificate is not issued yet, the transcripts stand in. BSc certificate: the self-made translation page is not used, get a certified translation first (see the copy-paste page).",
    "kit": {
     "title": "TU Wien BioDevX, Research Project 10",
     "intro": "Deadline 14 January 2027. Apply at https://jobs.tuwien.ac.at/Register/269051. The form has these steps in this order. Phone and date of birth are private and saved only in your browser.",
@@ -3649,8 +3650,8 @@
        },
        {
         "label": "BSc Certificate *",
-        "value": "6_BSc_certificate_English_translation_and_original.pdf",
-        "hint": "English translation page first, then the Persian original. Certified translation and legalisation may be asked later"
+        "value": "Certified English translation (stamped) plus the Persian original, one PDF",
+        "hint": "NEEDS AN OFFICIAL TRANSLATION first. Take the original BSc certificate (and the BSc transcript) to an official translator in Tehran (دارالترجمه رسمی), ask for a certified English translation with the translator's stamp, scan the stamped translation together with the Persian original, and upload that one PDF. Do not upload the self-made translation page. Plan: get it by about 5 Jan, then fill the form in one sitting."
        },
        {
         "label": "Full transcript of MSc grades",
