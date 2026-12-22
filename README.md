@@ -1,6 +1,6 @@
 # PhD tracker
 
-Last updated 2026-12-21. Open `index.html` for the full view with filters.
+Last updated 2026-12-22. Open `index.html` for the full view with filters.
 
 ## Countries
 

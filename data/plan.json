@@ -3374,7 +3374,8 @@
       "fields": [
        {
         "label": "Subject",
-        "value": "A202-26, certified translation of my BSc degree certificate"
+        "value": "A202-26, certified translation of my BSc degree certificate",
+        "hint": "Send it to saurav@uni-bremen.de, cc tanja.schultz@uni-bremen.de, as Dr. Pahuja asked"
        },
        {
         "label": "Body",
@@ -3388,7 +3389,8 @@
       ]
      }
     ]
-   }
+   },
+   "reply": "22 Dec: Dr. Saurav Pahuja confirmed on behalf of Prof. Schultz that the application and documents were received. He asked you to send the outstanding documents directly to saurav@uni-bremen.de. Selection next, they will contact you."
   },
   {
    "id": "tuwien_biodevx",
