@@ -3286,7 +3286,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. You can send TODAY. The PDF (44 pages, 2.7 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, all three papers (ICBME, ICEE, Measurement) and the referees. The certified translation of the BSc certificate follows by a second email before 15 Jan (text on the copy-paste page). English C1 at the time of hiring, no test named.",
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. You can send TODAY. The PDF (44 pages, 2.7 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, all three papers (ICBME, ICEE, Measurement) and the referees. The degree statement in the sent PDF promised a translation that cannot be delivered. Send the correction to Dr. Pahuja, text and new statement are in the private file ~/Downloads/degree-statement-emails-PRIVATE.html. English C1 at the time of hiring, no test named.",
    "kit": {
     "title": "University of Bremen, Machine Listening Lab (A202-26)",
     "intro": "Deadline 15 January 2027. This is an email application, no portal. Press Open in Gmail on the card, or copy the fields below.",
@@ -3334,11 +3334,11 @@
        {
         "label": "Degree documents",
         "value": "Statement on degree documents (page 4)",
-        "hint": "MSc certificate not issued yet. BSc certified translation follows by a second email before 15 Jan"
+        "hint": "Corrected version is in Bremen-upload/Statement_on_degree_documents_A202-26.pdf"
        },
        {
         "label": "Transcripts",
-        "value": "BSc and MSc, English translation"
+        "value": "BSc and MSc transcripts (unofficial English translation)"
        },
        {
         "label": "MSc thesis",
@@ -3370,21 +3370,12 @@
       ]
      },
      {
-      "heading": "Step 4, second email before 15 Jan",
+      "heading": "Step 4, reply to Dr. Pahuja (correction of the degree statement)",
       "fields": [
        {
-        "label": "Subject",
-        "value": "A202-26, certified translation of my BSc degree certificate",
-        "hint": "Send it to saurav@uni-bremen.de, cc tanja.schultz@uni-bremen.de, as Dr. Pahuja asked"
-       },
-       {
-        "label": "Body",
-        "value": "As announced in my application for reference A202-26, I attach the certified English translation of my BSc degree certificate, together with the Persian original, as one PDF file."
-       },
-       {
-        "label": "Attachment",
-        "value": "The stamped translation plus the Persian original as one PDF",
-        "hint": "Get it from an official translator in Tehran first"
+        "label": "Text",
+        "value": "See the private file on your computer",
+        "hint": "~/Downloads/degree-statement-emails-PRIVATE.html, first block. Reply all on his email, attach Bremen-upload/Statement_on_degree_documents_A202-26.pdf"
        }
       ]
      }
@@ -3439,7 +3430,7 @@
        {
         "label": "Title after name",
         "value": "",
-        "hint": "Leave empty, the MSc certificate is not issued yet"
+        "hint": "Leave empty, no certificate and no supervisor letter available"
        },
        {
         "label": "First name(s) *",
@@ -3670,8 +3661,8 @@
        },
        {
         "label": "BSc Certificate *",
-        "value": "Certified English translation (stamped) plus the Persian original, one PDF",
-        "hint": "NEEDS AN OFFICIAL TRANSLATION first. Take the original BSc certificate (and the BSc transcript) to an official translator in Tehran (دارالترجمه رسمی), ask for a certified English translation with the translator's stamp, scan the stamped translation together with the Persian original, and upload that one PDF. Do not upload the self-made translation page. Plan: get it by about 5 Jan, then fill the form in one sitting."
+        "value": "Not available, see the statement on degree documents",
+        "hint": "The form needs a file here. Use 11_Statement_on_degree_documents.pdf, it promises no translation"
        },
        {
         "label": "Full transcript of MSc grades",
@@ -3707,8 +3698,8 @@
        },
        {
         "label": "Add more documents: statement on degree documents",
-        "value": "Use ONE file from the folder",
-        "hint": "11_..._translation_attached.pdf if you upload the certified BSc translation, or 11_..._translation_to_follow.pdf if the translation is not ready by the day you send, then email it to karriere@tuwien.ac.at before 14 Jan"
+        "value": "11_Statement_on_degree_documents.pdf",
+        "hint": "One page, promises no translation"
        }
       ]
      },
@@ -3731,10 +3722,20 @@
         "hint": "Do NOT press Send until every upload is done and checked. After Send you cannot access or change the documents."
        }
       ]
+     },
+     {
+      "heading": "Step 10, correction note to karriere@tuwien.ac.at",
+      "fields": [
+       {
+        "label": "Text",
+        "value": "See the private file on your computer",
+        "hint": "~/Downloads/degree-statement-emails-PRIVATE.html, second block. Attach TUWien-BioDevX-upload/11_Statement_on_degree_documents.pdf"
+       }
+      ]
      }
     ]
    },
-   "reply": "Applied. Still to do before 14 Jan: referees email recommendation letters to karriere@tuwien.ac.at, and email the certified BSc translation and any MSc confirmation letter to karriere@tuwien.ac.at."
+   "reply": "Applied. Still to do: referees email recommendation letters to karriere@tuwien.ac.at before 14 Jan, and send the short correction note (private file ~/Downloads/degree-statement-emails-PRIVATE.html, second block). Promise no translation."
   },
   {
    "id": "m_maia",
