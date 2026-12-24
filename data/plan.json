@@ -4352,6 +4352,25 @@
    "competition": "High",
    "latest": "Speech and language inference",
    "note": "Open until filled, selection has run since 1 December, so do this one early. Needs CV, cover letter and three referees. The doctorate is registered at EPFL, which has its own admission. Letter not built yet."
+  },
+  {
+   "id": "bielefeld_dualcog",
+   "batch": 1,
+   "country": "Germany",
+   "who": "Prof. Dr.-Ing. Britta Wrede",
+   "where": "Bielefeld University, Medical Assistance Systems group, project DualCog",
+   "why": "Building the speech and gesture dialogue for a robot that learns new tasks from people. Close to your voice assistant and your language model work. Full-time E13 until 31 Dec 2029, PhD possible.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-14",
+   "page": "https://jobs.uni-bielefeld.de/job/view/5321/",
+   "match": 8,
+   "chance": 5,
+   "approved": "check",
+   "verified": "2026-12-24",
+   "competition": "Medium",
+   "latest": "Human-robot interaction, interactive task learning",
+   "note": "Reference Wiss26443. Very good scientific English asked, no test and no German level named, but the advert is in German. They want solid knowledge of dialogue systems, human-robot interaction or language processing. Robot software (ROS) is a plus you do not have. No list of documents is given. Letter not built yet."
   }
  ]
 }
