@@ -3286,7 +3286,7 @@
    "verified": "2026-12-14",
    "competition": "Medium",
    "latest": "EEG-steered target speaker extraction, machine listening",
-   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. You can send TODAY. The PDF (44 pages, 2.7 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, all three papers (ICBME, ICEE, Measurement) and the referees. The degree statement in the sent PDF promised a translation that cannot be delivered. Send the correction to Dr. Pahuja, text and new statement are in the private file ~/Downloads/degree-statement-emails-PRIVATE.html. English C1 at the time of hiring, no test named.",
+   "note": "Reference A202-26, deadline 15 Jan 2027, verified live. The advert says: one English PDF, by unencrypted email to tanja.schultz@uni-bremen.de, quoting A202-26, no photo. The PDF (44 pages, 2.7 MB) has the letter, CV, publication list, a statement on degree documents, transcripts, thesis title and abstract, all three papers (ICBME, ICEE, Measurement) and the referees. English C1 at the time of hiring, no test named.",
    "kit": {
     "title": "University of Bremen, Machine Listening Lab (A202-26)",
     "intro": "Deadline 15 January 2027. This is an email application, no portal. Press Open in Gmail on the card, or copy the fields below.",
@@ -3381,7 +3381,7 @@
      }
     ]
    },
-   "reply": "22 Dec: Dr. Saurav Pahuja confirmed on behalf of Prof. Schultz that the application and documents were received. He asked you to send the outstanding documents directly to saurav@uni-bremen.de. Selection next, they will contact you."
+   "reply": "22 Dec: Dr. Pahuja confirmed the application and the corrected degree statement were received. Documents are assessed in later stages. Nothing to do now, they will contact you."
   },
   {
    "id": "tuwien_biodevx",
@@ -4239,6 +4239,44 @@
      }
     ]
    }
+  },
+  {
+   "id": "tue_sleep_apnea",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Tom Mingasson (contact), Dr. Pedro Fonseca, Prof. Sebastiaan Overeem",
+   "where": "TU Eindhoven, Advanced Sleep Monitoring group, with Philips Cardiologs",
+   "why": "PhD on sleep apnea assessment from Holter ECG with deep learning. Biosignal, wearable patch and clinical data, very close to your background. 4 years, 3,204 to 4,051 EUR a month.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-21",
+   "page": "https://www.academictransfer.com/en/jobs/366709/phd-on-sleep-apnea-assessment-from-ecg/",
+   "match": 9,
+   "chance": 4,
+   "approved": "check",
+   "verified": "2026-12-24",
+   "competition": "High",
+   "latest": "ECG-based sleep apnea detection, Holter recordings",
+   "note": "Vacancy 2026/845, published 21 Dec 2026, read live on 24 Dec. Asks for a Master's in CS, EE or biomedical engineering, strong deep learning, Python, and fluent English (C1). Letter and documents not built yet."
+  },
+  {
+   "id": "twente_wildedge",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Dr. Jacob Kamminga, Dr. Özlem Durmaz Incel",
+   "where": "University of Twente, Pervasive Systems group",
+   "why": "PhD on low-power edge AI for cameras and acoustic sensors (WILD-EDGE). On-device audio AI on small hardware, the same skills as your thesis device. 4 years, 3,204 to 4,051 EUR a month.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-31",
+   "page": "https://www.academictransfer.com/en/jobs/366593/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/",
+   "match": 8,
+   "chance": 5,
+   "approved": "check",
+   "verified": "2026-12-24",
+   "competition": "Medium",
+   "latest": "Embedded AI for wildlife sensing",
+   "note": "Vacancy 2700, published 17 Dec 2026, read live on 24 Dec. One PDF: CV with two references, transcripts, motivation letter up to two pages about a technical trade-off you made and tested. Proof of English only if the Twente Graduate School needs it, ask first. Includes fieldwork in Panama. Interviews in the week of 8 Feb. Letter not built yet."
   }
  ]
 }
