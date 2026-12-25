@@ -4241,6 +4241,534 @@
    }
   },
   {
+   "id": "acta_mydiag",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Dr. Naichuan Su",
+   "where": "ACTA Amsterdam (VU and UvA dentistry school), MYDIAG.AI",
+   "why": "PhD on an AI assistant that reads dental records, notes and images to spot heart disease and diabetes risk. Uses LLMs, close to your Peekage work. 4 years, 3,204 to 4,051 EUR a month.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-14",
+   "page": "https://workingat.vu.nl/vacancies/phd-ai-for-early-detection-of-cardiometabolic-diseases-using-oral-health-data-amsterdam-1359175",
+   "match": 7,
+   "chance": 4,
+   "approved": "check",
+   "verified": "2026-12-25",
+   "competition": "Medium",
+   "latest": "Generative AI for oral and general health",
+   "note": "Send by 14 January, because the first selection is on 15 January. The advert stays open until 1 March 2027. It names no English test. Applications by email are not accepted.",
+   "kit": {
+    "title": "ACTA Amsterdam, MYDIAG.AI",
+    "intro": "Send by 14 January 2027. I read the advert but could not see the form, so field names may differ. Press Apply on the advert.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       }
+      ]
+     },
+     {
+      "heading": "Files, folder Downloads/ACTA-upload",
+      "fields": [
+       {
+        "label": "Cover letter",
+        "value": "ACTA-upload/1_Cover_letter.pdf",
+        "hint": "1 page, the maximum they allow"
+       },
+       {
+        "label": "CV",
+        "value": "ACTA-upload/2_CV.pdf"
+       },
+       {
+        "label": "Transcripts BSc and MSc",
+        "value": "ACTA-upload/3_Transcripts_BSc_and_MSc.pdf"
+       },
+       {
+        "label": "MSc thesis",
+        "value": "ACTA-upload/4_MSc_thesis_with_English_abstract.pdf",
+        "hint": "English title page and abstract first, then the Persian thesis, 5.4 MB"
+       },
+       {
+        "label": "Diplomas",
+        "value": "ACTA-upload/5_Statement_about_diplomas.pdf",
+        "hint": "Goes in the diploma field"
+       },
+       {
+        "label": "Two academic references",
+        "value": "ACTA-upload/6_Two_references.pdf"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "References, if the form asks",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
+        "hint": "Thesis advisor"
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+       },
+       {
+        "label": "Referee 3",
+        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Interview dates",
+        "value": "First round 26 or 29 January 2027, second round 5 February 2027"
+       },
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_acta_mydiag.txt"
+  },
+  {
+   "id": "uva_evelyn",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Prof. Evangelos Kanoulas, Dr. Ana Lucic",
+   "where": "University of Amsterdam, EVELYN project",
+   "why": "PhD on fine-tuning and retrieval for foundation models in environmental science. Matches your RAG and fine-tuning work. Two openings, 4 years, 3,204 to 4,051 EUR a month.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-15",
+   "page": "https://werkenbij.uva.nl/en/vacancies/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam-netherlands-15626",
+   "match": 6,
+   "chance": 2,
+   "approved": "check",
+   "verified": "2026-12-25",
+   "competition": "High",
+   "latest": "Foundation models and retrieval for science",
+   "note": "Vacancy 15626. An ambitious try. The advert names no English test. A knowledge security check can be part of the selection.",
+   "kit": {
+    "title": "University of Amsterdam, AI for Science (15626)",
+    "intro": "Deadline 15 January 2027. The CV goes in alone, everything else goes in one PDF, as they ask. I could not see the form itself, so field names may differ.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       }
+      ]
+     },
+     {
+      "heading": "Files, folder Downloads/UvA-EVELYN-upload",
+      "fields": [
+       {
+        "label": "CV",
+        "value": "UvA-EVELYN-upload/1_CV.pdf"
+       },
+       {
+        "label": "Everything else, one PDF",
+        "value": "UvA-EVELYN-upload/2_Application_letter_modules_transcript_sample.pdf",
+        "hint": "Letter, module list, transcript, contribution note and ICBME paper"
+       },
+       {
+        "label": "GitHub",
+        "value": "https://github.com/MGE-GOAT"
+       },
+       {
+        "label": "Which position",
+        "value": "Position 1, fine-tuning and retrieval for multimodal foundation models in science"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "References, if the form asks",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
+        "hint": "Thesis advisor"
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+       },
+       {
+        "label": "Referee 3",
+        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check the contribution note",
+        "value": "Page 4 of the PDF says what you did in the ICBME paper. Make sure it is right"
+       },
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_uva_evelyn.txt"
+  },
+  {
+   "id": "lumc_xai",
+   "batch": 1,
+   "country": "Netherlands",
+   "who": "Prof. Tanja Alderliesten, Prof. Peter Bosman",
+   "where": "LUMC Leiden, DIRECT-DCIS project",
+   "why": "PhD on explaining breast cancer risk predictions to doctors and patients, with an interactive interface. Biomedical engineering is named in the advert. 4 years, 3,217 to 4,077 EUR a month.",
+   "kind": "Apply online",
+   "hot": true,
+   "deadline": "2027-01-31",
+   "page": "https://www.academictransfer.com/en/jobs/366454/phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/",
+   "match": 6,
+   "chance": 3,
+   "approved": "check",
+   "verified": "2026-12-25",
+   "competition": "Medium",
+   "latest": "Explainable AI, counterfactuals, user interfaces",
+   "note": "Vacancy D.27.MV.JH.08. The advert names no English test. Interviews start in February 2027 and include a presentation.",
+   "kit": {
+    "title": "LUMC Leiden, explainable AI (D.27.MV.JH.08)",
+    "intro": "Deadline 31 January 2027. I could not see the form itself, so field names may differ. Press Apply now on the advert.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       }
+      ]
+     },
+     {
+      "heading": "Files, folder Downloads/LUMC-upload",
+      "fields": [
+       {
+        "label": "Motivation letter",
+        "value": "LUMC-upload/1_Motivation_letter.pdf"
+       },
+       {
+        "label": "CV with referees",
+        "value": "LUMC-upload/2_CV_with_references.pdf"
+       },
+       {
+        "label": "MSc transcript",
+        "value": "LUMC-upload/3_MSc_transcript.pdf"
+       },
+       {
+        "label": "MSc thesis",
+        "value": "LUMC-upload/4_MSc_thesis_with_English_abstract.pdf",
+        "hint": "English title page and abstract first, then the Persian thesis, 5.4 MB"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "References, if the form asks",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
+        "hint": "Thesis advisor"
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+       },
+       {
+        "label": "Referee 3",
+        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_lumc_xai.txt"
+  },
+  {
    "id": "tue_sleep_apnea",
    "batch": 1,
    "country": "Netherlands",

@@ -1,0 +1,25 @@
+To: University of Amsterdam online form, vacancy 15626
+Subject: Letter of motivation, PhD in AI for Science, Position 1, vacancy 15626
+
+Dear Prof. Kanoulas, dear Dr. Lucic,
+
+I am applying for Position 1, fine-tuning and retrieval for multimodal foundation models in science, vacancy 15626. I completed the requirements of my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, and I work remotely as an applied AI scientist for Peekage, a Canadian company.
+
+My research interest is how to adapt a model to data it was not trained on, and how to show that its output is supported by evidence. Position 1 brings these two questions together.
+
+I met the first question in my thesis. I built Noban, a voice assistant for older adults, with an always-on wake-word model of 75k parameters that runs on a Raspberry Pi. The model did well on its test data and then produced many false activations on the device's own microphone. Retraining on sounds recorded through that microphone cut false activations from 60 to 3 in a 388-hour stress test. I then wrote a manuscript, now submitted to Measurement, that shows how a bench measurement of a sensor can rank this loss before deployment. Environmental sensors and satellites differ from one another as well, so I would like to study when a small adaptation is enough and when it is not.
+
+I meet the second question at work. I am the main developer of the agent and retrieval parts of a product that helps people design surveys, including retrieval over graphs and documents. I also built a system that analyses data in a live PostgreSQL database. In its current version code computes every figure, and the system rejects numbers that the language model types itself. This is a practical rule, and I would like to learn how to evaluate such grounding properly.
+
+In my own time I wrote an open-source tool that fine-tunes language models with LoRA or 4-bit QLoRA, depending on the hardware it finds. On a laptop GPU it trains 0.59 percent of the parameters of Qwen2.5-1.5B. The code is at github.com/MGE-GOAT, together with other projects that have tests and benchmarks.
+
+I have not worked with satellite images, simulations or environmental data, and I have not published at the main machine learning conferences. I would start with one EVELYN use case that has time series, compare an adapted foundation model with a strong specialist baseline, and learn the domain from the scientists who own the data.
+
+One paper from my thesis was accepted at ICBME 2026 and one is submitted to ICEE 2027. I was a teaching assistant for three courses at Sharif, and I would enjoy teaching. My English is fluent. My degree certificate has not been issued yet, and the attached transcript is unofficial.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

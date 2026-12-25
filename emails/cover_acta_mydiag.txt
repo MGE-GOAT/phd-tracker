@@ -1,0 +1,19 @@
+To: VU Amsterdam online form, ACTA, MYDIAG.AI
+Subject: Cover letter, PhD on AI for early detection of cardiometabolic diseases using oral health data
+
+Dear Dr. Su,
+
+I am applying for the PhD position in the MYDIAG.AI project. I completed the requirements of my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, and I work remotely as an applied AI scientist for Peekage, a Canadian company.
+
+An assistant that reads records, notes and images has to be right about facts, and this is the part of generative AI I know best. At Peekage I built a multi-agent system that analyses data in a live PostgreSQL database. I then rebuilt its core so that code computes every figure and the system rejects numbers that the language model types itself. I am also the main developer of the agent and retrieval parts of a product that helps people design surveys.
+
+In my thesis I took a health device from idea to use. I built Noban, a voice assistant for older adults in an emergency, and five people used the full system for five weeks. Its first wake-word model did well on test data and failed on the device's own microphone. Retraining on sounds recorded through that microphone cut false activations from 60 to 3 in a 388-hour stress test. A screening model that moves between dental clinics may face a similar problem, so I would test for it early.
+
+I work in Python with PyTorch, TensorFlow and scikit-learn. I have not worked with patient records or dental images yet, and I would learn the clinical side from your team. One paper from my thesis was accepted at ICBME 2026, and I was a teaching assistant for three courses at Sharif. My English is fluent. My thesis is in Persian with an English abstract, and I attach a statement about my diplomas, which I cannot provide yet.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com
