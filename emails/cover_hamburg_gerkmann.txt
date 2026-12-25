@@ -1,0 +1,21 @@
+To: University of Hamburg online form, reference number 321
+Subject: Cover letter, Research Associate in the Signal Processing group, reference number 321
+
+Dear Prof. Gerkmann,
+
+I am applying for the research associate position on instrumental metrics for speech processing, reference number 321, and I would like to pursue a doctorate on this topic. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
+
+My interest in metrics comes from a problem in my own work. For my thesis I built an always-on Persian wake-word detector for older adults. When I moved the model to the microphone of the real device, the usual score, the AUC, barely changed, but the detector fired far more often. The metric said the model was fine and the user would have said it was not. After the thesis I studied this in a manuscript that is now submitted to Measurement. It shows that one bench measurement of a microphone's frequency response ranks how much the false-alarm rate grows, with a rank correlation of 0.94 across 102 responses. I would like to work on the same question for speech enhancement, where a metric should agree with what people hear and should also be useful for training better models.
+
+On the technical side I designed a 75k-parameter network on mel spectrograms with adaptive gain control, trained it with quantization in mind, and compared it with four published baselines under cross-validation on unseen speakers. I also wrote the real-time audio pipeline in C++. My courses included digital signal processing, statistical learning and convex optimization. I work in Python with PyTorch and TensorFlow.
+
+I have not worked on speech enhancement or on generative models for speech, and I have not run listening tests. I would start by reproducing your group's published enhancement models and the common quality metrics on open data, so that I understand where they disagree.
+
+One paper from my thesis was accepted at ICBME 2026 and one is submitted to ICEE 2027. My English is fluent. My German is intermediate and I am still learning. My degree certificates have not been released yet, and the attached statement explains which documents I can provide.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

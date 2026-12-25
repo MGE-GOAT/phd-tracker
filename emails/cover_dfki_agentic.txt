@@ -1,0 +1,19 @@
+To: DFKI online portal, reference 11438-2026
+Subject: Cover letter, Researcher Agentic AI for Intelligent User Interfaces, reference 11438-2026
+
+Dear Prof. Sonntag, dear Dr. Barz,
+
+I am applying for the researcher position in agentic AI for intelligent user interfaces, reference 11438-2026, and I would like to pursue a doctorate in your department. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, and I work remotely as an applied AI scientist for Peekage, a Canadian company.
+
+At Peekage I built a multi-agent system that analyses data in a live PostgreSQL database. The first version let several agents pass work to each other, and it was slow and hard to check. I rebuilt its core as one agent that uses tools. Code now computes every figure, and the system rejects numbers that the model types itself. One chart request fell from 12 model calls to 2. I am also the main developer of the agent and retrieval parts of a product that helps people design surveys, including retrieval over graphs and documents. This work made me interested in a research question that fits your group, which is how an assistant can show an expert what it computed, what it only guessed, and when the expert should step in.
+
+My thesis is about an assistant for people as well. I built Noban, a voice assistant for older adults in an emergency. Its always-on wake-word model has 75k parameters and runs on a Raspberry Pi, and five people used the full system for five weeks. The first model fired far too often on the device's own microphone, and retraining on sounds recorded through that microphone cut false activations from 60 to 3 in a 388-hour stress test. I learned from this that an assistant has to be tested where it will be used.
+
+I work in Python with PyTorch, LangGraph and Docker. I have not run a formal user study or worked with eye tracking or knowledge graphs in research, and I would like to learn these methods in your team. One paper from my thesis was accepted at ICBME 2026, one is submitted to ICEE 2027, and a journal manuscript is submitted to Measurement. My English is fluent and my German is intermediate. I could start on 1 March 2027 if my visa is granted by then.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

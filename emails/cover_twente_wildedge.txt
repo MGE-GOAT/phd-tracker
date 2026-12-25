@@ -1,0 +1,29 @@
+To: University of Twente online form, vacancy 2700
+Subject: Motivation letter, PhD in low-power edge AI for wildlife monitoring, vacancy 2700
+
+Dear Dr. Kamminga, dear Dr. Durmaz Incel,
+
+I am applying for the PhD position in low-power edge AI for wildlife monitoring, vacancy 2700. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. For my thesis I built Noban, a voice assistant for older adults with an always-on audio model on a Raspberry Pi. I wrote to Dr. Durmaz Incel in November about embedded AI, and WILD-EDGE is close to what I hoped to work on.
+
+You ask for a technical trade-off. Mine was about how much to decide on the device. In the first design the Raspberry Pi only detected the wake word, and a server understood the spoken command that followed. This was accurate, but it needed a connection and sent a recording of a person's voice out of the room. A large speech model on the device would solve both problems, but it could not run all day on that hardware.
+
+I chose two stages. A small model with 75k parameters listens all the time. A larger speech encoder, compressed to 24 MB, wakes up only after the small model fires, and it classifies the command from the audio itself.
+
+I tested the decision in three ways. On a Raspberry Pi 4 the large model takes about half a second for a five-second recording and adds about 85 MB of memory, which is fine once per command and far too slow for continuous listening. On 341 recordings of ordinary read speech it gave no false command. On 20 recordings that I made in a room it was right 19 times, and I know that this set is small and holds only my own voice.
+
+The most useful lesson came from an experiment that went wrong. I added real human speech to the training data as examples of non-commands, and the scores on my benchmark improved. On my real recordings the result fell from 15 to 11 out of 20. All my command examples were synthetic, so the model had learned that a real human voice means no command. The average score had hidden a systematic error against exactly the cases I cared about. I balanced the data and only then trusted the numbers again.
+
+I think WILD-EDGE has the same problem in a harder form. A first stage that saves energy decides which events the second stage and the ecologists ever see. If it misses quiet, distant or rare animals more often, the loss does not show up in the accuracy of the events that were kept. I would therefore store a small random sample of the events that the device rejects, and use it to estimate which species, hours and habitats are missed. I would then study how the size of this sample trades against energy and connection time.
+
+Sensor differences matter here too. My wake-word model fired far more often on the device's own microphone than on its test data, and retraining on sounds from that microphone cut false activations from 60 to 3 in a 388-hour stress test. In a manuscript submitted to Measurement I show that a bench measurement of a microphone ranks this loss across 102 frequency responses. Acoustic sensors that stay outdoors for months may drift in similar ways.
+
+I program in Python, C++ and C, and I have built and tested a full prototype with microphones, a camera and wireless links. Five people used it for five weeks. I have not measured energy use, worked with microcontrollers in the field, or worked with ecologists. I would like to learn all three, and I am willing to do fieldwork in the Netherlands and Panama.
+
+One paper from my thesis was accepted at ICBME 2026 and one is submitted to ICEE 2027. I work in English every day for a Canadian company. English tests are currently hard to take in Iran, so I would be grateful to know whether the Twente Graduate School needs one.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

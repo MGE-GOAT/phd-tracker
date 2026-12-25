@@ -1,0 +1,19 @@
+To: TU Eindhoven online form, vacancy 2026/845
+Subject: Motivation letter, PhD on sleep apnea assessment from ECG, vacancy 2026/845
+
+Dear Tom Mingasson, dear members of the selection committee,
+
+I am applying for the PhD position on sleep apnea assessment from ECG, vacancy 2026/845. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. In November I wrote to Prof. Overeem because I wanted to work on wearable sleep monitoring, so I was glad to see this position.
+
+The part of the project that attracts me most is moving an algorithm to the ePatch and keeping it reliable there. I met this problem in my thesis. I built an always-on wake-word model with 75k parameters that runs on a Raspberry Pi inside a voice assistant for older adults. It worked well on its test data and then produced many false activations on the device's own microphone, although its AUC had barely changed. Retraining on sounds recorded through that microphone cut false activations from 60 to 3 in a 388-hour stress test. I then wrote a manuscript, now submitted to Measurement, that shows how a bench measurement of the sensor can rank this loss before deployment. A model for Holter ECG faces similar questions when the recorder, the patient group or the heart rhythm changes.
+
+I have trained and compared deep networks on long one-dimensional signals, with cross-validation that keeps each person in one fold. I work in Python with PyTorch and TensorFlow. In coursework I denoised ECG recordings and classified hand gestures from EMG. I have not worked with sleep recordings or with clinical ECG data yet. I would begin with the published apnea detectors and your existing models, and I would look first at the patients on whom they fail, for example those with atrial fibrillation.
+
+One paper from my thesis was accepted at ICBME 2026 and one is submitted to ICEE 2027. I was a teaching assistant for three courses at Sharif, among them the biomedical engineering laboratory, so I would enjoy coaching students. My English is fluent, and I work in English every day for a Canadian company. All requirements of my MSc are complete, and the degree certificate has not been issued yet.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

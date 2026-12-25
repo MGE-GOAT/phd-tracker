@@ -1,0 +1,21 @@
+To: CRC DIP application portal, reference number W2961
+Subject: Cover letter, doctoral position in CRC Dynamic Inverse Problems, reference number W2961
+
+Dear members of the selection committee,
+
+I am applying for a doctoral position in the CRC Dynamic Inverse Problems, reference number W2961. The project that interests me most is C02, real-time detection and prediction of uterine contractions. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. I have no restriction regarding location or supervisor.
+
+C02 needs a system that recognises an event in a noisy signal while it is happening. I worked on a problem of this kind in my thesis. I built an always-on wake-word model with 75k parameters that runs in real time on a Raspberry Pi and decides several times per second whether a word was spoken. The hard part was not the accuracy on recorded clips. It was the behaviour over hundreds of hours in which almost nothing happens and every false alarm costs trust. Retraining on sounds from the device's own microphone cut false activations from 60 to 3 in a 388-hour stress test. A detector of contractions has the same tension between a missed event and a false alarm.
+
+I am also interested in the measurement side. After my thesis I studied how the frequency response of a sensor changes the errors of the model behind it. I measured responses with sine sweeps and deconvolution, and I showed that one number from this measurement ranks the loss with a rank correlation of 0.94 across 102 measured and published responses. This manuscript is submitted to Measurement. It taught me to ask what the sensor did to the signal before I ask what the model did wrong, and this is why the idea of recovering a hidden process from indirect measurements appeals to me.
+
+My courses included digital signal processing, medical image processing, convex optimization, statistical learning and neural modeling. In coursework I classified hand gestures from EMG and denoised ECG recordings. I program in Python and C++. I have not worked on uterine activity, and my background in inverse problems and control theory is limited to what these courses covered. I would use the lectures and summer schools of the research training group to build it, and I would value supervision from both engineering sites.
+
+One paper from my thesis was accepted at ICBME 2026 and one is submitted to ICEE 2027. My English is fluent. My degree certificates have not been released yet, and the enclosed statement explains which documents I can provide. The PDF also contains my CV, my transcripts and a summary of my thesis.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

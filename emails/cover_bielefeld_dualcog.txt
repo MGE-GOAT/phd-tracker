@@ -1,0 +1,21 @@
+To: Bielefeld University online form, reference Wiss26443
+Subject: Motivation letter, research position in the project DualCog, reference Wiss26443
+
+Dear Prof. Wrede,
+
+I am applying for the research position in the project DualCog, reference Wiss26443, and I would like to use it to pursue a doctorate. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. I am writing in English because my German is still intermediate.
+
+DualCog asks how a person can teach a robot a new task by talking to it and showing it what to do. I have worked on two parts of this problem. The first is speech interaction with a real device. For my thesis I built Noban, a voice assistant for older adults in an emergency. It listens for a wake word on a Raspberry Pi, understands spoken commands, and connects the person to a caregiver. Five people used the full system for five weeks. I saw there how quickly people lose trust when a device reacts at the wrong moment, and I spent much of the thesis on that problem.
+
+The second is language models that act. At Peekage, a Canadian company, I built an assistant that plans steps and uses tools to analyse data. An early version with several agents was hard to follow, so I rebuilt it as one agent whose calculations are done by code and can be checked. A dialogue manager for a learning robot needs a similar split. The language model can handle open conversation, while an explicit task model holds what both sides have agreed on and what is still unclear.
+
+I program in Python and C++, and I am used to connecting models, sensors and real-time software. I have not worked with a robot, with ROS or with vision-language-action models. I would close this gap early, first in simulation and then with your robot platform and the project partners.
+
+One paper from my thesis was accepted at ICBME 2026, one is submitted to ICEE 2027, and a journal manuscript is submitted to Measurement. I write and work in English every day. My degree certificates have not been released yet, and the attached statement explains which documents I can provide.
+
+Thank you for considering my application.
+
+Kind regards,
+Mahrad Ghazli
+MSc Biomedical Engineering, Sharif University of Technology
+mge.goat@gmail.com

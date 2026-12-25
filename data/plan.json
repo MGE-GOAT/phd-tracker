@@ -4257,7 +4257,171 @@
    "verified": "2026-12-24",
    "competition": "High",
    "latest": "ECG-based sleep apnea detection, Holter recordings",
-   "note": "Vacancy 2026/845, published 21 Dec 2026, read live on 24 Dec. Asks for a Master's in CS, EE or biomedical engineering, strong deep learning, Python, and fluent English (C1). Letter and documents not built yet."
+   "note": "Vacancy 2026/845, published 21 Dec 2026, read live on 24 Dec. Asks for a Master's in CS, EE or biomedical engineering, strong deep learning, Python, and fluent English (C1). Letter, files and copy-paste page are ready.",
+   "kit": {
+    "title": "TU Eindhoven, sleep apnea from ECG (2026/845)",
+    "intro": "Deadline 21 January 2027. I read the advert but could not see the form itself, so field names may differ. The advert does not list the documents, so the usual ones are ready. Press Apply now on the advert.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       }
+      ]
+     },
+     {
+      "heading": "Files, folder Downloads/TUe-sleep-upload",
+      "fields": [
+       {
+        "label": "Motivation or cover letter",
+        "value": "TUe-sleep-upload/1_Motivation_letter.pdf"
+       },
+       {
+        "label": "CV",
+        "value": "TUe-sleep-upload/2_CV.pdf"
+       },
+       {
+        "label": "Transcripts",
+        "value": "TUe-sleep-upload/3_Transcripts_MSc_and_BSc.pdf",
+        "hint": "Your own English translation, unofficial"
+       },
+       {
+        "label": "Thesis abstract",
+        "value": "TUe-sleep-upload/4_Thesis_title_page_and_abstract.pdf"
+       },
+       {
+        "label": "Publication list",
+        "value": "TUe-sleep-upload/5_Publication_list.pdf"
+       },
+       {
+        "label": "References",
+        "value": "TUe-sleep-upload/6_References.pdf"
+       },
+       {
+        "label": "Paper",
+        "value": "TUe-sleep-upload/7_Paper_ICBME2026.pdf",
+        "hint": "Optional"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "References, if the form asks",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
+        "hint": "Thesis advisor"
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+       },
+       {
+        "label": "Referee 3",
+        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_tue_sleep_apnea.txt"
   },
   {
    "id": "twente_wildedge",
@@ -4274,9 +4438,152 @@
    "chance": 5,
    "approved": "check",
    "verified": "2026-12-24",
-   "competition": "Medium",
+   "competition": "High",
    "latest": "Embedded AI for wildlife sensing",
-   "note": "Vacancy 2700, published 17 Dec 2026, read live on 24 Dec. One PDF: CV with two references, transcripts, motivation letter up to two pages about a technical trade-off you made and tested. Proof of English only if the Twente Graduate School needs it, ask first. Includes fieldwork in Panama. Interviews in the week of 8 Feb. Letter not built yet."
+   "note": "Vacancy 2700, published 17 Dec 2026, read live on 24 Dec. One PDF: CV with two references, transcripts, motivation letter up to two pages about a technical trade-off you made and tested. Proof of English only if the Twente Graduate School needs it, ask first. Includes fieldwork in Panama. Interviews in the week of 8 Feb. Letter, files and copy-paste page are ready.",
+   "kit": {
+    "title": "University of Twente, WILD-EDGE (2700)",
+    "intro": "Deadline 31 January 2027, interviews in the week of 8 February. I read the advert but could not see the form itself, so field names may differ. They want ONE PDF.",
+    "blocks": [
+     {
+      "heading": "Optional first, a short email about the English certificate",
+      "fields": [
+       {
+        "label": "To",
+        "value": "j.w.kamminga@utwente.nl"
+       },
+       {
+        "label": "Subject",
+        "value": "WILD-EDGE PhD position, vacancy 2700, question about proof of English"
+       },
+       {
+        "label": "Text",
+        "value": "Dear Dr. Kamminga,\n\nI am preparing my application for the WILD-EDGE PhD position, vacancy 2700. My MSc thesis was an always-on audio model on a Raspberry Pi, so on-device sensing is close to my work.\n\nMay I ask whether the Twente Graduate School needs an English test certificate? These tests are currently hard to take in Iran, where I live. I write my papers in English and work remotely in English for a Canadian company.\n\nKind regards,\nMahrad Ghazli"
+       }
+      ]
+     },
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       }
+      ]
+     },
+     {
+      "heading": "File, folder Downloads/Twente-upload",
+      "fields": [
+       {
+        "label": "Single PDF",
+        "value": "Twente-upload/Ghazli_Application_WILD-EDGE_2700.pdf",
+        "hint": "8 pages: motivation letter (2), CV, two references, transcripts"
+       },
+       {
+        "label": "Proof of English",
+        "value": "",
+        "hint": "You have none, the letter asks about it"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_twente_wildedge.txt"
   },
   {
    "id": "dfki_agentic",
@@ -4294,8 +4601,175 @@
    "verified": "2026-12-24",
    "competition": "Medium",
    "latest": "Agentic and human-centred AI",
-   "note": "Reference 11438-2026, several positions, 2 years with longer collaboration intended. Biomedical engineering is not named, only 'related field'. Ask how the doctorate is arranged. Letter not built yet.",
-   "deadline": "2027-01-10"
+   "note": "Reference 11438-2026, several positions, 2 years with longer collaboration intended. Biomedical engineering is not named, only 'related field'. Ask how the doctorate is arranged. Letter, files and copy-paste page are ready.",
+   "deadline": "2027-01-10",
+   "kit": {
+    "title": "DFKI Oldenburg, Agentic AI (11438-2026)",
+    "intro": "Deadline 10 January 2027. I read the advert but could not see the form itself, so field names may differ. Open the advert and press Apply for this job.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       },
+       {
+        "label": "Earliest start date",
+        "value": "1 March 2027",
+        "hint": "The advert asks for it. The letter says the same date, if the visa is granted by then. Change both if you prefer another date"
+       }
+      ]
+     },
+     {
+      "heading": "Files, folder Downloads/DFKI-upload",
+      "fields": [
+       {
+        "label": "Cover letter",
+        "value": "DFKI-upload/1_Cover_letter.pdf"
+       },
+       {
+        "label": "CV",
+        "value": "DFKI-upload/2_CV.pdf"
+       },
+       {
+        "label": "Certificates and transcripts",
+        "value": "DFKI-upload/3_Certificates_ALL_IN_ONE.pdf",
+        "hint": "Statement on degree documents, transcripts, thesis title page and abstract. If there are separate slots use 3b, 3c and 3d"
+       },
+       {
+        "label": "Publication list",
+        "value": "DFKI-upload/4_Publication_list.pdf",
+        "hint": "If there is a slot"
+       },
+       {
+        "label": "References",
+        "value": "DFKI-upload/5_References.pdf",
+        "hint": "If there is a slot"
+       },
+       {
+        "label": "Further documents",
+        "value": "DFKI-upload/6_Paper_ICBME2026.pdf",
+        "hint": "Optional, your accepted paper"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "References, if the form asks",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
+        "hint": "Thesis advisor"
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+       },
+       {
+        "label": "Referee 3",
+        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_dfki_agentic.txt"
   },
   {
    "id": "hamburg_gerkmann",
@@ -4313,8 +4787,170 @@
    "verified": "2026-12-24",
    "competition": "High",
    "latest": "Generative speech enhancement",
-   "note": "Fluent English, no test named, willingness to learn German. The form asks for all degree certificates and transcripts. Also open to postdocs, so competition is strong. Letter not built yet.",
-   "deadline": "2027-01-12"
+   "note": "Fluent English, no test named, willingness to learn German. The form asks for all degree certificates and transcripts. Also open to postdocs, so competition is strong. Letter, files and copy-paste page are ready.",
+   "deadline": "2027-01-12",
+   "kit": {
+    "title": "University of Hamburg, Signal Processing (321)",
+    "intro": "Deadline 12 January 2027. I read the advert but could not see the form itself, so field names may differ. Open the advert and press Online application. Technical problems go to bewerbungen@uni-hamburg.de.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       }
+      ]
+     },
+     {
+      "heading": "Files, folder Downloads/Hamburg-upload",
+      "fields": [
+       {
+        "label": "Cover letter",
+        "value": "Hamburg-upload/1_Cover_letter.pdf"
+       },
+       {
+        "label": "CV",
+        "value": "Hamburg-upload/2_CV.pdf"
+       },
+       {
+        "label": "Certificates and transcripts",
+        "value": "Hamburg-upload/3_Certificates_ALL_IN_ONE.pdf",
+        "hint": "Statement on degree documents, transcripts, thesis title page and abstract. If there are separate slots use 3b, 3c and 3d"
+       },
+       {
+        "label": "Publication list",
+        "value": "Hamburg-upload/4_Publication_list.pdf",
+        "hint": "If there is a slot"
+       },
+       {
+        "label": "References",
+        "value": "Hamburg-upload/5_References.pdf",
+        "hint": "If there is a slot"
+       },
+       {
+        "label": "Further documents",
+        "value": "Hamburg-upload/6_Paper_ICBME2026.pdf",
+        "hint": "Optional, your accepted paper"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "References, if the form asks",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
+        "hint": "Thesis advisor"
+       },
+       {
+        "label": "Referee 2",
+        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+       },
+       {
+        "label": "Referee 3",
+        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_hamburg_gerkmann.txt"
   },
   {
    "id": "saarland_c02",
@@ -4332,8 +4968,196 @@
    "verified": "2026-12-24",
    "competition": "Medium",
    "latest": "Dynamic inverse problems in biomedicine",
-   "note": "Reference W2961. German not required. A referee letter is due by the same date, so ask your referee early. Letter not built yet.",
-   "deadline": "2027-01-31"
+   "note": "Reference W2961. German not required. A referee letter is due by the same date, so ask your referee early. Letter, files and copy-paste page are ready.",
+   "deadline": "2027-01-31",
+   "kit": {
+    "title": "Saarland University, CRC Dynamic Inverse Problems (W2961)",
+    "intro": "Deadline 31 January 2027, also for the referee letter. Apply EARLY: your referee gets the upload link only after you submit, and you can replace the PDF until the deadline. Portal: https://www.dynamic-inverse-problems.eu/CRC-DIP/portal/apply.php",
+    "blocks": [
+     {
+      "heading": "Step 1, tell your referees first",
+      "fields": [
+       {
+        "label": "Message",
+        "value": "Dear Dr. Mohammadzadeh,\n\nI am applying for a doctoral position at Saarland University in Germany (CRC Dynamic Inverse Problems, reference W2961). After I submit, you will receive an email with a personal link to upload a short reference letter. The deadline is 31 January 2027. They accept letters only from the referee directly.\n\nThey ask how long and in what role you have known me, and about my technical skills, independence, thesis work, teamwork and English.\n\nThank you very much for your support.\n\nKind regards,\nMahrad Ghazli",
+        "hint": "Send the same to Dr. Jahed with the name changed"
+       }
+      ]
+     },
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       },
+       {
+        "label": "English proficiency",
+        "value": "advanced (C1, C2, native)"
+       },
+       {
+        "label": "German proficiency",
+        "value": "intermediate (B1, B2)",
+        "hint": "Your CV says working toward B1. Choose basic if you are not at B1 yet"
+       },
+       {
+        "label": "Preferred start (optional)",
+        "value": "1 March 2027"
+       }
+      ]
+     },
+     {
+      "heading": "Academic education",
+      "fields": [
+       {
+        "label": "Institution",
+        "value": "Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "Dates of study",
+        "value": "September 2024 to September 2026"
+       },
+       {
+        "label": "Degree conferred",
+        "value": "MSc Biomedical Engineering, requirements completed 23 September 2026, certificate not yet released"
+       },
+       {
+        "label": "Additional institution",
+        "value": "Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "Dates of study",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "Degree conferred",
+        "value": "BSc Biomedical Engineering"
+       }
+      ]
+     },
+     {
+      "heading": "Position and projects",
+      "fields": [
+       {
+        "label": "Research field 1",
+        "value": "Engineering"
+       },
+       {
+        "label": "Research field 2 (optional)",
+        "value": "Data Science"
+       },
+       {
+        "label": "Position type",
+        "value": "PhD"
+       },
+       {
+        "label": "Projects",
+        "value": "C02 - Real-time detection and prediction of uterine contractions",
+        "hint": "They consider you for the other projects that fit as well"
+       },
+       {
+        "label": "Location restrictions",
+        "value": "",
+        "hint": "Leave empty"
+       }
+      ]
+     },
+     {
+      "heading": "Referees",
+      "fields": [
+       {
+        "label": "Referee 1",
+        "value": "Dr. Hoda Mohammadzadeh, hoda@sharif.edu"
+       },
+       {
+        "label": "Referee 2 (optional, welcome)",
+        "value": "Dr. Mehran Jahed, jahed@sharif.edu",
+        "hint": "Two is safer if one is late"
+       }
+      ]
+     },
+     {
+      "heading": "File, folder Downloads/Saarland-upload",
+      "fields": [
+       {
+        "label": "One PDF",
+        "value": "Saarland-upload/Ghazli_Application_CRC-DIP_W2961.pdf",
+        "hint": "14 pages: letter, CV, transcripts, statement on degree documents, thesis summary, ICBME paper"
+       },
+       {
+        "label": "Checklist boxes",
+        "value": "Cover letter, CV, academic records and thesis summary are all inside",
+        "hint": "Tick only what the box really says"
+       },
+       {
+        "label": "Comment",
+        "value": "Reference number W2961. My degree certificates have not been released yet. The enclosed statement explains which documents I can provide."
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_saarland_c02.txt"
   },
   {
    "id": "idiap_avi",
@@ -4370,7 +5194,211 @@
    "verified": "2026-12-24",
    "competition": "Medium",
    "latest": "Human-robot interaction, interactive task learning",
-   "note": "Reference Wiss26443. Very good scientific English asked, no test and no German level named, but the advert is in German. They want solid knowledge of dialogue systems, human-robot interaction or language processing. Robot software (ROS) is a plus you do not have. No list of documents is given. Letter not built yet."
+   "note": "Reference Wiss26443. Very good scientific English asked, no test and no German level named, but the advert is in German. They want solid knowledge of dialogue systems, human-robot interaction or language processing. Robot software (ROS) is a plus you do not have. No list of documents is given. Letter, files and copy-paste page are ready.",
+   "kit": {
+    "title": "Bielefeld University, DualCog (Wiss26443)",
+    "intro": "Deadline 14 January 2027. Fields follow the real form, which you can switch to English. Each file up to 5 MB.",
+    "blocks": [
+     {
+      "heading": "Personal details",
+      "fields": [
+       {
+        "label": "Title",
+        "value": "Mr."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Phone",
+        "value": "",
+        "hint": "Yours, with +98",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Day, month, year. Only if the form asks",
+        "private": true
+       },
+       {
+        "label": "Street and number",
+        "value": "",
+        "hint": "Your address",
+        "private": true
+       },
+       {
+        "label": "Postcode",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "City",
+        "value": "Tehran"
+       },
+       {
+        "label": "Country",
+        "value": "Iran"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       },
+       {
+        "label": "Academic title",
+        "value": "",
+        "hint": "Leave empty"
+       },
+       {
+        "label": "Severe disability *",
+        "value": "No",
+        "hint": "Change it if it does not apply to you"
+       },
+       {
+        "label": "Current employment at Bielefeld University? *",
+        "value": "No"
+       }
+      ]
+     },
+     {
+      "heading": "Application documents, folder Downloads/Bielefeld-upload",
+      "fields": [
+       {
+        "label": "Motivation letter *",
+        "value": "Bielefeld-upload/1_Cover_letter.pdf"
+       },
+       {
+        "label": "CV *",
+        "value": "Bielefeld-upload/2_CV.pdf"
+       },
+       {
+        "label": "Certificates",
+        "value": "Bielefeld-upload/3_Certificates_ALL_IN_ONE.pdf",
+        "hint": "Up to 5 files allowed, this one is enough"
+       },
+       {
+        "label": "Research statement",
+        "value": "",
+        "hint": "Leave empty, not asked in the advert"
+       },
+       {
+        "label": "Publication list",
+        "value": "Bielefeld-upload/4_Publication_list.pdf"
+       },
+       {
+        "label": "References",
+        "value": "Bielefeld-upload/5_References.pdf"
+       },
+       {
+        "label": "Further documents",
+        "value": "Bielefeld-upload/6_Paper_ICBME2026.pdf",
+        "hint": "Optional"
+       }
+      ]
+     },
+     {
+      "heading": "Qualification",
+      "fields": [
+       {
+        "label": "Highest degree *",
+        "value": "Master",
+        "hint": "Requirements completed, certificate not released yet"
+       },
+       {
+        "label": "Subject *",
+        "value": "Biomedical Engineering",
+        "hint": "Pick the closest entry, or Others"
+       },
+       {
+        "label": "Comment",
+        "value": "My MSc was completed on 23 September 2026. The statement in the certificates file explains which degree documents I can provide."
+       },
+       {
+        "label": "How did you find us? *",
+        "value": "Website of Bielefeld University",
+        "hint": "Pick the closest entry"
+       }
+      ]
+     },
+     {
+      "heading": "End of the form",
+      "fields": [
+       {
+        "label": "Captcha",
+        "value": "",
+        "hint": "You type this yourself"
+       },
+       {
+        "label": "Data protection regulation *",
+        "value": "Read it and tick it"
+       },
+       {
+        "label": "Optional talent pool",
+        "value": "",
+        "hint": "Your choice, not needed"
+       }
+      ]
+     },
+     {
+      "heading": "Education, if the form asks",
+      "fields": [
+       {
+        "label": "MSc",
+        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+       },
+       {
+        "label": "MSc dates",
+        "value": "September 2024 to 23 September 2026"
+       },
+       {
+        "label": "MSc grade",
+        "value": "16.89 out of 20",
+        "hint": "Pass mark 12"
+       },
+       {
+        "label": "BSc",
+        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+       },
+       {
+        "label": "BSc dates",
+        "value": "September 2019 to November 2023"
+       },
+       {
+        "label": "BSc grade",
+        "value": "16.68 out of 20",
+        "hint": "Pass mark 10"
+       },
+       {
+        "label": "MSc thesis title",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       }
+      ]
+     },
+     {
+      "heading": "Before you send",
+      "fields": [
+       {
+        "label": "Check",
+        "value": "Read the letter once and change anything that does not sound like you"
+       },
+       {
+        "label": "After sending",
+        "value": "Press Mark as sent on the card"
+       }
+      ]
+     }
+    ]
+   },
+   "email": "cover_bielefeld_dualcog.txt"
   }
  ]
 }
