@@ -71,7 +71,14 @@
   "leiden_apply": "2026-12-09T08:49:28.123Z",
   "jku_neuro": "2026-12-09T08:55:21.995Z",
   "tuwien_biodevx": "2026-12-21T09:51:27.000Z",
-  "bremen_mll": "2026-12-21T10:39:41.507Z"
+  "bremen_mll": "2026-12-21T10:39:41.507Z",
+  "dfki_agentic": "2026-12-27T18:30:29.000Z",
+  "hamburg_gerkmann": "2026-12-27T18:30:29.000Z",
+  "bielefeld_dualcog": "2026-12-27T18:30:29.000Z",
+  "acta_mydiag": "2026-12-27T18:30:29.000Z",
+  "uva_evelyn": "2026-12-27T18:30:29.000Z",
+  "tue_sleep_apnea": "2026-12-27T18:30:29.000Z",
+  "twente_wildedge": "2026-12-27T18:30:29.000Z"
  },
  "opened": {
   "schiele": "2026-11-23T09:33:36.851Z",
