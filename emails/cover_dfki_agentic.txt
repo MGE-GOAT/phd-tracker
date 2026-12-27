@@ -7,7 +7,7 @@ I am applying for the researcher position in agentic AI for intelligent user int
 
 For my thesis I built Noban, a voice assistant for older adults in an emergency, from the device to the phone app. I wrote the embedded software in C++ on a Raspberry Pi, and I trained the wake-word model and optimised it to run there. I also developed the server in Python with speech recognition and a language model, optimised it to handle many devices, and built the mobile app that caregivers use for alerts and video calls.
 
-I now work remotely as an applied AI scientist for Peekage, a Canadian company. There I build LLM agents that analyse data in a live database, and I am the main developer of the agent and retrieval parts of a product that helps people design surveys. I have also built a complete CRM system with an AI assistant as its only engineer.
+I now work remotely as an applied AI scientist for Peekage, a Canadian company. There I build LLM agents that analyse data in a live database, and I am the main developer of the agent and retrieval parts of a product that helps people design surveys. As the only engineer, I have also built a complete CRM system with its own AI assistant.
 
 I enjoy building AI systems that people really use, and I would like to do research on them in your team.
 
