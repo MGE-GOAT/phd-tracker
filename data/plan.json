@@ -4260,8 +4260,56 @@
    "note": "Send by 14 January, because the first selection is on 15 January. The advert stays open until 1 March 2027. It names no English test. Applications by email are not accepted.",
    "kit": {
     "title": "ACTA Amsterdam, MYDIAG.AI",
-    "intro": "Send by 14 January 2027. I read the advert but could not see the form, so field names may differ. Press Apply on the advert.",
+    "intro": "Send by 14 January 2027. The form has three document slots, so the files A, B and C are merged for it.",
     "blocks": [
+     {
+      "heading": "VU form, questions",
+      "fields": [
+       {
+        "label": "Academic title",
+        "value": "",
+        "hint": "Leave empty, or MSc only once the degree is awarded"
+       },
+       {
+        "label": "I am currently employed at the VU",
+        "value": "Do not tick"
+       },
+       {
+        "label": "Have you previously worked for the VU?",
+        "value": "No"
+       },
+       {
+        "label": "Do you already have an ORCiD?",
+        "value": "No",
+        "hint": "Yes if you have one"
+       }
+      ]
+     },
+     {
+      "heading": "VU form, files from Downloads/ACTA-upload",
+      "fields": [
+       {
+        "label": "Upload CV",
+        "value": "ACTA-upload/2_CV.pdf"
+       },
+       {
+        "label": "Upload motivation letter",
+        "value": "ACTA-upload/1_Cover_letter.pdf"
+       },
+       {
+        "label": "Upload document 1",
+        "value": "ACTA-upload/A_Transcripts_and_diploma_statement.pdf"
+       },
+       {
+        "label": "Upload document 2",
+        "value": "ACTA-upload/B_MSc_thesis_with_English_abstract.pdf"
+       },
+       {
+        "label": "Upload document 3",
+        "value": "ACTA-upload/C_References_and_publications.pdf"
+       }
+      ]
+     },
      {
       "heading": "Personal details",
       "fields": [
@@ -4315,38 +4363,6 @@
        {
         "label": "Nationality",
         "value": "Iranian"
-       }
-      ]
-     },
-     {
-      "heading": "Files, folder Downloads/ACTA-upload",
-      "fields": [
-       {
-        "label": "Cover letter",
-        "value": "ACTA-upload/1_Cover_letter.pdf",
-        "hint": "1 page, the maximum they allow"
-       },
-       {
-        "label": "CV",
-        "value": "ACTA-upload/2_CV.pdf"
-       },
-       {
-        "label": "Transcripts BSc and MSc",
-        "value": "ACTA-upload/3_Transcripts_BSc_and_MSc.pdf"
-       },
-       {
-        "label": "MSc thesis",
-        "value": "ACTA-upload/4_MSc_thesis_with_English_abstract.pdf",
-        "hint": "English title page and abstract first, then the Persian thesis, 5.4 MB"
-       },
-       {
-        "label": "Diplomas",
-        "value": "ACTA-upload/5_Statement_about_diplomas.pdf",
-        "hint": "Goes in the diploma field"
-       },
-       {
-        "label": "Two academic references",
-        "value": "ACTA-upload/6_Two_references.pdf"
        }
       ]
      },
