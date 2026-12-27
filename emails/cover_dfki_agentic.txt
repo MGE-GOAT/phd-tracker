@@ -5,7 +5,7 @@ Dear Prof. Sonntag, dear Dr. Barz,
 
 I am applying for the researcher position in agentic AI for intelligent user interfaces, and I would like to pursue a doctorate in your department. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
 
-For my thesis I built Noban, a voice assistant for older adults in an emergency, from the device to the phone app. I wrote the embedded software in C++ on a Raspberry Pi, and I trained the wake-word model and optimised it to run there. I also developed the server in Python with speech recognition and a language model, optimised it to handle many devices, and built the mobile app that caregivers use for alerts and video calls.
+For my thesis I built Noban, a voice assistant for older adults in an emergency, from the device to the phone app. In the final version all of the AI runs locally on a Raspberry Pi. I wrote the embedded software in C++, trained the wake-word model, fine-tuned a Whisper speech recognition model for the voice commands, and optimised both to run on the device. I also developed the server, which only does signalling and relays encrypted calls, and the mobile app that caregivers use for alerts and video calls.
 
 I now work remotely as an applied AI scientist for Peekage, a Canadian company. There I build LLM agents that analyse data in a live database, and I am the main developer of the agent and retrieval parts of a product that helps people design surveys. As the only engineer, I have also built a complete CRM system with its own AI assistant.
 
