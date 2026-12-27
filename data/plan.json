@@ -5133,7 +5133,7 @@
    "deadline": "2027-01-10",
    "kit": {
     "title": "DFKI Oldenburg, Agentic AI (11438-2026)",
-    "intro": "Deadline 10 January 2027. I read the advert but could not see the form itself, so field names may differ. Open the advert and press Apply for this job.",
+    "intro": "Deadline 10 January 2027. Use the individual upload slots, each file must be under 1 MB. Leave the complete package and the URL empty.",
     "blocks": [
      {
       "heading": "Personal details",
@@ -5192,7 +5192,7 @@
        {
         "label": "Earliest start date",
         "value": "1 March 2027",
-        "hint": "The advert asks for it. The letter says the same date, if the visa is granted by then. Change both if you prefer another date"
+        "hint": "The advert asks for it. The letter does not mention a date, so give it only if the form has a field"
        }
       ]
      },
@@ -5208,7 +5208,7 @@
         "value": "DFKI-upload/2_CV.pdf"
        },
        {
-        "label": "Certificates and transcripts",
+        "label": "Examination certificates",
         "value": "DFKI-upload/3_Certificates_ALL_IN_ONE.pdf",
         "hint": "Statement on degree documents, transcripts, thesis title page and abstract. If there are separate slots use 3b, 3c and 3d"
        },
@@ -5223,9 +5223,9 @@
         "hint": "If there is a slot"
        },
        {
-        "label": "Further documents",
-        "value": "DFKI-upload/6_Paper_ICBME2026.pdf",
-        "hint": "Optional, your accepted paper"
+        "label": "Job samples",
+        "value": "DFKI-upload/6b_All_three_papers.pdf",
+        "hint": "Under the 1 MB limit per file"
        }
       ]
      },
