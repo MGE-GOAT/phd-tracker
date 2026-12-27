@@ -3,13 +3,13 @@ Subject: Cover letter, Researcher Agentic AI for Intelligent User Interfaces, re
 
 Dear Prof. Sonntag, dear Dr. Barz,
 
-I am applying for the researcher position in agentic AI for intelligent user interfaces, and I would like to pursue a doctorate in your department. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, and I work remotely as an applied AI scientist for Peekage, a Canadian company.
+I am applying for the researcher position in agentic AI for intelligent user interfaces, and I would like to pursue a doctorate in your department. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
 
-At Peekage I built an AI agent that analyses data in a live database. Code computes every figure, and the system rejects numbers that the model types itself. This work made me interested in how an assistant can show people what it computed, what it only guessed, and when they should step in.
+For my thesis I built Noban, a voice assistant for older adults in an emergency, from the device to the phone app. I wrote the embedded software in C++ on a Raspberry Pi, and I trained the wake-word model and optimised it to run there. I also developed the server in Python with speech recognition and a language model, optimised it to handle many devices, and built the mobile app that caregivers use for alerts and video calls.
 
-For my thesis I built Noban, a voice assistant for older adults in an emergency. Five people used it for five weeks. Retraining its wake-word model on the device's own microphone cut false activations from 60 to 3 in a 388-hour test, which taught me to test an assistant where it will be used.
+I now work remotely as an applied AI scientist for Peekage, a Canadian company. There I build LLM agents that analyse data in a live database, and I am the main developer of the agent and retrieval parts of a product that helps people design surveys. I have also built a complete CRM system with an AI assistant as its only engineer.
 
-I work in Python with PyTorch, LangGraph and Docker. One paper from my thesis is accepted at ICBME 2026 and two more are under review. My English is fluent and my German is intermediate.
+I enjoy building AI systems that people really use, and I would like to do research on them in your team.
 
 Thank you for considering my application.
 
