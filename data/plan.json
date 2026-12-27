@@ -4864,8 +4864,130 @@
    "note": "Vacancy 2700, published 17 Dec 2026, read live on 24 Dec. One PDF: CV with two references, transcripts, motivation letter up to two pages about a technical trade-off you made and tested. Proof of English only if the Twente Graduate School needs it, ask first. Includes fieldwork in Panama. Interviews in the week of 8 Feb. Letter, files and copy-paste page are ready.",
    "kit": {
     "title": "University of Twente, WILD-EDGE (2700)",
-    "intro": "Deadline 31 January 2027, interviews in the week of 8 February. I read the advert but could not see the form itself, so field names may differ. They want ONE PDF.",
+    "intro": "Send before 1 February 2027. Same order as the real form. Attachments cannot be changed after you submit.",
     "blocks": [
+     {
+      "heading": "Starting at the University of Twente",
+      "fields": [
+       {
+        "label": "Initials",
+        "value": "M."
+       },
+       {
+        "label": "First name",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Given name (roepnaam)",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Prefix",
+        "value": "",
+        "hint": "Leave empty"
+       },
+       {
+        "label": "Last name",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Salutation",
+        "value": "Mr."
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "Language",
+        "value": "English - United Kingdom",
+        "hint": "Already filled"
+       },
+       {
+        "label": "Nationality",
+        "value": "Iranian"
+       },
+       {
+        "label": "Telephone no.",
+        "value": "",
+        "hint": "With +98, the same number as on your CV",
+        "private": true
+       },
+       {
+        "label": "E-mail address",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "My data may be saved for 1 year",
+        "value": "Your choice",
+        "hint": "Optional"
+       },
+       {
+        "label": "How did you hear about this vacancy",
+        "value": "AcademicTransfer",
+        "hint": "Pick the closest option"
+       }
+      ]
+     },
+     {
+      "heading": "Attachments, folder Downloads/Twente-upload",
+      "fields": [
+       {
+        "label": "Attachments",
+        "value": "Twente-upload/Ghazli_Application_WILD-EDGE_2700.pdf",
+        "hint": "One PDF with everything, as the advert asks"
+       },
+       {
+        "label": "Confirm CV",
+        "value": "Switch on"
+       },
+       {
+        "label": "Confirm Motivation letter",
+        "value": "Switch on"
+       },
+       {
+        "label": "Personal application video",
+        "value": "",
+        "hint": "Leave empty"
+       }
+      ]
+     },
+     {
+      "heading": "Selection questions",
+      "fields": [
+       {
+        "label": "PA1 bachelor degree",
+        "value": "BSc Biomedical Engineering (Biomaterials)"
+       },
+       {
+        "label": "PA2 bachelor university",
+        "value": "Islamic Azad University, Science and Research Branch, Tehran, Iran"
+       },
+       {
+        "label": "PA3 master degree",
+        "value": "MSc Biomedical Engineering (Bioelectric)"
+       },
+       {
+        "label": "PA4 master university",
+        "value": "Sharif University of Technology, Tehran, Iran"
+       },
+       {
+        "label": "PA5 topic of master thesis",
+        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
+       },
+       {
+        "label": "PA6 grade of master thesis",
+        "value": "Excellent",
+        "hint": "The transcript says P_EX, Excellent. Pick the option that matches"
+       },
+       {
+        "label": "Level of English",
+        "value": "C1",
+        "hint": "Your own estimate, check the level document on the form"
+       }
+      ]
+     },
      {
       "heading": "Optional first, a short email about the English certificate",
       "fields": [
@@ -4880,125 +5002,6 @@
        {
         "label": "Text",
         "value": "Dear Dr. Kamminga,\n\nI am preparing my application for the WILD-EDGE PhD position, vacancy 2700. My MSc thesis was an always-on audio model on a Raspberry Pi, so on-device sensing is close to my work.\n\nMay I ask whether the Twente Graduate School needs an English test certificate? These tests are currently hard to take in Iran, where I live. I write my papers in English and work remotely in English for a Canadian company.\n\nKind regards,\nMahrad Ghazli"
-       }
-      ]
-     },
-     {
-      "heading": "Personal details",
-      "fields": [
-       {
-        "label": "Title",
-        "value": "Mr."
-       },
-       {
-        "label": "First name",
-        "value": "Mahrad"
-       },
-       {
-        "label": "Last name",
-        "value": "Ghazli"
-       },
-       {
-        "label": "E-mail",
-        "value": "mge.goat@gmail.com"
-       },
-       {
-        "label": "Phone",
-        "value": "",
-        "hint": "Yours, with +98",
-        "private": true
-       },
-       {
-        "label": "Date of birth",
-        "value": "",
-        "hint": "Day, month, year. Only if the form asks",
-        "private": true
-       },
-       {
-        "label": "Street and number",
-        "value": "",
-        "hint": "Your address",
-        "private": true
-       },
-       {
-        "label": "Postcode",
-        "value": "",
-        "private": true
-       },
-       {
-        "label": "City",
-        "value": "Tehran"
-       },
-       {
-        "label": "Country",
-        "value": "Iran"
-       },
-       {
-        "label": "Nationality",
-        "value": "Iranian"
-       }
-      ]
-     },
-     {
-      "heading": "File, folder Downloads/Twente-upload",
-      "fields": [
-       {
-        "label": "Single PDF",
-        "value": "Twente-upload/Ghazli_Application_WILD-EDGE_2700.pdf",
-        "hint": "8 pages: motivation letter (2), CV, two references, transcripts"
-       },
-       {
-        "label": "Proof of English",
-        "value": "",
-        "hint": "You have none, the letter asks about it"
-       }
-      ]
-     },
-     {
-      "heading": "Education, if the form asks",
-      "fields": [
-       {
-        "label": "MSc",
-        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
-       },
-       {
-        "label": "MSc dates",
-        "value": "September 2024 to 23 September 2026"
-       },
-       {
-        "label": "MSc grade",
-        "value": "16.89 out of 20",
-        "hint": "Pass mark 12"
-       },
-       {
-        "label": "BSc",
-        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
-       },
-       {
-        "label": "BSc dates",
-        "value": "September 2019 to November 2023"
-       },
-       {
-        "label": "BSc grade",
-        "value": "16.68 out of 20",
-        "hint": "Pass mark 10"
-       },
-       {
-        "label": "MSc thesis title",
-        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
-       }
-      ]
-     },
-     {
-      "heading": "Before you send",
-      "fields": [
-       {
-        "label": "Check",
-        "value": "Read the letter once and change anything that does not sound like you"
-       },
-       {
-        "label": "After sending",
-        "value": "Press Mark as sent on the card"
        }
       ]
      }
