@@ -4411,11 +4411,13 @@
        },
        {
         "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+        "value": "Dr. Nahid Hassanzadeh Nemati, Islamic Azad University, Science and Research Branch, Hasanzadeh@srbiau.ac.ir",
+        "hint": "Coauthor of the hydrogel paper"
        },
        {
         "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+        "value": "Dr. Hadi Baharifar, Islamic Azad University, Science and Research Branch, baharifar.h@gmail.com",
+        "hint": "Professor in the BSc"
        }
       ]
      },
@@ -5086,11 +5088,13 @@
        },
        {
         "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+        "value": "Dr. Nahid Hassanzadeh Nemati, Islamic Azad University, Science and Research Branch, Hasanzadeh@srbiau.ac.ir",
+        "hint": "Coauthor of the hydrogel paper"
        },
        {
         "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+        "value": "Dr. Hadi Baharifar, Islamic Azad University, Science and Research Branch, baharifar.h@gmail.com",
+        "hint": "Professor in the BSc"
        }
       ]
      },
@@ -5378,11 +5382,13 @@
        },
        {
         "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
+        "value": "Dr. Nahid Hassanzadeh Nemati, Islamic Azad University, Science and Research Branch, Hasanzadeh@srbiau.ac.ir",
+        "hint": "Coauthor of the hydrogel paper"
        },
        {
         "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
+        "value": "Dr. Hadi Baharifar, Islamic Azad University, Science and Research Branch, baharifar.h@gmail.com",
+        "hint": "Professor in the BSc"
        }
       ]
      },
@@ -5429,9 +5435,14 @@
       "heading": "Step 1, tell your referees first",
       "fields": [
        {
-        "label": "Message",
-        "value": "Dear Dr. Mohammadzadeh,\n\nI am applying for a doctoral position at Saarland University in Germany (CRC Dynamic Inverse Problems, reference W2961). After I submit, you will receive an email with a personal link to upload a short reference letter. The deadline is 31 January 2027. They accept letters only from the referee directly.\n\nThey ask how long and in what role you have known me, and about my technical skills, independence, thesis work, teamwork and English.\n\nThank you very much for your support.\n\nKind regards,\nMahrad Ghazli",
-        "hint": "Send the same to Dr. Jahed with the name changed"
+        "label": "Message to Dr. Mohammadzadeh",
+        "value": "سلام و وقت بخیر، دکتر محمدزاده گرامی،\n\nامیدوارم حالتان خوب باشد. برای یک موقعیت دکتری در دانشگاه زارلند آلمان درخواست می‌دهم و نام شما را به عنوان معرف وارد می‌کنم. بعد از ثبت درخواست، یک ایمیل با لینک شخصی از طرف پرتال CRC Dynamic Inverse Problems برایتان می‌آید تا یک توصیه‌نامه کوتاه به انگلیسی بارگذاری کنید. مهلت آن ۳۱ ژانویه ۲۰۲۷ است.\n\nدر توصیه‌نامه معمولاً می‌پرسند از چه زمانی و در چه نقشی مرا می‌شناسید و نظرتان درباره توانایی فنی، استقلال و کار من چیست. در صورت نیاز رزومه‌ام را می‌فرستم.\n\nاگر فرصت این کار را ندارید، لطفاً به من خبر بدهید.\n\nبا سپاس فراوان،\nمهراد قازلی",
+        "hint": "Send it before you submit"
+       },
+       {
+        "label": "Message to Dr. Hassanzadeh Nemati",
+        "value": "سلام و وقت بخیر، دکتر حسن‌زاده نعمتی گرامی،\n\nامیدوارم حالتان خوب باشد. برای یک موقعیت دکتری در دانشگاه زارلند آلمان درخواست می‌دهم و نام شما را به عنوان معرف وارد می‌کنم. بعد از ثبت درخواست، یک ایمیل با لینک شخصی از طرف پرتال CRC Dynamic Inverse Problems برایتان می‌آید تا یک توصیه‌نامه کوتاه به انگلیسی بارگذاری کنید. مهلت آن ۳۱ ژانویه ۲۰۲۷ است.\n\nدر توصیه‌نامه معمولاً می‌پرسند از چه زمانی و در چه نقشی مرا می‌شناسید و نظرتان درباره توانایی فنی، استقلال و کار من چیست. در صورت نیاز رزومه‌ام را می‌فرستم.\n\nاگر فرصت این کار را ندارید، لطفاً به من خبر بدهید.\n\nبا سپاس فراوان،\nمهراد قازلی",
+        "hint": "Send it before you submit"
        }
       ]
      },
@@ -5570,7 +5581,7 @@
        },
        {
         "label": "Referee 2 (optional, welcome)",
-        "value": "Dr. Mehran Jahed, jahed@sharif.edu",
+        "value": "Dr. Nahid Hassanzadeh Nemati, Hasanzadeh@srbiau.ac.ir",
         "hint": "Two is safer if one is late"
        }
       ]
