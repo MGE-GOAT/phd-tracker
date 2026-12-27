@@ -5300,15 +5300,16 @@
        },
        {
         "label": "Language skills",
-        "value": "English, fluent"
+        "value": "English: Fluent"
        },
        {
         "label": "Language skills 2",
-        "value": "German, intermediate"
+        "value": "German: Basics",
+        "hint": "Good, if you can hold a simple conversation"
        },
        {
         "label": "Language skills 3",
-        "value": "Persian, native"
+        "value": "Persian: Mother tongue"
        },
        {
         "label": "Other skills",
@@ -5408,8 +5409,8 @@
        },
        {
         "label": "Further documents",
-        "value": "Hamburg-upload/6_Paper_ICBME2026.pdf",
-        "hint": "Optional, your accepted paper"
+        "value": "Hamburg-upload/6b_All_three_papers.pdf",
+        "hint": "Optional, all three papers in one file"
        }
       ]
      },
