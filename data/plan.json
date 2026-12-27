@@ -5835,202 +5835,140 @@
    "note": "Reference Wiss26443. Very good scientific English asked, no test and no German level named, but the advert is in German. They want solid knowledge of dialogue systems, human-robot interaction or language processing. Robot software (ROS) is a plus you do not have. No list of documents is given. Letter, files and copy-paste page are ready.",
    "kit": {
     "title": "Bielefeld University, DualCog (Wiss26443)",
-    "intro": "Deadline 14 January 2027. Fields follow the real form, which you can switch to English. Each file up to 5 MB.",
+    "intro": "Deadline 14 January 2027. Same order as the German form. Files up to 5 MB each.",
     "blocks": [
      {
       "heading": "Personal details",
       "fields": [
        {
-        "label": "Title",
-        "value": "Mr."
+        "label": "Anrede (salutation)",
+        "value": "männlich"
        },
        {
-        "label": "First name",
-        "value": "Mahrad"
-       },
-       {
-        "label": "Last name",
-        "value": "Ghazli"
-       },
-       {
-        "label": "E-mail",
-        "value": "mge.goat@gmail.com"
-       },
-       {
-        "label": "Phone",
-        "value": "",
-        "hint": "Yours, with +98",
-        "private": true
-       },
-       {
-        "label": "Date of birth",
-        "value": "",
-        "hint": "Day, month, year. Only if the form asks",
-        "private": true
-       },
-       {
-        "label": "Street and number",
-        "value": "",
-        "hint": "Your address",
-        "private": true
-       },
-       {
-        "label": "Postcode",
-        "value": "",
-        "private": true
-       },
-       {
-        "label": "City",
-        "value": "Tehran"
-       },
-       {
-        "label": "Country",
-        "value": "Iran"
-       },
-       {
-        "label": "Nationality",
-        "value": "Iranian"
-       },
-       {
-        "label": "Academic title",
+        "label": "Titel (academic title)",
         "value": "",
         "hint": "Leave empty"
        },
        {
-        "label": "Severe disability *",
-        "value": "No",
-        "hint": "Change it if it does not apply to you"
+        "label": "Vorname",
+        "value": "Mahrad"
        },
        {
-        "label": "Current employment at Bielefeld University? *",
-        "value": "No"
+        "label": "Nachname",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Straße (street)",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "Postleitzahl (postcode)",
+        "value": "",
+        "private": true
+       },
+       {
+        "label": "Ort (city)",
+        "value": "Tehran"
+       },
+       {
+        "label": "Land (country)",
+        "value": "Iran"
+       },
+       {
+        "label": "Staatsangehörigkeit (nationality)",
+        "value": "Iranisch / Iran"
+       },
+       {
+        "label": "E-Mail Adresse",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Telefon",
+        "value": "",
+        "hint": "Leave empty"
+       },
+       {
+        "label": "Handy (mobile)",
+        "value": "",
+        "hint": "With +98",
+        "private": true
+       },
+       {
+        "label": "Schwerbehinderung (severe disability)",
+        "value": "Nein",
+        "hint": "Your own answer"
+       },
+       {
+        "label": "Grad der Behinderung",
+        "value": "",
+        "hint": "Leave empty"
+       },
+       {
+        "label": "Derzeit bei der Universität Bielefeld beschäftigt?",
+        "value": "Nein"
        }
       ]
      },
      {
-      "heading": "Application documents, folder Downloads/Bielefeld-upload",
+      "heading": "Bewerbungsunterlagen, folder Downloads/Bielefeld-upload",
       "fields": [
        {
-        "label": "Motivation letter *",
+        "label": "Anschreiben (cover letter)",
         "value": "Bielefeld-upload/1_Cover_letter.pdf"
        },
        {
-        "label": "CV *",
+        "label": "Lebenslaufdokument (CV)",
         "value": "Bielefeld-upload/2_CV.pdf"
        },
        {
-        "label": "Certificates",
-        "value": "Bielefeld-upload/3_Certificates_ALL_IN_ONE.pdf",
-        "hint": "Up to 5 files allowed, this one is enough"
+        "label": "Zeugnisse (certificates)",
+        "value": "Bielefeld-upload/3_Certificates_ALL_IN_ONE.pdf"
        },
        {
-        "label": "Research statement",
+        "label": "Research Statement",
         "value": "",
-        "hint": "Leave empty, not asked in the advert"
+        "hint": "Optional, leave empty"
        },
        {
-        "label": "Publication list",
+        "label": "Publikationsliste",
         "value": "Bielefeld-upload/4_Publication_list.pdf"
        },
        {
-        "label": "References",
+        "label": "Referenzen",
         "value": "Bielefeld-upload/5_References.pdf"
        },
        {
-        "label": "Further documents",
-        "value": "Bielefeld-upload/6_Paper_ICBME2026.pdf",
-        "hint": "Optional"
+        "label": "Sonstige Dokumente (other)",
+        "value": "Bielefeld-upload/6b_All_three_papers.pdf"
        }
       ]
      },
      {
-      "heading": "Qualification",
+      "heading": "Qualifikation and Sonstiges",
       "fields": [
        {
-        "label": "Highest degree *",
-        "value": "Master",
-        "hint": "Requirements completed, certificate not released yet"
+        "label": "Höchster Abschluss (highest degree)",
+        "value": "Master"
        },
        {
-        "label": "Subject *",
-        "value": "Biomedical Engineering",
-        "hint": "Pick the closest entry, or Others"
+        "label": "Fachrichtung (field of study)",
+        "value": "Biomedical Engineering"
        },
        {
-        "label": "Comment",
-        "value": "My MSc was completed on 23 September 2026. The statement in the certificates file explains which degree documents I can provide."
+        "label": "Ihre Bemerkungen (remarks)",
+        "value": "",
+        "hint": "Leave empty"
        },
        {
-        "label": "How did you find us? *",
+        "label": "Wie sind Sie auf uns aufmerksam geworden?",
         "value": "Website of Bielefeld University",
-        "hint": "Pick the closest entry"
-       }
-      ]
-     },
-     {
-      "heading": "End of the form",
-      "fields": [
-       {
-        "label": "Captcha",
-        "value": "",
-        "hint": "You type this yourself"
+        "hint": "Pick the closest option"
        },
        {
-        "label": "Data protection regulation *",
-        "value": "Read it and tick it"
-       },
-       {
-        "label": "Optional talent pool",
-        "value": "",
-        "hint": "Your choice, not needed"
-       }
-      ]
-     },
-     {
-      "heading": "Education, if the form asks",
-      "fields": [
-       {
-        "label": "MSc",
-        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
-       },
-       {
-        "label": "MSc dates",
-        "value": "September 2024 to 23 September 2026"
-       },
-       {
-        "label": "MSc grade",
-        "value": "16.89 out of 20",
-        "hint": "Pass mark 12"
-       },
-       {
-        "label": "BSc",
-        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
-       },
-       {
-        "label": "BSc dates",
-        "value": "September 2019 to November 2023"
-       },
-       {
-        "label": "BSc grade",
-        "value": "16.68 out of 20",
-        "hint": "Pass mark 10"
-       },
-       {
-        "label": "MSc thesis title",
-        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
-       }
-      ]
-     },
-     {
-      "heading": "Before you send",
-      "fields": [
-       {
-        "label": "Check",
-        "value": "Read the letter once and change anything that does not sound like you"
-       },
-       {
-        "label": "After sending",
-        "value": "Press Mark as sent on the card"
+        "label": "Datenschutzbestimmung",
+        "value": "Tick the first box",
+        "hint": "Required. The second one, the talent pool, is optional"
        }
       ]
      }

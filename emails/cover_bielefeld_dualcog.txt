@@ -1,17 +1,15 @@
 To: Bielefeld University online form, reference Wiss26443
-Subject: Motivation letter, research position in the project DualCog, reference Wiss26443
+Subject: Cover letter, Research position in the project DualCog, reference Wiss26443
 
 Dear Prof. Wrede,
 
-I am applying for the research position in the project DualCog, reference Wiss26443, and I would like to use it to pursue a doctorate. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026. I am writing in English because my German is still intermediate.
+I am applying for the research position in the project DualCog, reference Wiss26443, and I would like to pursue a doctorate in your group. I completed my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
 
-DualCog asks how a person can teach a robot a new task by talking to it and showing it what to do. I have worked on two parts of this problem. The first is speech interaction with a real device. For my thesis I built Noban, a voice assistant for older adults in an emergency. It listens for a wake word on a Raspberry Pi, understands spoken commands, and connects the person to a caregiver. Five people used the full system for five weeks. I saw there how quickly people lose trust when a device reacts at the wrong moment, and I spent much of the thesis on that problem.
+For my thesis I built Noban, a voice assistant for older adults in an emergency, from the device to the phone app. In the final version all of the AI runs locally on a Raspberry Pi. I wrote the embedded software in C++, trained the wake-word model, fine-tuned a Whisper speech recognition model for the voice commands, and optimised both to run on the device. I also developed the server and the mobile app that caregivers use for alerts and video calls.
 
-The second is language models that act. At Peekage, a Canadian company, I built an assistant that plans steps and uses tools to analyse data. An early version with several agents was hard to follow, so I rebuilt it as one agent whose calculations are done by code and can be checked. A dialogue manager for a learning robot needs a similar split. The language model can handle open conversation, while an explicit task model holds what both sides have agreed on and what is still unclear.
+I now work remotely as an applied AI scientist for Peekage, a Canadian company. There I build language model agents that plan steps and use tools, and I am the main developer of the agent and retrieval parts of a product that helps people design surveys in conversation.
 
-I program in Python and C++, and I am used to connecting models, sensors and real-time software. I have not worked with a robot, with ROS or with vision-language-action models. I would close this gap early, first in simulation and then with your robot platform and the project partners.
-
-One paper from my thesis was accepted at ICBME 2026, one is submitted to ICEE 2027, and a journal manuscript is submitted to Measurement. I write and work in English every day. My degree certificates have not been released yet, and the attached statement explains which documents I can provide.
+DualCog brings these two sides together, speech interaction with a real device and language models that act. I would like to work on how a person can teach a robot by talking to it and showing it what to do. I work in Python and C++. My English is fluent, and my German is intermediate and I am still learning.
 
 Thank you for considering my application.
 
