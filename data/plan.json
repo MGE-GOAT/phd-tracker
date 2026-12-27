@@ -4302,7 +4302,8 @@
        },
        {
         "label": "Upload document 2",
-        "value": "ACTA-upload/B_MSc_thesis_with_English_abstract.pdf"
+        "value": "ACTA-upload/B_MSc_thesis_English_abstract.pdf",
+        "hint": "English title page and abstract"
        },
        {
         "label": "Upload document 3",
@@ -4552,7 +4553,7 @@
        {
         "label": "CV or resume",
         "value": "LUMC-upload/2_CV_and_documents.pdf",
-        "hint": "CV, references, MSc transcript and thesis in one PDF, because there is no other slot"
+        "hint": "CV, references, MSc transcript, English thesis abstract and ICBME paper in one PDF, all in English"
        },
        {
         "label": "Cover letter",

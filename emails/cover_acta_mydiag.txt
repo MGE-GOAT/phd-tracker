@@ -9,7 +9,7 @@ At Peekage I build language model agents that analyse data in a live database, a
 
 For my thesis I built a health device from the first idea to its use. Noban is a voice assistant for older adults in an emergency. In the final version all of the AI runs locally on a Raspberry Pi. I wrote the embedded software in C++, trained the wake-word model, fine-tuned a Whisper speech recognition model for the voice commands, and developed the server and the mobile app for caregivers.
 
-I work in Python with PyTorch, TensorFlow and scikit-learn. I was also a teaching assistant for three courses at Sharif, and I enjoy explaining technical work to people from other fields. My English is fluent. My thesis is in Persian with an English abstract, and I attach a statement about my diplomas, which have not been released yet.
+I work in Python with PyTorch, TensorFlow and scikit-learn. I was also a teaching assistant for three courses at Sharif, and I enjoy explaining technical work to people from other fields. My English is fluent. My thesis is written in Persian, so I enclose its English abstract and my English papers. I also attach a statement about my diplomas, which have not been released yet.
 
 Thank you for considering my application.
 

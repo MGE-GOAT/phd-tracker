@@ -11,6 +11,8 @@ For my thesis I built Noban, a voice assistant for older adults in an emergency,
 
 This project interests me because it treats the explanation and the screen on which people explore it as one problem. A woman with DCIS and her doctor need more than a risk score. They need to see what the score depends on and what would change it. I enjoy both sides of this work, the models and the interface that people use. I program in Python with PyTorch, TensorFlow and scikit-learn, and my English is fluent.
 
+My thesis is written in Persian, so I enclose its English abstract and my English conference paper.
+
 Thank you for considering my application.
 
 Kind regards,
