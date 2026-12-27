@@ -5319,47 +5319,37 @@
    "deadline": "2027-01-12",
    "kit": {
     "title": "University of Hamburg, Signal Processing (321)",
-    "intro": "Deadline 12 January 2027. I read the advert but could not see the form itself, so field names may differ. Open the advert and press Online application. Technical problems go to bewerbungen@uni-hamburg.de.",
+    "intro": "Deadline 12 January 2027. The personal information page follows the real form. Technical problems go to bewerbungen@uni-hamburg.de.",
     "blocks": [
      {
-      "heading": "Personal details",
+      "heading": "Personal information, same order as the form",
       "fields": [
        {
         "label": "Title",
-        "value": "Mr."
+        "value": "Mr"
        },
        {
         "label": "First name",
         "value": "Mahrad"
        },
        {
-        "label": "Last name",
+        "label": "Family name",
         "value": "Ghazli"
        },
        {
-        "label": "E-mail",
-        "value": "mge.goat@gmail.com"
-       },
-       {
-        "label": "Phone",
+        "label": "Street",
         "value": "",
-        "hint": "Yours, with +98",
+        "hint": "Only the street, not the city",
         "private": true
        },
        {
-        "label": "Date of birth",
+        "label": "House number",
         "value": "",
-        "hint": "Day, month, year. Only if the form asks",
+        "hint": "Block and flat",
         "private": true
        },
        {
-        "label": "Street and number",
-        "value": "",
-        "hint": "Your address",
-        "private": true
-       },
-       {
-        "label": "Postcode",
+        "label": "Zip code",
         "value": "",
         "private": true
        },
@@ -5372,8 +5362,60 @@
         "value": "Iran"
        },
        {
+        "label": "E-mail",
+        "value": "mge.goat@gmail.com",
+        "hint": "Check it letter by letter"
+       },
+       {
+        "label": "Private phone",
+        "value": "",
+        "hint": "With +98. Optional",
+        "private": true
+       },
+       {
+        "label": "Date of birth",
+        "value": "",
+        "hint": "Optional",
+        "private": true
+       },
+       {
         "label": "Nationality",
         "value": "Iranian"
+       },
+       {
+        "label": "Gender",
+        "value": "Male"
+       },
+       {
+        "label": "Should any disability be considered",
+        "value": "No",
+        "hint": "Your own answer, it is voluntary"
+       },
+       {
+        "label": "Highest qualification",
+        "value": "Master's degree"
+       },
+       {
+        "label": "Other degree",
+        "value": "",
+        "hint": "Leave empty"
+       },
+       {
+        "label": "Final grade for the degree",
+        "value": "16.89 out of 20",
+        "hint": "If it takes only a number, enter 16.89"
+       },
+       {
+        "label": "Language skills",
+        "value": "English, fluent"
+       },
+       {
+        "label": "Language skills 2",
+        "value": "German, intermediate"
+       },
+       {
+        "label": "Language skills 3",
+        "value": "Persian, native"
        }
       ]
      },
