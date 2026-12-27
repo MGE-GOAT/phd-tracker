@@ -4460,15 +4460,11 @@
    "note": "Vacancy 15626. An ambitious try. The advert names no English test. A knowledge security check can be part of the selection.",
    "kit": {
     "title": "University of Amsterdam, AI for Science (15626)",
-    "intro": "Deadline 15 January 2027. The CV goes in alone, everything else goes in one PDF, as they ask. I could not see the form itself, so field names may differ.",
+    "intro": "Deadline 15 January 2027. The form has two uploads, up to 4 MB each.",
     "blocks": [
      {
-      "heading": "Personal details",
+      "heading": "The form, folder Downloads/UvA-EVELYN-upload",
       "fields": [
-       {
-        "label": "Title",
-        "value": "Mr."
-       },
        {
         "label": "First name",
         "value": "Mahrad"
@@ -4478,135 +4474,28 @@
         "value": "Ghazli"
        },
        {
+        "label": "Phone",
+        "value": "",
+        "hint": "With +98, the same number as on your CV",
+        "private": true
+       },
+       {
         "label": "E-mail",
         "value": "mge.goat@gmail.com"
        },
        {
-        "label": "Phone",
-        "value": "",
-        "hint": "Yours, with +98",
-        "private": true
-       },
-       {
-        "label": "Date of birth",
-        "value": "",
-        "hint": "Day, month, year. Only if the form asks",
-        "private": true
-       },
-       {
-        "label": "Street and number",
-        "value": "",
-        "hint": "Your address",
-        "private": true
-       },
-       {
-        "label": "Postcode",
-        "value": "",
-        "private": true
-       },
-       {
-        "label": "City",
-        "value": "Tehran"
-       },
-       {
-        "label": "Country",
-        "value": "Iran"
-       },
-       {
-        "label": "Nationality",
-        "value": "Iranian"
-       }
-      ]
-     },
-     {
-      "heading": "Files, folder Downloads/UvA-EVELYN-upload",
-      "fields": [
-       {
-        "label": "CV",
+        "label": "Upload CV",
         "value": "UvA-EVELYN-upload/1_CV.pdf"
        },
        {
-        "label": "Everything else, one PDF",
+        "label": "Upload Motivation Letter and additional documentation",
         "value": "UvA-EVELYN-upload/2_Application_letter_modules_transcript_sample.pdf",
-        "hint": "Letter, module list, transcript, contribution note and ICBME paper"
+        "hint": "Letter, module list, transcript and writing sample in one file"
        },
        {
-        "label": "GitHub",
-        "value": "https://github.com/MGE-GOAT"
-       },
-       {
-        "label": "Which position",
-        "value": "Position 1, fine-tuning and retrieval for multimodal foundation models in science"
-       }
-      ]
-     },
-     {
-      "heading": "Education, if the form asks",
-      "fields": [
-       {
-        "label": "MSc",
-        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
-       },
-       {
-        "label": "MSc dates",
-        "value": "September 2024 to 23 September 2026"
-       },
-       {
-        "label": "MSc grade",
-        "value": "16.89 out of 20",
-        "hint": "Pass mark 12"
-       },
-       {
-        "label": "BSc",
-        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
-       },
-       {
-        "label": "BSc dates",
-        "value": "September 2019 to November 2023"
-       },
-       {
-        "label": "BSc grade",
-        "value": "16.68 out of 20",
-        "hint": "Pass mark 10"
-       },
-       {
-        "label": "MSc thesis title",
-        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
-       }
-      ]
-     },
-     {
-      "heading": "References, if the form asks",
-      "fields": [
-       {
-        "label": "Referee 1",
-        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
-        "hint": "Thesis advisor"
-       },
-       {
-        "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
-       },
-       {
-        "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
-       }
-      ]
-     },
-     {
-      "heading": "Before you send",
-      "fields": [
-       {
-        "label": "Check the contribution note",
-        "value": "Page 4 of the PDF says what you did in the ICBME paper. Make sure it is right"
-       },
-       {
-        "label": "Check",
-        "value": "Read the letter once and change anything that does not sound like you"
-       },
-       {
-        "label": "After sending",
-        "value": "Press Mark as sent on the card"
+        "label": "I accept the Privacy statement",
+        "value": "Tick it",
+        "hint": "Required to apply"
        }
       ]
      }
