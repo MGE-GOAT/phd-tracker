@@ -4513,71 +4513,34 @@
    "kind": "Apply online",
    "hot": true,
    "deadline": "2027-01-31",
-   "page": "https://www.academictransfer.com/en/jobs/366454/phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/",
+   "page": "https://lumc11.recruitee.com/o/d27mvjh08-phd-candidate-interactive-explainable-ai-for-dynamic-risk-prediction-counterfactual-reasoning-and-user-interfaces/c/new?lang=en",
    "match": 6,
    "chance": 3,
    "approved": "check",
    "verified": "2026-12-25",
    "competition": "Medium",
    "latest": "Explainable AI, counterfactuals, user interfaces",
-   "note": "Vacancy D.27.MV.JH.08. The advert names no English test. Interviews start in February 2027 and include a presentation.",
+   "note": "Vacancy D.27.MV.JH.08. The Apply button on AcademicTransfer is broken, this card opens the real LUMC form. It only opens with the VPN or proxy on. The advert names no English test.",
    "kit": {
     "title": "LUMC Leiden, explainable AI (D.27.MV.JH.08)",
-    "intro": "Deadline 31 January 2027. I could not see the form itself, so field names may differ. Press Apply now on the advert.",
+    "intro": "Deadline 31 January 2027. Turn the VPN or proxy on, the form is blocked from Iran.",
     "blocks": [
      {
-      "heading": "Personal details",
+      "heading": "My information",
       "fields": [
        {
-        "label": "Title",
-        "value": "Mr."
+        "label": "Full name",
+        "value": "Mahrad Ghazli"
        },
        {
-        "label": "First name",
-        "value": "Mahrad"
-       },
-       {
-        "label": "Last name",
-        "value": "Ghazli"
-       },
-       {
-        "label": "E-mail",
+        "label": "Email address",
         "value": "mge.goat@gmail.com"
        },
        {
-        "label": "Phone",
+        "label": "Phone number",
         "value": "",
-        "hint": "Yours, with +98",
+        "hint": "Change Netherlands to Iran first, then the number without the first 0",
         "private": true
-       },
-       {
-        "label": "Date of birth",
-        "value": "",
-        "hint": "Day, month, year. Only if the form asks",
-        "private": true
-       },
-       {
-        "label": "Street and number",
-        "value": "",
-        "hint": "Your address",
-        "private": true
-       },
-       {
-        "label": "Postcode",
-        "value": "",
-        "private": true
-       },
-       {
-        "label": "City",
-        "value": "Tehran"
-       },
-       {
-        "label": "Country",
-        "value": "Iran"
-       },
-       {
-        "label": "Nationality",
-        "value": "Iranian"
        }
       ]
      },
@@ -4585,87 +4548,40 @@
       "heading": "Files, folder Downloads/LUMC-upload",
       "fields": [
        {
-        "label": "Motivation letter",
+        "label": "CV or resume",
+        "value": "LUMC-upload/2_CV_and_documents.pdf",
+        "hint": "CV, references, MSc transcript and thesis in one PDF, because there is no other slot"
+       },
+       {
+        "label": "Cover letter",
         "value": "LUMC-upload/1_Motivation_letter.pdf"
-       },
-       {
-        "label": "CV with referees",
-        "value": "LUMC-upload/2_CV_with_references.pdf"
-       },
-       {
-        "label": "MSc transcript",
-        "value": "LUMC-upload/3_MSc_transcript.pdf"
-       },
-       {
-        "label": "MSc thesis",
-        "value": "LUMC-upload/4_MSc_thesis_with_English_abstract.pdf",
-        "hint": "English title page and abstract first, then the Persian thesis, 5.4 MB"
        }
       ]
      },
      {
-      "heading": "Education, if the form asks",
+      "heading": "Questions",
       "fields": [
        {
-        "label": "MSc",
-        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
+        "label": "Already an employee at the LUMC, Leiden University or NFU",
+        "value": "No"
        },
        {
-        "label": "MSc dates",
-        "value": "September 2024 to 23 September 2026"
+        "label": "Personnel number",
+        "value": "",
+        "hint": "Leave empty"
        },
        {
-        "label": "MSc grade",
-        "value": "16.89 out of 20",
-        "hint": "Pass mark 12"
+        "label": "Where did you find our vacancy",
+        "value": "Other (Fill down below)"
        },
        {
-        "label": "BSc",
-        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
+        "label": "Other",
+        "value": "AcademicTransfer"
        },
        {
-        "label": "BSc dates",
-        "value": "September 2019 to November 2023"
-       },
-       {
-        "label": "BSc grade",
-        "value": "16.68 out of 20",
-        "hint": "Pass mark 10"
-       },
-       {
-        "label": "MSc thesis title",
-        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
-       }
-      ]
-     },
-     {
-      "heading": "References, if the form asks",
-      "fields": [
-       {
-        "label": "Referee 1",
-        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
-        "hint": "Thesis advisor"
-       },
-       {
-        "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
-       },
-       {
-        "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
-       }
-      ]
-     },
-     {
-      "heading": "Before you send",
-      "fields": [
-       {
-        "label": "Check",
-        "value": "Read the letter once and change anything that does not sound like you"
-       },
-       {
-        "label": "After sending",
-        "value": "Press Mark as sent on the card"
+        "label": "Keep my data",
+        "value": "Tick it",
+        "hint": "Required. They keep your data for up to 12 months"
        }
       ]
      }
@@ -5496,7 +5412,7 @@
    "why": "Real-time detection and prediction of uterine contractions, a biosignal project. Full-time E13 for 3 years. One application covers all seven projects.",
    "kind": "Apply online",
    "hot": true,
-   "page": "https://www.uni-saarland.de/fileadmin/upload/verwaltung/stellen/Wissenschaftler/W2961_UdS_doctoral.pdf",
+   "page": "https://www.dynamic-inverse-problems.eu/CRC-DIP/portal/apply.php",
    "match": 8,
    "chance": 4,
    "approved": "check",
@@ -5584,7 +5500,8 @@
        },
        {
         "label": "Preferred start (optional)",
-        "value": "1 March 2027"
+        "value": "",
+        "hint": "Optional, leave empty"
        }
       ]
      },

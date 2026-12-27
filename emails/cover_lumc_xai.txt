@@ -3,17 +3,13 @@ Subject: Motivation letter, PhD on interactive explainable AI for dynamic risk p
 
 Dear Prof. Alderliesten, dear Prof. Bosman,
 
-I am applying for the PhD position on interactive explainable AI in the DIRECT-DCIS project, vacancy D.27.MV.JH.08. I completed the requirements of my MSc in Biomedical Engineering at Sharif University of Technology in September 2026, and I work remotely as an applied AI scientist for Peekage, a Canadian company.
+I am applying for the PhD position on interactive explainable AI in the DIRECT-DCIS project, vacancy D.27.MV.JH.08. I completed the requirements of my MSc in Biomedical Engineering at Sharif University of Technology in September 2026.
 
-What draws me to this project is the person who has to act on a prediction. A woman with DCIS and her doctor need to know more than a risk score. They need to see what the score depends on and what would have to be different for it to change. I like that the project treats the explanation method and the screen on which people explore it as one problem.
+I work remotely as an applied AI scientist for Peekage, a Canadian company. There I build language model agents that answer questions about data in a live database. The system computes every figure in code, so people can check where an answer comes from. As the only engineer, I also built a complete customer management system, from the database to the user interface.
 
-I have met a simpler form of this problem at work. At Peekage I built a system that lets people ask questions about data in a live PostgreSQL database. Fluent answers were easy to produce and hard to trust, so I rebuilt its core. Code now computes every figure, and the system rejects numbers that the language model types itself. I learned that people need to be able to check a result before they rely on it.
+For my thesis I built Noban, a voice assistant for older adults in an emergency, from the device to the phone app. In the final version all of the AI runs locally on a Raspberry Pi. I trained the wake-word model, fine-tuned a Whisper speech recognition model for the voice commands, wrote the embedded software in C++, and developed the server and the mobile app that caregivers use.
 
-I also like building the part that people use. My thesis was Noban, a voice assistant for older adults in an emergency, with a mobile app for caregivers, and five people used the full system for five weeks. The first wake-word model looked good on its test data and then fired far too often on the device's own microphone. I traced the cause and retrained the model on sounds recorded through that microphone, which cut false activations from 60 to 3 in a 388-hour stress test. That experience made me careful about the gap between a good test score and a model that works for its users.
-
-I work in Python with PyTorch, TensorFlow and scikit-learn, and I took a graduate course in convex optimization, which should help me with the search for counterfactuals. I have not published on explainable AI or worked with clinical risk models yet. I would begin with the existing work on counterfactuals for tabular data and with the prediction models of the consortium, and I would show early versions of the interface to clinicians and patients.
-
-One paper from my thesis was accepted at ICBME 2026, one is submitted to ICEE 2027, and a journal manuscript is submitted to Measurement. My English is fluent. My MSc thesis is written in Persian, so I placed its English title page and abstract in front of it. My degree certificate has not been issued yet, and the attached transcript is unofficial.
+This project interests me because it treats the explanation and the screen on which people explore it as one problem. A woman with DCIS and her doctor need more than a risk score. They need to see what the score depends on and what would change it. I enjoy both sides of this work, the models and the interface that people use. I program in Python with PyTorch, TensorFlow and scikit-learn, and my English is fluent.
 
 Thank you for considering my application.
 
