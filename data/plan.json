@@ -5416,6 +5416,74 @@
        {
         "label": "Language skills 3",
         "value": "Persian, native"
+       },
+       {
+        "label": "Other skills",
+        "value": "Python, C++, PyTorch, TensorFlow, speech and audio processing, on-device AI, real-time audio"
+       },
+       {
+        "label": "How did you learn about the job advertisement",
+        "value": "University of Hamburg job portal",
+        "hint": "Pick the closest option"
+       }
+      ]
+     },
+     {
+      "heading": "Current position",
+      "fields": [
+       {
+        "label": "Employed at Universität Hamburg or a Hamburg authority",
+        "value": "No"
+       },
+       {
+        "label": "Current university or employer",
+        "value": "Peekage (Canada, remote)"
+       },
+       {
+        "label": "Current position",
+        "value": "Applied AI Scientist"
+       },
+       {
+        "label": "Employment period",
+        "value": "February 2026 – February 2027"
+       }
+      ]
+     },
+     {
+      "heading": "Doctoral studies",
+      "fields": [
+       {
+        "label": "Doctoral studies",
+        "value": "No",
+        "hint": "Or the option closest to not started"
+       },
+       {
+        "label": "Topic, grade, diploma date, certificate box",
+        "value": "",
+        "hint": "Leave all of them empty"
+       }
+      ]
+     },
+     {
+      "heading": "More information",
+      "fields": [
+       {
+        "label": "Number of scientific publications",
+        "value": "2",
+        "hint": "One published, one accepted. If text is allowed, write 2 (plus 2 submitted)"
+       },
+       {
+        "label": "Acquired external funding",
+        "value": "None"
+       },
+       {
+        "label": "Experience in university environment or research institute",
+        "value": "Yes"
+       },
+       {
+        "label": "University and period",
+        "value": "Sharif University of Technology, September 2024 – September 2026",
+        "hint": "MSc research and teaching assistant"
        }
       ]
      },
