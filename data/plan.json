@@ -4693,44 +4693,84 @@
    "note": "Vacancy 2026/845, published 21 Dec 2026, read live on 24 Dec. Asks for a Master's in CS, EE or biomedical engineering, strong deep learning, Python, and fluent English (C1). Letter, files and copy-paste page are ready.",
    "kit": {
     "title": "TU Eindhoven, sleep apnea from ECG (2026/845)",
-    "intro": "Deadline 21 January 2027. I read the advert but could not see the form itself, so field names may differ. The advert does not list the documents, so the usual ones are ready. Press Apply now on the advert.",
+    "intro": "Deadline 21 January 2027. The form is in Dutch, so this page has the Dutch field name with the English meaning.",
     "blocks": [
      {
-      "heading": "Personal details",
+      "heading": "Questions",
       "fields": [
        {
-        "label": "Title",
-        "value": "Mr."
+        "label": "1. Where did you first see this vacancy",
+        "value": "Academic Transfer"
        },
        {
-        "label": "First name",
-        "value": "Mahrad"
+        "label": "2. I am currently a TU/e employee",
+        "value": "Nee",
+        "hint": "Nee = No"
        },
        {
-        "label": "Last name",
-        "value": "Ghazli"
+        "label": "3. I currently study at TU/e",
+        "value": "Nee",
+        "hint": "Nee = No"
        },
        {
-        "label": "E-mail",
+        "label": "4. I declare that everything is filled in truthfully",
+        "value": "Ja",
+        "hint": "Ja = Yes"
+       },
+       {
+        "label": "5. Physiological signal processing",
+        "value": "Yes, in coursework. I denoised ECG recordings and classified hand gestures from EMG signals. I also took the courses Learning Brain Machine Interface, Neural Modeling and Digital Signal Processing, and I audited Biomedical Signal Processing with all of its projects and homework. In my MSc thesis I worked with real-time audio signals. I built the processing chain in Python and C++, including spectrogram features and adaptive gain normalisation, and ran it live on a Raspberry Pi.",
+        "hint": "Add the filter or features you used for ECG and EMG if you remember them"
+       },
+       {
+        "label": "6. Machine learning and data analysis",
+        "value": "Yes. For my MSc thesis I built Noban, a voice assistant for older adults that runs locally on a Raspberry Pi. I collected and labelled the audio data, designed and trained the wake-word network, compared it with published models using cross-validation, and quantised it to run in real time on the device. I also fine-tuned a Whisper speech recognition model for the voice commands. I did this work myself, from data collection to deployment, and wrote it up as first author."
+       },
+       {
+        "label": "7. Programming skills",
+        "value": "I use Python every day. At Peekage I develop language model agents and retrieval systems in Python, and in my thesis I used PyTorch and TensorFlow to train and evaluate models. I also wrote the C++ software of the device. I use Git for all of my projects, with tests and continuous integration. My open-source code is at github.com/MGE-GOAT, for example a quantised keyword spotting model and a tool that fine-tunes language models with LoRA."
+       }
+      ]
+     },
+     {
+      "heading": "Persoonlijke informatie (personal information)",
+      "fields": [
+       {
+        "label": "E-mailadres",
         "value": "mge.goat@gmail.com"
        },
        {
-        "label": "Phone",
+        "label": "Herhaal e-mailadres (repeat e-mail)",
+        "value": "mge.goat@gmail.com"
+       },
+       {
+        "label": "Voornaam (first name)",
+        "value": "Mahrad"
+       },
+       {
+        "label": "Achternaam (last name)",
+        "value": "Ghazli"
+       },
+       {
+        "label": "Geboortedatum (date of birth)",
         "value": "",
-        "hint": "Yours, with +98",
+        "hint": "Jaar = year, Maand = month, Dag = day",
         "private": true
        },
        {
-        "label": "Date of birth",
+        "label": "Geslacht (gender)",
+        "value": "Man",
+        "hint": "Man = male"
+       },
+       {
+        "label": "Adres (street address)",
         "value": "",
-        "hint": "Day, month, year. Only if the form asks",
         "private": true
        },
        {
-        "label": "Street and number",
+        "label": "p/a (care of)",
         "value": "",
-        "hint": "Your address",
-        "private": true
+        "hint": "Leave empty"
        },
        {
         "label": "Postcode",
@@ -4738,117 +4778,65 @@
         "private": true
        },
        {
-        "label": "City",
+        "label": "Woonplaats (city)",
         "value": "Tehran"
        },
        {
-        "label": "Country",
+        "label": "Land (country)",
         "value": "Iran"
        },
        {
-        "label": "Nationality",
-        "value": "Iranian"
+        "label": "Provincie",
+        "value": "",
+        "hint": "Leave as it is"
+       },
+       {
+        "label": "Mobiel (mobile)",
+        "value": "",
+        "hint": "Change +31 to Iran +98 first",
+        "private": true
        }
       ]
      },
      {
-      "heading": "Files, folder Downloads/TUe-sleep-upload",
+      "heading": "Upload documenten, folder Downloads/TUe-sleep-upload",
       "fields": [
        {
-        "label": "Motivation or cover letter",
+        "label": "CV",
+        "value": "TUe-sleep-upload/2_CV.pdf",
+        "hint": "Press Uploaden, not Invullen"
+       },
+       {
+        "label": "Motivatiebrief (motivation letter)",
         "value": "TUe-sleep-upload/1_Motivation_letter.pdf"
        },
        {
-        "label": "CV",
-        "value": "TUe-sleep-upload/2_CV.pdf"
+        "label": "Overige bestanden (other files)",
+        "value": "TUe-sleep-upload/8_Other_documents_ALL_IN_ONE.pdf"
+       }
+      ]
+     },
+     {
+      "heading": "Boxes at the end",
+      "fields": [
+       {
+        "label": "Box 1, privacy and account",
+        "value": "Tick it",
+        "hint": "Needed to apply. Applying creates an account"
        },
        {
-        "label": "Transcripts",
-        "value": "TUe-sleep-upload/3_Transcripts_MSc_and_BSc.pdf",
-        "hint": "Your own English translation, unofficial"
+        "label": "Box 2, terms of the Grade account",
+        "value": "Tick it",
+        "hint": "Needed to apply"
        },
        {
-        "label": "Thesis abstract",
-        "value": "TUe-sleep-upload/4_Thesis_title_page_and_abstract.pdf"
-       },
-       {
-        "label": "Publication list",
-        "value": "TUe-sleep-upload/5_Publication_list.pdf"
-       },
-       {
-        "label": "References",
-        "value": "TUe-sleep-upload/6_References.pdf"
-       },
-       {
-        "label": "Paper",
-        "value": "TUe-sleep-upload/7_Paper_ICBME2026.pdf",
+        "label": "Box 3, save CV and letter for future applications",
+        "value": "Your choice",
         "hint": "Optional"
-       }
-      ]
-     },
-     {
-      "heading": "Education, if the form asks",
-      "fields": [
-       {
-        "label": "MSc",
-        "value": "Biomedical Engineering (Bioelectric), Sharif University of Technology, Tehran"
        },
        {
-        "label": "MSc dates",
-        "value": "September 2024 to 23 September 2026"
-       },
-       {
-        "label": "MSc grade",
-        "value": "16.89 out of 20",
-        "hint": "Pass mark 12"
-       },
-       {
-        "label": "BSc",
-        "value": "Biomedical Engineering (Biomaterials), Islamic Azad University, Science and Research Branch, Tehran"
-       },
-       {
-        "label": "BSc dates",
-        "value": "September 2019 to November 2023"
-       },
-       {
-        "label": "BSc grade",
-        "value": "16.68 out of 20",
-        "hint": "Pass mark 10"
-       },
-       {
-        "label": "MSc thesis title",
-        "value": "Design and Implementation of a Voice Assistant for Elderly Emergency Situations"
-       }
-      ]
-     },
-     {
-      "heading": "References, if the form asks",
-      "fields": [
-       {
-        "label": "Referee 1",
-        "value": "Dr. Hoda Mohammadzadeh, Sharif University of Technology, hoda@sharif.edu",
-        "hint": "Thesis advisor"
-       },
-       {
-        "label": "Referee 2",
-        "value": "Dr. Mehran Jahed, Sharif University of Technology, jahed@sharif.edu"
-       },
-       {
-        "label": "Referee 3",
-        "value": "Dr. Bijan Vosoughi Vahdat, Sharif University of Technology, vahdat@sharif.edu"
-       }
-      ]
-     },
-     {
-      "heading": "Before you send",
-      "fields": [
-       {
-        "label": "Check",
-        "value": "Read the letter once and change anything that does not sound like you"
-       },
-       {
-        "label": "After sending",
-        "value": "Press Mark as sent on the card"
+        "label": "Sollicitatie versturen",
+        "value": "Send application"
        }
       ]
      }
